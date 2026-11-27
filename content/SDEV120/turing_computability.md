@@ -62,6 +62,19 @@ _Example:_
 
 <figure>
     <span>
+        <img src="images/turing_machine_screenshot.png" style="width: 100%;">
+    </span>
+    <figcaption>Turing Machine Demo</figcaption>
+</figure>
+
+[Turing Machine Demo (above content)](turing-machine.html)
+
+<!--
+
+Replaced by interactive demo above
+
+<figure>
+    <span>
         <img src="images/turing1.jpg" style="width: 100%;">
     </span>
     <figcaption>Charles Petzold - The Annotated Turing, p81</figcaption>
@@ -70,6 +83,8 @@ _Example:_
 - This machine prints an alternating sequence of zeroes and ones: 01010101...
 - Turing always leaves blank squares between the printed symbols.
 - In this example the "symbol" column in the table are all "None", but for meaningful programs they would be filled various symbols that are used to control the calculations.
+
+-->
 
 ~.focusContent.exercise
 
