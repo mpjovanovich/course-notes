@@ -64,7 +64,6 @@ _Example:_
     <span>
         <img src="images/turing_machine_screenshot.png" style="width: 100%;">
     </span>
-    <figcaption>Turing Machine Demo</figcaption>
 </figure>
 
 [Turing Machine Demo (above content)](turing-machine.html)
