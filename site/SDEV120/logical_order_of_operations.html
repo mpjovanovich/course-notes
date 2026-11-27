@@ -202,6 +202,7 @@
         </tbody>
       </table>
       <h3 id="practice-problems">Practice Problems</h3>
+      <h4 id="problem-set-1">Problem Set 1</h4>
       <p>For the following values of x, y, and z:</p>
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
@@ -212,10 +213,11 @@
           --shiki-dark: #abb2bf;
         "
         tabindex="0"
-      ><code><span class="line"><span>x = True, y = True, z = True</span></span>
-<span class="line"><span>x = False, y = False, z = False</span></span>
-<span class="line"><span>x = True, y = True, z = False</span></span></code></pre>
+      ><code><span class="line"><span>x = True, y = True, z = True</span></span></code></pre>
       <p>Plug in the values and evaluate the following expressions:</p>
+      <ol>
+        <li>T ∧ T ∧ F = ?</li>
+      </ol>
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
         style="
@@ -225,12 +227,97 @@
           --shiki-dark: #abb2bf;
         "
         tabindex="0"
-      ><code><span class="line"><span>1. x ∧ y ∧ z</span></span>
-<span class="line"><span>2. x ∨ y ∧ z</span></span>
-<span class="line"><span>3. ( x ∨ y ) ∧ z</span></span>
-<span class="line"><span>4. ¬x ∧ y</span></span>
-<span class="line"><span>5. ¬( x ∧ y )</span></span>
-<span class="line"><span>6. ¬( x ∨ y )</span></span></code></pre>
+      ><code><span class="line"><span>(True AND True) AND False</span></span>
+<span class="line"><span>True AND False</span></span>
+<span class="line"><span>False</span></span></code></pre>
+      <ol start="2">
+        <li>T ∨ T ∧ F = ?</li>
+      </ol>
+      <pre
+        class="shiki shiki-themes one-light one-dark-pro"
+        style="
+          background-color: #fafafa;
+          --shiki-dark-bg: #282c34;
+          color: #383a42;
+          --shiki-dark: #abb2bf;
+        "
+        tabindex="0"
+      ><code><span class="line"><span>True OR (True AND False)</span></span>
+<span class="line"><span>True OR False</span></span>
+<span class="line"><span>True</span></span></code></pre>
+      <ol start="3">
+        <li>( T ∨ T ) ∧ F = ?</li>
+      </ol>
+      <pre
+        class="shiki shiki-themes one-light one-dark-pro"
+        style="
+          background-color: #fafafa;
+          --shiki-dark-bg: #282c34;
+          color: #383a42;
+          --shiki-dark: #abb2bf;
+        "
+        tabindex="0"
+      ><code><span class="line"><span>(True OR True) AND False</span></span>
+<span class="line"><span>True AND False</span></span>
+<span class="line"><span>False</span></span></code></pre>
+      <ol start="4">
+        <li>¬T ∧ T = ?</li>
+      </ol>
+      <pre
+        class="shiki shiki-themes one-light one-dark-pro"
+        style="
+          background-color: #fafafa;
+          --shiki-dark-bg: #282c34;
+          color: #383a42;
+          --shiki-dark: #abb2bf;
+        "
+        tabindex="0"
+      ><code><span class="line"><span>(NOT True) AND True</span></span>
+<span class="line"><span>False AND True</span></span>
+<span class="line"><span>False</span></span></code></pre>
+      <ol start="5">
+        <li>¬( T ∧ T ) = ?</li>
+      </ol>
+      <pre
+        class="shiki shiki-themes one-light one-dark-pro"
+        style="
+          background-color: #fafafa;
+          --shiki-dark-bg: #282c34;
+          color: #383a42;
+          --shiki-dark: #abb2bf;
+        "
+        tabindex="0"
+      ><code><span class="line"><span>NOT (True AND True)</span></span>
+<span class="line"><span>NOT True</span></span>
+<span class="line"><span>False</span></span></code></pre>
+      <ol start="6">
+        <li>¬( T ∨ T ) = ?</li>
+      </ol>
+      <pre
+        class="shiki shiki-themes one-light one-dark-pro"
+        style="
+          background-color: #fafafa;
+          --shiki-dark-bg: #282c34;
+          color: #383a42;
+          --shiki-dark: #abb2bf;
+        "
+        tabindex="0"
+      ><code><span class="line"><span>NOT (True OR True)</span></span>
+<span class="line"><span>NOT True</span></span>
+<span class="line"><span>False</span></span></code></pre>
+      <h4 id="problem-set-2">Problem Set 2</h4>
+      <p>
+        On your own, evaluate the following expressions. We will then check them
+        together:
+      </p>
+      <ol>
+        <li><p>F ∨ ¬T = ?</p></li>
+        <li><p>¬F ∧ T ∨ F = ?</p></li>
+        <li><p>T ∧ ( F ∨ T ) = ?</p></li>
+        <li><p>¬( F ∧ T ) ∨ F = ?</p></li>
+        <li><p>( ¬T ∨ T ) ∧ ¬F = ?</p></li>
+        <li><p>¬( ¬F ∨ T ∧ F ) = ?</p></li>
+      </ol>
     </div>
   </body>
 </html>
