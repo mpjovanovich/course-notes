@@ -3,6 +3,8 @@ title: Solving Problems with Logical Arguments
 course: SDEV120
 ---
 
+DEPRECATED: NO LONGER USED IN THE COURSE
+
 ~.toc
 
 - [Implication Truth Table (reminder):](#implication-truth-table-reminder)

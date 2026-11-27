@@ -80,21 +80,76 @@ The **modulus** operator returns the remainder of a division operation.
 
 ### Practice Problems
 
+#### Problem Set 1
+
 For the following values of x, y, and z:
 
 ```
 x = True, y = True, z = True
-x = False, y = False, z = False
-x = True, y = True, z = False
 ```
 
 Plug in the values and evaluate the following expressions:
 
+1. T ∧ T ∧ F = ?
+
 ```
-1. x ∧ y ∧ z
-2. x ∨ y ∧ z
-3. ( x ∨ y ) ∧ z
-4. ¬x ∧ y
-5. ¬( x ∧ y )
-6. ¬( x ∨ y )
+(True AND True) AND False
+True AND False
+False
 ```
+
+2. T ∨ T ∧ F = ?
+
+```
+True OR (True AND False)
+True OR False
+True
+```
+
+3. ( T ∨ T ) ∧ F = ?
+
+```
+(True OR True) AND False
+True AND False
+False
+```
+
+4. ¬T ∧ T = ?
+
+```
+(NOT True) AND True
+False AND True
+False
+```
+
+5. ¬( T ∧ T ) = ?
+
+```
+NOT (True AND True)
+NOT True
+False
+```
+
+6. ¬( T ∨ T ) = ?
+
+```
+NOT (True OR True)
+NOT True
+False
+```
+
+#### Problem Set 2
+
+On your own, evaluate the following expressions. We will then check them together:
+
+1. F ∨ ¬T = ?
+
+2. ¬F ∧ T ∨ F = ?
+
+3. T ∧ ( F ∨ T ) = ?
+
+4. ¬( F ∧ T ) ∨ F = ?
+
+5. ( ¬T ∨ T ) ∧ ¬F = ?
+
+6. ¬( ¬F ∨ T ∧ F ) = ?
