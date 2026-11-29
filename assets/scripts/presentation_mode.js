@@ -1,6 +1,5 @@
 // Wrapped in a function because page scripts share one global scope.
 (() => {
-  const TOGGLE_KEY = "f";
   const SCREEN_STEP_KEYS = { ArrowLeft: -1, ArrowRight: 1 };
   // The deepest heading level that starts a new screen.
   const SPLIT_LEVEL = 3;
@@ -12,6 +11,22 @@
     Array.from(wrapper.children).filter(
       (element) => !element.matches(".toc, .toc-toggle")
     );
+
+  const toggleButton = document.createElement("button");
+  toggleButton.type = "button";
+  toggleButton.className = "presentationButton btn btn-light btn-sm";
+
+  const labelToggleButton = () => {
+    const [icon, label] = presenting
+      ? ["bi-x-lg", "Exit presentation mode"]
+      : ["bi-easel", "Present"];
+    toggleButton.innerHTML = `<i class="bi ${icon}" aria-hidden="true"></i>`;
+    // The button shows only an icon, so it needs a name for hover and for
+    // screen readers.
+    toggleButton.title = label;
+    toggleButton.setAttribute("aria-label", label);
+    toggleButton.classList.toggle("presenting", presenting);
+  };
 
   const headingLevel = (element) => {
     const match = element.tagName.match(/^H([1-6])$/);
@@ -153,6 +168,22 @@
     );
   };
 
+  const togglePresentation = () => {
+    if (presenting) {
+      showWholePage();
+    } else {
+      showScreenContaining(elementToPresent());
+    }
+    presenting = !presenting;
+    labelToggleButton();
+  };
+
+  if (contentElements().length) {
+    toggleButton.addEventListener("click", togglePresentation);
+    labelToggleButton();
+    document.body.appendChild(toggleButton);
+  }
+
   const isTyping = (target) =>
     target.isContentEditable || target.matches("input, textarea, select");
 
@@ -162,18 +193,8 @@
     if (hasModifier || event.repeat || isTyping(event.target)) {
       return;
     }
-    if (!contentElements().length) {
-      return;
-    }
 
-    if (event.key === TOGGLE_KEY) {
-      if (presenting) {
-        showWholePage();
-      } else {
-        showScreenContaining(elementToPresent());
-      }
-      presenting = !presenting;
-    } else if (presenting && event.key in SCREEN_STEP_KEYS) {
+    if (presenting && event.key in SCREEN_STEP_KEYS) {
       // Otherwise the arrow would also scroll the page sideways.
       event.preventDefault();
       showAdjacentScreen(SCREEN_STEP_KEYS[event.key]);

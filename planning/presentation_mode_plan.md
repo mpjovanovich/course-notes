@@ -9,10 +9,10 @@ the next begins. Behavior is tried out by hand as it is built.
 | Question                                                         | Answer                                                                     |
 | ---------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | Does a heading with no content of its own share the next screen? | Yes                                                                        |
-| Which key toggles the mode?                                      | `f`                                                                        |
+| How is the mode entered?                                         | A "Present" button; keyboard shortcut TBD                                  |
 | Which headings start a screen?                                   | H1, H2, and H3                                                             |
 | Do Page Up and Page Down (presentation remotes) change screens?  | No, only the left and right arrows                                         |
-| Is a visible toggle button needed?                               | At minimum an indicator and visual feedback is needed: decide after step 3 |
+| What feedback shows that the mode is on?                         | A control bar while presenting (step 4b)                                   |
 
 ## Design notes
 
@@ -42,7 +42,7 @@ Then open pages in a browser. Suggested pages:
 ### 1. Focus mode prototype (done)
 
 - Group top-level elements into screens, applying the empty-heading rule.
-- `f` shows only the screen being read; pressing it again restores the page in
+- A toggle shows only the screen being read; toggling again restores the page in
   place.
 
 Done when a grouping rule is chosen.
@@ -67,7 +67,17 @@ Done when every TOC link on the suggested pages opens the right screen.
 
 ### 4. Refine
 
-- Fix problems found while using it, each as its own small change.
+Make the mode visible and easy to leave, each as its own small change:
+
+- 4a. "Present" button as the only way in, replacing the `f` key (done).
+- 4b. Control bar while presenting: mode label, previous and next buttons, screen
+  counter, and exit. `Esc` also exits. Add space so the bar doesn't cover
+  content. The bar replaces the button's "Exit" state.
+- 4c. Screen reader announcements for mode and screen changes.
+
+Then:
+
+- Fix problems found while using it.
 - Deploy with `./deploy.sh full`, since a partial deploy rebuilds only changed
   content.
 - Decide whether spotlight mode is still worth building.

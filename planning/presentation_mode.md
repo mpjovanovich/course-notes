@@ -21,7 +21,10 @@ Non-goals: slides, handouts, and new dependencies.
 ## Shared behavior
 
 - The default view is the normal scrolling page.
-- A key toggles presentation mode. Leaving it keeps the current place.
+- An icon button with hover text ("Present") enters presentation mode and
+  becomes an exit button while active. It is hidden on phone-sized screens unless
+  the mode is on. Leaving keeps the current place. A keyboard shortcut for
+  activation is TBD.
 - A new section starts at each top-level H1, H2, or H3. Headings inside wrappers
   don't start sections, so focus boxes stay intact.
 - The TOC is not part of any section.
@@ -64,8 +67,8 @@ Both use the same section navigation.
 
 ## Open questions
 
-- Which key toggles the mode? Proposal: `f`.
+- Which keyboard shortcut toggles the mode? TBD. A single character is too easy
+  to press by accident (WCAG 2.1.4); `Alt+Shift+P` was suggested.
 - Should a heading with no content of its own (an H1 directly followed by an H2)
   share a screen with the next section? Proposal: yes.
 - Should a presentation remote work (Page Up and Page Down)?
-- Is a visible toggle button needed, or only the key?

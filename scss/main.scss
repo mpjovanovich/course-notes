@@ -266,6 +266,28 @@ pre {
   margin-top: 0 !important;
 }
 
+.presentationButton {
+  position: fixed;
+  top: $spacer * 0.5;
+  right: $spacer * 0.5;
+  z-index: 998;
+  padding: $spacer * 0.25 $spacer * 0.5;
+  opacity: 0.7;
+  border: 1px solid $gray-300;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+  }
+}
+
+// Phones aren't used for presenting, but an active mode must stay escapable.
+@include media-breakpoint-down(md) {
+  .presentationButton:not(.presenting) {
+    display: none;
+  }
+}
+
 .toc {
   position: fixed;
   top: 0;
