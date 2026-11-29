@@ -26,7 +26,8 @@ function findHeadings(html: string): Heading[] {
     ([, level, id, content]) => ({
       level: Number(level),
       id,
-      label: content.replace(/<[^>]*>/g, "").trim(),
+      // Links can't nest inside a TOC link, so only code formatting is kept.
+      label: content.replace(/<(?!\/?code>)[^>]*>/g, "").trim(),
     })
   );
 }

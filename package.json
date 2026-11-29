@@ -22,7 +22,7 @@
     "typescript": "^5.5.3"
   },
   "dependencies": {
-    "@mpjovanovich/dotmark": "^1.0.1",
+    "@mpjovanovich/dotmark": "^1.0.4",
     "bootstrap": "^5.3.3",
     "bootstrap-icons": "^1.11.3",
     "fs-extra": "^11.2.0",
