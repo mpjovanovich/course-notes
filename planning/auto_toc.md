@@ -1,6 +1,6 @@
 # Automatic Table of Contents
 
-Status: generation built; migration pending
+Status: complete
 
 ## Goal
 

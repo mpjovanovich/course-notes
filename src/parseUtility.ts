@@ -112,6 +112,7 @@ function getSiteHtml(
         <script src="./${"../".repeat(outputFileDepth)}assets/scripts/code_snippets.js" defer></script>
         <script src="./${"../".repeat(outputFileDepth)}assets/scripts/focus_content.js" defer></script>
         <script src="./${"../".repeat(outputFileDepth)}assets/scripts/table_of_contents.js" defer></script>
+        <script src="./${"../".repeat(outputFileDepth)}assets/scripts/presentation_mode.js" defer></script>
 
         <!-- Bootstrap / Sass -->
         <link rel="stylesheet" href="./${"../".repeat(outputFileDepth)}assets/css/${config.paths.sassFile}">

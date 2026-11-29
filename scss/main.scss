@@ -257,6 +257,15 @@ pre {
   }
 }
 
+// Presentation mode
+.presentationHidden {
+  display: none !important;
+}
+
+.presentationTop {
+  margin-top: 0 !important;
+}
+
 .toc {
   position: fixed;
   top: 0;
