@@ -43,44 +43,16 @@
               <li>
                 <a href="#circuits">Circuits</a>
                 <ul>
-                  <li>
-                    <a href="#comparing-values">Comparing Values</a>
-                    <ul>
-                      <li>
-                        <a href="#one-bit-magnitude-comparator"
-                          >One bit magnitude comparator:</a
-                        >
-                      </li>
-                    </ul>
-                  </li>
+                  <li><a href="#comparing-values">Comparing Values</a></li>
                   <li>
                     <a href="#keeping-values-in-memory"
                       >Keeping Values in Memory</a
                     >
-                    <ul>
-                      <li>
-                        <a href="#sr-set-reset-latch">SR (Set-Reset) Latch</a>
-                      </li>
-                      <li>
-                        <a href="#demo-building-an-arm-and-click-camera"
-                          >Demo: Building an Arm and Click Camera</a
-                        >
-                      </li>
-                    </ul>
                   </li>
                   <li>
                     <a href="#synchronizing-information"
                       >Synchronizing Information</a
                     >
-                    <ul>
-                      <li><a href="#the-clock">The Clock</a></li>
-                      <li><a href="#sr-flip-flop">SR Flip-Flop</a></li>
-                      <li>
-                        <a href="#demo-building-a-hold-activated-button"
-                          >Demo: Building a Hold Activated Button</a
-                        >
-                      </li>
-                    </ul>
                   </li>
                 </ul>
               </li>
@@ -88,7 +60,6 @@
           </li>
         </ul>
       </div>
-
       <h1 id="logic-gates">Logic Gates</h1>
       <p>
         For an online logic gate sandbox, see:
@@ -102,7 +73,6 @@
           style="width: 30%; height: auto"
         />
       </figure>
-
       <ul>
         <li>
           <p>
@@ -144,7 +114,6 @@
           />
         </figure>
       </div>
-
       <h2 id="circuits">Circuits</h2>
       <p>We can combine logic gates to create <strong>circuits</strong>.</p>
       <p>These circuits can do things like:</p>
@@ -167,7 +136,6 @@
           style="width: 100%; height: auto"
         />
       </figure>
-
       <p>
         <a
           href="https://github.com/mpjovanovich/ivy_tech/blob/main/SDEV120_Computing_Logic/one_bit_magnitude_comparer.logicly"
@@ -185,21 +153,16 @@
         </p>
         <details>
           <summary>Output: A < B</summary>
-
           <p><strong>a)</strong> ¬A ∧ B</p>
           <p><strong>b)</strong> 0 ∧ 1 = False</p>
         </details>
-
         <details>
           <summary>Output: A > B</summary>
-
           <p><strong>a)</strong> A ∧ ¬B</p>
           <p><strong>b)</strong> 1 ∧ 0 = False</p>
         </details>
-
         <details>
           <summary>Output: A = B</summary>
-
           <p><strong>a)</strong></p>
           <ul>
             <li>¬( ¬A ∧ B ∨ A ∧ ¬B )</li>
@@ -212,7 +175,6 @@
           </ul>
         </details>
       </div>
-
       <h3 id="keeping-values-in-memory">Keeping Values in Memory</h3>
       <h4 id="sr-set-reset-latch">SR (Set-Reset) Latch</h4>
       <p>
@@ -271,7 +233,6 @@
           >
         </p>
       </div>
-
       <h3 id="synchronizing-information">Synchronizing Information</h3>
       <p>
         In digital circuits, we need to be precise about when information is
@@ -285,7 +246,6 @@
           style="width: 100%; height: auto"
         />
       </figure>
-
       <p>
         The <strong>clock</strong> is a special signal that is used to
         synchronize the operations of a computer. For now, we just need to know:

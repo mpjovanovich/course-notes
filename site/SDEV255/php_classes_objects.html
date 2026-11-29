@@ -33,57 +33,59 @@
   </head>
   <body class="bg-light">
     <div class="content-wrapper">
-      <ul>
-        <li>
-          <a href="#classes-and-objects">Classes and Objects</a>
-          <ul>
-            <li>
-              <a href="#review-of-oop">Review of OOP</a>
-              <ul>
-                <li>
-                  <a href="#basics">Basics</a>
-                  <ul>
-                    <li><a href="#example-classes">Example Classes</a></li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#creating-a-class-in-php">Creating a Class in PHP</a>
-            </li>
-            <li>
-              <a href="#instantiating-an-object">Instantiating an Object</a>
-            </li>
-            <li>
-              <a href="#accessing-properties-and-methods"
-                >Accessing Properties and Methods</a
-              >
-              <ul>
-                <li>
-                  <a href="#string-interpolation-with-objects"
-                    >String Interpolation with Objects</a
-                  >
-                </li>
-                <li>
-                  <a href="#the-this-keyword">The <code>$this</code> Keyword</a>
-                </li>
-              </ul>
-            </li>
-            <li><a href="#constructors">Constructors</a></li>
-            <li>
-              <a href="#controlling-access">Controlling Access</a>
-              <ul>
-                <li><a href="#getters-and-setters">Getters and Setters</a></li>
-                <li><a href="#private-methods">Private Methods</a></li>
-              </ul>
-            </li>
-            <li><a href="#objects-as-properties">Objects as Properties</a></li>
-          </ul>
-        </li>
-      </ul>
+      <div class="toc">
+        <ul>
+          <li>
+            <a href="#classes-and-objects">Classes and Objects</a>
+            <ul>
+              <li>
+                <a href="#review-of-oop">Review of OOP</a>
+                <ul>
+                  <li><a href="#basics">Basics</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#creating-a-class-in-php">Creating a Class in PHP</a>
+              </li>
+              <li>
+                <a href="#instantiating-an-object">Instantiating an Object</a>
+              </li>
+              <li>
+                <a href="#accessing-properties-and-methods"
+                  >Accessing Properties and Methods</a
+                >
+                <ul>
+                  <li>
+                    <a href="#string-interpolation-with-objects"
+                      >String Interpolation with Objects</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#the-this-keyword"
+                      >The <code>$this</code> Keyword</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li><a href="#constructors">Constructors</a></li>
+              <li>
+                <a href="#controlling-access">Controlling Access</a>
+                <ul>
+                  <li>
+                    <a href="#getters-and-setters">Getters and Setters</a>
+                  </li>
+                  <li><a href="#private-methods">Private Methods</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#objects-as-properties">Objects as Properties</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
       <h1 id="classes-and-objects">Classes and Objects</h1>
       <p class="demo">Text Demos</p>
-
       <ul>
         <li>
           <a href="http://localhost/phpbook/section_a/c04/"
@@ -224,7 +226,7 @@
         "
         tabindex="0"
       ><code><span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "Name: </span><span style="color:#E45649;--shiki-dark:#98C379">{</span><span style="color:#E45649;--shiki-dark:#E06C75">$person</span><span style="color:#383A42;--shiki-dark:#ABB2BF">-></span><span style="color:#4078F2;--shiki-dark:#61AFEF">getFullName</span><span style="color:#50A14F;--shiki-dark:#ABB2BF">()</span><span style="color:#E45649;--shiki-dark:#98C379">}</span><span style="color:#50A14F;--shiki-dark:#98C379">&#x3C;br>"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span></code></pre>
-      <h3 id="the-this-keyword">The `$this` Keyword</h3>
+      <h3 id="the-this-keyword">The <code>$this</code> Keyword</h3>
       <ul>
         <li>The <code>$this</code> keyword refers to the current object.</li>
         <li>We use it to access properties and methods inside the class.</li>

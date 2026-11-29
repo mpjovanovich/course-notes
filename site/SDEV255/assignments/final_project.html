@@ -33,6 +33,113 @@
   </head>
   <body class="bg-light">
     <div class="content-wrapper">
+      <div class="toc">
+        <ul>
+          <li>
+            <a href="#final-project-item-assignment-application"
+              >Final Project: Item Assignment Application</a
+            >
+            <ul>
+              <li>
+                <a href="#overview">Overview</a>
+                <ul>
+                  <li><a href="#example-domains">Example Domains</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#user-stories">User Stories</a>
+                <ul>
+                  <li><a href="#as-a-client-user">As a Client User</a></li>
+                  <li><a href="#as-an-admin-user">As an Admin User</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#technical-requirements">Technical Requirements</a>
+                <ul>
+                  <li><a href="#technology-stack">Technology Stack</a></li>
+                </ul>
+              </li>
+              <li><a href="#database-schema">Database Schema</a></li>
+              <li>
+                <a href="#authentication--authorization"
+                  >Authentication &amp; Authorization</a
+                >
+                <ul>
+                  <li><a href="#credentials">Credentials</a></li>
+                  <li><a href="#session-management">Session Management</a></li>
+                  <li>
+                    <a href="#role-based-access-control-page-level"
+                      >Role-Based Access Control (Page Level)</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="#routes--endpoints">Routes &amp; Endpoints</a>
+                <ul>
+                  <li>
+                    <a href="#get-login"><code>GET /login</code></a>
+                  </li>
+                  <li>
+                    <a href="#post-login"><code>POST /login</code></a>
+                  </li>
+                  <li>
+                    <a href="#get-my-items"><code>GET /my-items</code></a>
+                  </li>
+                  <li>
+                    <a href="#get-assign-items"
+                      ><code>GET /assign-items</code></a
+                    >
+                  </li>
+                  <li>
+                    <a href="#post-apiassignments"
+                      ><code>POST /api/assignments</code></a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="#view-requirements">View Requirements</a>
+                <ul>
+                  <li><a href="#ejs-templates">EJS Templates</a></li>
+                  <li>
+                    <a href="#partialcomponent-example"
+                      >Partial/Component Example</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="#error-handling-requirements"
+                  >Error Handling Requirements</a
+                >
+                <ul>
+                  <li>
+                    <a href="#client-side-error-display"
+                      >Client-Side Error Display</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#server-side-error-handling"
+                      >Server-Side Error Handling</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#specific-scenarios-to-handle"
+                      >Specific Scenarios to Handle</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="#optional-enhancements-bonus-points"
+                  >Optional Enhancements (Bonus Points)</a
+                >
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
       <h1 id="final-project-item-assignment-application">
         Final Project: Item Assignment Application
       </h1>
@@ -129,7 +236,9 @@
         constraints and relationships must remain functional.
       </p>
       <hr />
-      <h2 id="authentication--authorization">Authentication & Authorization</h2>
+      <h2 id="authentication--authorization">
+        Authentication &amp; Authorization
+      </h2>
       <h3 id="credentials">Credentials</h3>
       <ul>
         <li>
@@ -170,8 +279,8 @@
         <li>Protect routes as specified in the Routes section below</li>
       </ul>
       <hr />
-      <h2 id="routes--endpoints">Routes & Endpoints</h2>
-      <h3 id="get-login">`GET /login`</h3>
+      <h2 id="routes--endpoints">Routes &amp; Endpoints</h2>
+      <h3 id="get-login"><code>GET /login</code></h3>
       <p><strong>Description</strong>: Displays the login page</p>
       <p><strong>Access</strong>: Public (unauthenticated users only)</p>
       <p><strong>Response</strong>:</p>
@@ -189,7 +298,7 @@
         <li>Error message display area (hidden by default)</li>
       </ul>
       <hr />
-      <h3 id="post-login">`POST /login`</h3>
+      <h3 id="post-login"><code>POST /login</code></h3>
       <p>
         <strong>Description</strong>: Processes login credentials and creates
         session
@@ -235,7 +344,7 @@
         </li>
       </ul>
       <hr />
-      <h3 id="get-my-items">`GET /my-items`</h3>
+      <h3 id="get-my-items"><code>GET /my-items</code></h3>
       <p>
         <strong>Description</strong>: Displays all items assigned to the
         logged-in user
@@ -282,7 +391,7 @@
         </li>
       </ul>
       <hr />
-      <h3 id="get-assign-items">`GET /assign-items`</h3>
+      <h3 id="get-assign-items"><code>GET /assign-items</code></h3>
       <p>
         <strong>Description</strong>: Displays all client-item assignments and
         provides interface to create new assignments
@@ -335,7 +444,7 @@
         <li>Show/hide success or error messages appropriately</li>
       </ul>
       <hr />
-      <h3 id="post-apiassignments">`POST /api/assignments`</h3>
+      <h3 id="post-apiassignments"><code>POST /api/assignments</code></h3>
       <p>
         <strong>Description</strong>: API endpoint to create a new client-item
         assignment

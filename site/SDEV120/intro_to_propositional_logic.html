@@ -42,39 +42,16 @@
               <li>
                 <a href="#logical-connectives">Logical Connectives</a>
                 <ul>
-                  <li>
-                    <a href="#negation-not">Negation (NOT)</a>
-                    <ul>
-                      <li><a href="#example">Example</a></li>
-                    </ul>
-                  </li>
-                  <li>
-                    <a href="#conjunction-and">Conjunction (AND)</a>
-                    <ul>
-                      <li><a href="#example-1">Example</a></li>
-                      <li><a href="#example-2">Example</a></li>
-                    </ul>
-                  </li>
-                  <li>
-                    <a href="#disjunction-or">Disjunction (OR)</a>
-                    <ul>
-                      <li><a href="#example-3">Example</a></li>
-                      <li><a href="#example-4">Example</a></li>
-                    </ul>
-                  </li>
-                  <li>
-                    <a href="#exclusive-or-xor">Exclusive OR (XOR)</a>
-                    <ul>
-                      <li><a href="#example-5">Example</a></li>
-                    </ul>
-                  </li>
+                  <li><a href="#negation-not">Negation (NOT)</a></li>
+                  <li><a href="#conjunction-and">Conjunction (AND)</a></li>
+                  <li><a href="#disjunction-or">Disjunction (OR)</a></li>
+                  <li><a href="#exclusive-or-xor">Exclusive OR (XOR)</a></li>
                 </ul>
               </li>
             </ul>
           </li>
         </ul>
       </div>
-
       <h1 id="propositional-logic">Propositional Logic</h1>
       <figure>
         <img
@@ -87,7 +64,6 @@
           Escher, Bach
         </figcaption>
       </figure>
-
       <p>
         A <strong>proposition</strong> is a statement with some truth value -
         either true or false.
@@ -189,7 +165,6 @@
           </tbody>
         </table>
       </div>
-
       <p><strong>Symbol</strong>: ¬</p>
       <p>
         <strong>Description</strong>: Returns the opposite truth value of
@@ -204,7 +179,6 @@
           <p>¬P</p>
         </div>
       </details>
-
       <h3 id="conjunction-and">Conjunction (AND)</h3>
       <div class="lastColResult">
         <table>
@@ -239,7 +213,6 @@
           </tbody>
         </table>
       </div>
-
       <p><strong>Symbol</strong>: ∧</p>
       <p>
         <strong>Description</strong>: Evaluates to true if all propositions are
@@ -249,7 +222,7 @@
         <strong>Used When</strong>: You hear the word &quot;and&quot; or
         &quot;is&quot;.
       </p>
-      <h4 id="example">Example</h4>
+      <h4 id="example-1">Example</h4>
       <details>
         <summary>Express using propositions: "It is raining and cold".</summary>
         <div>
@@ -258,8 +231,7 @@
           <p>P ∧ Q</p>
         </div>
       </details>
-
-      <h4 id="example">Example</h4>
+      <h4 id="example-2">Example</h4>
       <details>
         <summary>Express using propositions: "Spot is a dog".</summary>
         <div>
@@ -268,7 +240,6 @@
           <p>Spot ∧ Dog</p>
         </div>
       </details>
-
       <h3 id="disjunction-or">Disjunction (OR)</h3>
       <div class="lastColResult">
         <table>
@@ -303,14 +274,13 @@
           </tbody>
         </table>
       </div>
-
       <p><strong>Symbol</strong>: ∨</p>
       <p>
         <strong>Description</strong>: Evaluates to true if any proposition is
         true.
       </p>
       <p><strong>Used When</strong>: You hear the word &quot;or&quot;.</p>
-      <h4 id="example">Example</h4>
+      <h4 id="example-3">Example</h4>
       <details>
         <summary>
           Express using propositions: "It is raining or cold (possibly both)".
@@ -321,8 +291,7 @@
           <p>P ∨ Q</p>
         </div>
       </details>
-
-      <h4 id="example">Example</h4>
+      <h4 id="example-4">Example</h4>
       <p>Karen is an Ivy Tech student or a Purdue student.</p>
       <details>
         <summary>
@@ -335,7 +304,6 @@
           <p>KarenIvyStudent ∨ KarenPurdueStudent</p>
         </div>
       </details>
-
       <h3 id="exclusive-or-xor">Exclusive OR (XOR)</h3>
       <div class="lastColResult">
         <table>
@@ -370,7 +338,6 @@
           </tbody>
         </table>
       </div>
-
       <p><strong>Symbol</strong>: ⊕</p>
       <p>
         <strong>Description</strong>: Evaluates to true if one and only one
@@ -380,7 +347,7 @@
         <strong>Used When</strong>: You hear the word &quot;either&quot;, or it
         is implied in the context.
       </p>
-      <h4 id="example">Example</h4>
+      <h4 id="example-5">Example</h4>
       <details>
         <summary>
           Express using propositions: "Ted either went to the store or the
@@ -392,7 +359,6 @@
           <p>P ⊕ Q</p>
         </div>
       </details>
-
       <!-- ### Conditional / Implication (IF) | P     | Q     | P → Q | | :---- | :---- | ----: | | True  | True  |  True | | True  | False | False | | False | True  |  True | | False | False |  True | **Symbol**: → or ⇒ **Python**: `if` **Description**: Evaluates to true if a condition implies the truth of another proposition (if P is true than Q must also be true).  Read as "P implies Q" or "If P, then Q".  **Used When**: You hear the word "if" or "is".  #### Example <details> <summary> Express using propositions: "If it is raining, then Bill uses an umbrella." </summary> <div> <p>Let P = It is raining.</p> <p>Let Q = Bill uses an umbrella.</p> <p>P → Q</p> </div> </details> ### Biconditional (IFF) | P     | Q     | P ↔ Q | | :---- | :---- | ----: | | True  | True  |  True | | True  | False | False | | False | True  | False | | False | False |  True | **Symbol**: ↔ or ⇔ **Python**: doesn't exist
 
 **Description**: Evaluates to true if both propositions always have the same truth value. This implies that both propositions are either true or false.

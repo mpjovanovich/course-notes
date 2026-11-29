@@ -33,44 +33,42 @@
   </head>
   <body class="bg-light">
     <div class="content-wrapper">
-      <ul>
-        <li>
-          <a href="#sanitization">Sanitization</a>
-          <ul>
-            <li>
-              <a href="#validation-vs-sanitization"
-                >Validation vs Sanitization</a
-              >
-            </li>
-            <li>
-              <a href="#purpose-of-sanitization">Purpose of Sanitization</a>
-            </li>
-            <li>
-              <a href="#removing-unwanted-values">Removing Unwanted Values</a>
-              <ul>
-                <li><a href="#trim">trim()</a></li>
-                <li><a href="#strip_tags">strip_tags()</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="#escaping-values">Escaping Values</a>
-              <ul>
-                <li>
-                  <a href="#cross-site-scripting-xss"
-                    >Cross-Site Scripting (XSS)</a
-                  >
-                  <ul>
-                    <li><a href="#how-xss-works">How XSS Works</a></li>
-                    <li><a href="#xss-example">XSS Example</a></li>
-                  </ul>
-                </li>
-                <li><a href="#htmlspecialchars">htmlspecialchars()</a></li>
-              </ul>
-            </li>
-            <li><a href="#topics-for-later">Topics for Later</a></li>
-          </ul>
-        </li>
-      </ul>
+      <div class="toc">
+        <ul>
+          <li>
+            <a href="#sanitization">Sanitization</a>
+            <ul>
+              <li>
+                <a href="#validation-vs-sanitization"
+                  >Validation vs Sanitization</a
+                >
+              </li>
+              <li>
+                <a href="#purpose-of-sanitization">Purpose of Sanitization</a>
+              </li>
+              <li>
+                <a href="#removing-unwanted-values">Removing Unwanted Values</a>
+                <ul>
+                  <li><a href="#trim">trim()</a></li>
+                  <li><a href="#strip_tags">strip_tags()</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#escaping-values">Escaping Values</a>
+                <ul>
+                  <li>
+                    <a href="#cross-site-scripting-xss"
+                      >Cross-Site Scripting (XSS)</a
+                    >
+                  </li>
+                  <li><a href="#htmlspecialchars">htmlspecialchars()</a></li>
+                </ul>
+              </li>
+              <li><a href="#topics-for-later">Topics for Later</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
       <h1 id="sanitization">Sanitization</h1>
       <h2 id="validation-vs-sanitization">Validation vs Sanitization</h2>
       <p>
@@ -154,7 +152,6 @@
       <figure>
         <img src="images/hacker.jpg" alt="" style="width: 40%; height: auto" />
       </figure>
-
       <ol start="2">
         <li>
           <p>
@@ -186,10 +183,8 @@
           style="width: 40%; height: auto"
         />
       </figure>
-
       <h4 id="xss-example">XSS Example</h4>
       <p class="demo">Walkthrough</p>
-
       <p>
         <a href="http://localhost/phpbook/section_b/c06/"
           >Text: Example of an XSS Attack</a

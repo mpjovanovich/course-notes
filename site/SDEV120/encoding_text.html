@@ -51,23 +51,6 @@
                     <a href="#what-kinds-of-characters"
                       >What Kinds of Characters?</a
                     >
-                    <ul>
-                      <li>
-                        <a href="#control-characters">Control Characters</a>
-                      </li>
-                      <li>
-                        <a href="#printable-characters">Printable Characters</a>
-                        <ul>
-                          <li><a href="#numbers">Numbers</a></li>
-                          <li><a href="#letters">Letters</a></li>
-                          <li>
-                            <a href="#punctuation-and-symbols"
-                              >Punctuation and Symbols</a
-                            >
-                          </li>
-                        </ul>
-                      </li>
-                    </ul>
                   </li>
                 </ul>
               </li>
@@ -76,45 +59,11 @@
                   >Unicode (Universal Character Set)</a
                 >
                 <ul>
-                  <li>
-                    <a href="#how-many-values-1">How many values?</a>
-                    <ul>
-                      <li>
-                        <a href="#utf-8-8-bit-unicode-transformation-format"
-                          >UTF-8 (8-bit Unicode Transformation Format)</a
-                        >
-                      </li>
-                      <li>
-                        <a href="#utf-16-16-bit-unicode-transformation-format"
-                          >UTF-16 (16-bit Unicode Transformation Format)</a
-                        >
-                      </li>
-                      <li>
-                        <a href="#utf-32-32-bit-unicode-transformation-format"
-                          >UTF-32 (32-bit Unicode Transformation Format)</a
-                        >
-                      </li>
-                    </ul>
-                  </li>
+                  <li><a href="#how-many-values-1">How many values?</a></li>
                   <li>
                     <a href="#what-kinds-of-additional-characters"
                       >What Kinds of (additional) Characters?</a
                     >
-                    <ul>
-                      <li>
-                        <a href="#scripts-writing-systems"
-                          >Scripts (writing systems)</a
-                        >
-                      </li>
-                      <li>
-                        <a href="#mathematical-symbols">Mathematical symbols</a>
-                      </li>
-                      <li><a href="#currency">Currency</a></li>
-                      <li>
-                        <a href="#notational-systems">Notational Systems</a>
-                      </li>
-                      <li><a href="#emojis">Emojis</a></li>
-                    </ul>
                   </li>
                   <li><a href="#usage">Usage</a></li>
                 </ul>
@@ -123,7 +72,6 @@
           </li>
         </ul>
       </div>
-
       <h1 id="encoding-text-for-computing">Encoding Text for Computing</h1>
       <figure>
         <img
@@ -132,13 +80,11 @@
           style="width: 40%; height: auto"
         />
       </figure>
-
       <p>
         A computer can only store numbers, so we need a way to represent text as
         numbers.
       </p>
       <p class="demo">Demo:</p>
-
       <ul>
         <li>m02_letter_is_capital.py</li>
       </ul>
@@ -198,7 +144,7 @@
       <h2 id="unicode-universal-character-set">
         Unicode (Universal Character Set)
       </h2>
-      <h3 id="how-many-values">How many values?</h3>
+      <h3 id="how-many-values-1">How many values?</h3>
       <p>
         As of Unicode 15.1, there are 157,492 characters in the Unicode Standard
       </p>
@@ -330,10 +276,10 @@
           Arrows
           <ul>
             <li>
-              ← → ↑ ↓ ↔ ↕ ↖ ↗ ↘ ↙ ↚ ↛ ↜ ↝ ↞ ↟ ↠ ↡ ↢ ↣ ↤ ↥ ↦ ↧ ↨ ↩ ↪ ↫ ↬
-              ↭ ↮ ↯ ↰ ↱ ↲ ↳ ↴ ↵ ↶ ↷ ↸ ↹ ↺ ↻ ↼ ↽ ↾ ↿ ⇀ ⇁ ⇂ ⇃ ⇄ ⇅ ⇆ ⇇ ⇈ ⇉ ⇊ ⇋ ⇌ ⇍
-              ⇎ ⇏ ⇐ ⇒ ⇑ ⇓ ⇔ ⇕ ⇖ ⇗ ⇘ ⇙ ⇚ ⇛ ⇜ ⇝ ⇞ ⇟ ⇠ ⇡ ⇢ ⇣ ⇤ ⇥ ⇦ ⇧ ⇨ ⇩ ⇪ ⇫ ⇬ ⇭ ⇮
-              ⇯ ⇰ ⇱ ⇲ ⇳ ⇴ ⇵ ⇶ ⇷ ⇸ ⇹ ⇺ ⇻ ⇼ ⇽ ⇾ ⇿
+              ← → ↑ ↓ ↔ ↕ ↖ ↗ ↘ ↙ ↚ ↛ ↜ ↝ ↞ ↟ ↠ ↡ ↢ ↣ ↤ ↥ ↦ ↧ ↨ ↩ ↪ ↫ ↬ ↭ ↮ ↯ ↰
+              ↱ ↲ ↳ ↴ ↵ ↶ ↷ ↸ ↹ ↺ ↻ ↼ ↽ ↾ ↿ ⇀ ⇁ ⇂ ⇃ ⇄ ⇅ ⇆ ⇇ ⇈ ⇉ ⇊ ⇋ ⇌ ⇍ ⇎ ⇏ ⇐ ⇒
+              ⇑ ⇓ ⇔ ⇕ ⇖ ⇗ ⇘ ⇙ ⇚ ⇛ ⇜ ⇝ ⇞ ⇟ ⇠ ⇡ ⇢ ⇣ ⇤ ⇥ ⇦ ⇧ ⇨ ⇩ ⇪ ⇫ ⇬ ⇭ ⇮ ⇯ ⇰ ⇱ ⇲
+              ⇳ ⇴ ⇵ ⇶ ⇷ ⇸ ⇹ ⇺ ⇻ ⇼ ⇽ ⇾ ⇿
             </li>
           </ul>
         </li>

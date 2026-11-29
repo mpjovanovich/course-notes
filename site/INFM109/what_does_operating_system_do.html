@@ -40,18 +40,26 @@
               >What does an Operating System Do?</a
             >
             <ul>
-              <li><a href="#access-to-hardware">Access to Hardware</a></li>
-              <li><a href="#process-management">Process Management</a></li>
+              <li><a href="#resource-brokering">Resource Brokering</a></li>
+              <li>
+                <a href="#process-management">Process Management</a>
+                <ul>
+                  <li><a href="#virtual-memory">Virtual Memory</a></li>
+                  <li><a href="#safe-memory-access">Safe Memory Access</a></li>
+                  <li><a href="#process-isolation">Process Isolation</a></li>
+                </ul>
+              </li>
               <li>
                 <a href="#memory-management">Memory Management</a>
                 <ul>
                   <li><a href="#paging">Paging</a></li>
                   <li>
+                    <a href="#controlling-privileges">Controlling Privileges</a>
+                  </li>
+                  <li>
                     <a href="#paging-and-swap-space">Paging and Swap Space</a>
                   </li>
                   <li><a href="#thrashing">Thrashing</a></li>
-                  <li><a href="#virtual-memory">Virtual Memory</a></li>
-                  <li><a href="#safe-memory-access">Safe Memory Access</a></li>
                 </ul>
               </li>
               <li>
@@ -84,7 +92,6 @@
           </li>
         </ul>
       </div>
-
       <h1 id="what-does-an-operating-system-do">
         What does an Operating System Do?
       </h1>
@@ -117,7 +124,6 @@
           />
         </span>
       </figure>
-
       <h2 id="process-management">Process Management</h2>
       <p>
         A <strong>process</strong> is a program in execution. Each process gets
@@ -178,7 +184,6 @@
           execution?
         </p>
       </div>
-
       <h3 id="virtual-memory">Virtual Memory</h3>
       <p>
         In early computers, programs had to know exactly where their data was
@@ -225,7 +230,6 @@
             />
           </span>
         </figure>
-
         <p>
           One of the most important jobs of the OS is to protect the memory of
           one program from another. A user program cannot directly access memory
@@ -242,7 +246,6 @@
           control of the system.
         </p>
       </div>
-
       <h3 id="process-isolation">Process Isolation</h3>
       <figure>
         <span>
@@ -252,7 +255,6 @@
           />
         </span>
       </figure>
-
       <h2 id="memory-management">Memory Management</h2>
       <h3 id="paging">Paging</h3>
       <figure>
@@ -263,7 +265,6 @@
           />
         </span>
       </figure>
-
       <p>
         The data from running programs must first be loaded into
         <strong>memory</strong> (RAM) before the CPU can use them, but we
@@ -294,7 +295,6 @@
             <img src="images/privilege-rings.png" style="height: auto" />
           </span>
         </figure>
-
         <p>
           Programs are said to run in either <strong>user mode</strong> or
           <strong>kernel mode</strong>.
@@ -314,7 +314,6 @@
             />
           </span>
         </figure>
-
         <p>
           Paging works much like taking books from a shelf. If your program is
           an encyclopedia, here&#39;s how the different storage components map
@@ -352,7 +351,6 @@
           </tbody>
         </table>
       </div>
-
       <div class="focusContent lookout">
         <h3 id="thrashing">Thrashing</h3>
         <p>
@@ -365,7 +363,6 @@
         </p>
         <p>A large swap file is not a substitute for more RAM!</p>
       </div>
-
       <h2 id="multitasking-os">Multitasking OS</h2>
       <figure>
         <span>
@@ -375,7 +372,6 @@
           />
         </span>
       </figure>
-
       <p>
         Early operating systems were <strong>single-tasking</strong> - they
         could only run one program at a time. A program may take two minutes to
@@ -413,7 +409,6 @@
           the OS. This tells it that it&#39;s time to switch to another task.
         </p>
       </div>
-
       <div class="focusContent lookout">
         <h3 id="multitasking-vs-parallel-processing">
           Multitasking vs Parallel Processing
@@ -431,7 +426,6 @@
           the same time.
         </p>
       </div>
-
       <h2 id="inputoutput-io">Input/Output (IO)</h2>
       <p>The OS also manages the input and output devices.</p>
       <h3 id="buffers">Buffers</h3>
@@ -443,7 +437,6 @@
           />
         </span>
       </figure>
-
       <p>
         The OS can allocate <strong>buffers</strong> to store data that is being
         transferred between the device and the computer. Buffers are temporary
@@ -494,7 +487,6 @@
           system&#39;s standard way of handling input.
         </p>
       </div>
-
       <h2 id="file-systems">File Systems</h2>
       <p>
         A <strong>file system</strong> is a way of organizing and storing files
@@ -530,7 +522,6 @@
             />
           </span>
         </figure>
-
         <p>
           A physical disk drive can be divided into multiple logical sections
           called
@@ -545,7 +536,6 @@
           <li>Separate system files from user data</li>
         </ul>
       </div>
-
       <div class="focusContent exercise">
         <p><strong>Daily Check-in:</strong></p>
         <p>

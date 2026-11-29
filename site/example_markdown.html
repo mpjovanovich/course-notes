@@ -33,16 +33,25 @@
   </head>
   <body class="bg-light">
     <div class="content-wrapper">
-      <!-- This is called the "yaml frontmatter". Nothing can go before it. -->
-
-      <!-- base.html will add title from above as an h1 here.> -->
-
-      <!--
+      <div class="toc">
+        <ul>
+          <li>
+            <a href="#this-is-an-h1">This is an h1</a>
+            <ul>
+              <li>
+                <a href="#this-is-an-h2">This is an h2</a>
+                <ul>
+                  <li><a href="#this-is-an-h3">This is an h3</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <!-- This is called the "yaml frontmatter". Nothing can go before it. --><!-- base.html will add title from above as an h1 here.> --><!--
     Use img HTML tag instead of markdown. Markdown isn't flexible enough - need to be able to resize images quickly.
     Not sure why the transform is leaving original size bounding box, but can probably fix with CSS.
--->
-
-      <!-- The wrapper span is needed to allow the image to be resized... who knows why. -->
+--><!-- The wrapper span is needed to allow the image to be resized... who knows why. -->
       <!-- use "fig" snippet -->
       <figure>
         <img
@@ -51,12 +60,9 @@
           style="width: 35%; height: auto"
         />
       </figure>
-
       <!-- hr -->
-
       <hr />
       <!-- use "href" snippet -->
-
       <p>
         Link to VS code extension:
         <a href="https://github.com/yzhang-gh/vscode-markdown"
@@ -119,7 +125,6 @@
           <p>One that has a spoiler answer.</p>
         </div>
       </details>
-
       <table>
         <thead>
           <tr>

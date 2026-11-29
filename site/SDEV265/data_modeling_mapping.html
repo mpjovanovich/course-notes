@@ -33,6 +33,39 @@
   </head>
   <body class="bg-light">
     <div class="content-wrapper">
+      <div class="toc">
+        <ul>
+          <li>
+            <a href="#data-modeling">Data Modeling</a>
+            <ul>
+              <li>
+                <a href="#database">Database</a>
+                <ul>
+                  <li>
+                    <a href="#entity-relationship-diagram-erd"
+                      >Entity-Relationship Diagram (ERD)</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="#software-application">Software Application</a>
+                <ul>
+                  <li><a href="#class-diagram">Class Diagram</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#object-relational-mapping-orm"
+                  >Object-Relational Mapping (ORM)</a
+                >
+                <ul>
+                  <li><a href="#case-studies">Case Studies</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
       <blockquote>
         <p>
           &quot;A database is not just a collection of data, it&#39;s a
@@ -40,51 +73,6 @@
           ask&quot; -Fred Brooks, former IBM Fellow
         </p>
       </blockquote>
-      <ul>
-        <li>
-          <a href="#data-modeling">Data Modeling</a>
-          <ul>
-            <li>
-              <a href="#database">Database</a>
-              <ul>
-                <li>
-                  <a href="#entity-relationship-diagram-erd"
-                    >Entity-Relationship Diagram (ERD)</a
-                  >
-                  <ul>
-                    <li><a href="#cardinality">Cardinality</a></li>
-                    <li>
-                      <a href="#crows-foot-notation"
-                        >Crow&#39;s Foot Notation</a
-                      >
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#software-application">Software Application</a>
-              <ul>
-                <li><a href="#class-diagram">Class Diagram</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="#object-relational-mapping-orm"
-                >Object-Relational Mapping (ORM)</a
-              >
-              <ul>
-                <li>
-                  <a href="#case-studies">Case Studies</a>
-                  <ul>
-                    <li><a href="#example-1">Example 1</a></li>
-                    <li><a href="#example-2">Example 2</a></li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-          </ul>
-        </li>
-      </ul>
       <h1 id="data-modeling">Data Modeling</h1>
       <p>
         <strong>Data models</strong> are used to define and organize structured
@@ -226,7 +214,7 @@
           </ul>
         </li>
       </ul>
-      <h4 id="crows-foot-notation">Crow's Foot Notation</h4>
+      <h4 id="crows-foot-notation">Crow&#39;s Foot Notation</h4>
       <p>
         <strong>Crow&#39;s Foot Notation</strong> is a visual representation of
         cardinality.
@@ -238,9 +226,7 @@
           style="width: 90%; height: auto"
         />
       </figure>
-
       <p class="demo">Exercise:</p>
-
       <p>
         Use Crow&#39;s Foot Notation to model some of the above relationships.
       </p>
@@ -253,7 +239,6 @@
           style="width: 100%; height: auto"
         />
       </figure>
-
       <p>Shows:</p>
       <ul>
         <li>Classes in a system</li>
@@ -273,7 +258,6 @@
         programming language.
       </p>
       <br />
-
       <p><em>Typical case, retrieval:</em></p>
       <ul>
         <li>Software application queries a database.</li>
@@ -284,7 +268,6 @@
         </li>
       </ul>
       <br />
-
       <p><em>Typical case, storage:</em></p>
       <ul>
         <li>Software application creates or updates an object.</li>
@@ -326,9 +309,7 @@
       </p>
       <p>Person class has a dictionary of addresses - one per type.</p>
       <br />
-
       <p class="demo">Walkthrough:</p>
-
       <p>Draw ERD and class diagram for the following entities.</p>
       <table>
         <thead>
@@ -409,7 +390,6 @@
         </tbody>
       </table>
       <p class="demo">Demo:</p>
-
       <p>
         <a href="https://github.com/mpjovanovich/python_ocr_demo"
           >Python OCR Demo</a

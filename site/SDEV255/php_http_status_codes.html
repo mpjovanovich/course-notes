@@ -33,38 +33,40 @@
   </head>
   <body class="bg-light">
     <div class="content-wrapper">
-      <ul>
-        <li>
-          <a href="#http-status-codes">HTTP Status Codes</a>
-          <ul>
-            <li>
-              <a href="#common-status-codes-for-php"
-                >Common Status Codes for PHP:</a
-              >
-            </li>
-            <li>
-              <a href="#viewing-in-developer-tools"
-                >Viewing in Developer Tools</a
-              >
-            </li>
-          </ul>
-        </li>
-        <li>
-          <a href="#how-the-php-interpreter-handles-http-status-codes"
-            >How the PHP Interpreter Handles HTTP Status Codes</a
-          >
-          <ul>
-            <li>
-              <a href="#php-http_response_code-function"
-                >PHP http_response_code() Function</a
-              >
-              <ul>
-                <li><a href="#examples">Examples</a></li>
-              </ul>
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <div class="toc">
+        <ul>
+          <li>
+            <a href="#http-status-codes">HTTP Status Codes</a>
+            <ul>
+              <li>
+                <a href="#common-status-codes-for-php"
+                  >Common Status Codes for PHP:</a
+                >
+              </li>
+              <li>
+                <a href="#viewing-in-developer-tools"
+                  >Viewing in Developer Tools</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li>
+            <a href="#how-the-php-interpreter-handles-http-status-codes"
+              >How the PHP Interpreter Handles HTTP Status Codes</a
+            >
+            <ul>
+              <li>
+                <a href="#php-http_response_code-function"
+                  >PHP http_response_code() Function</a
+                >
+                <ul>
+                  <li><a href="#examples">Examples</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
       <h1 id="http-status-codes">HTTP Status Codes</h1>
       <ul>
         <li>Sent by the server to the client in the response header.</li>
@@ -135,7 +137,6 @@
           <p>Dev Tools</p>
         </figcaption>
       </figure>
-
       <h1 id="how-the-php-interpreter-handles-http-status-codes">
         How the PHP Interpreter Handles HTTP Status Codes
       </h1>

@@ -33,35 +33,34 @@
   </head>
   <body class="bg-light">
     <div class="content-wrapper">
-      <ul>
-        <li>
-          <a href="#asynchronous-code">Asynchronous Code</a>
-          <ul>
-            <li>
-              <a href="#blocking-code">Blocking Code</a>
-              <ul>
-                <li><a href="#io-bound">I/O Bound</a></li>
-                <li><a href="#cpu-bound">CPU Bound</a></li>
-                <li><a href="#async-to-the-rescue">Async to the Rescue</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="#asynchronous-code-in-javascript"
-                >Asynchronous Code in JavaScript</a
-              >
-              <ul>
-                <li><a href="#promise">Promise</a></li>
-                <li>
-                  <a href="#then">Then</a>
-                  <ul>
-                    <li><a href="#examples">Examples</a></li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <div class="toc">
+        <ul>
+          <li>
+            <a href="#asynchronous-code">Asynchronous Code</a>
+            <ul>
+              <li>
+                <a href="#blocking-code">Blocking Code</a>
+                <ul>
+                  <li><a href="#io-bound">I/O Bound</a></li>
+                  <li><a href="#cpu-bound">CPU Bound</a></li>
+                  <li>
+                    <a href="#async-to-the-rescue">Async to the Rescue</a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="#asynchronous-code-in-javascript"
+                  >Asynchronous Code in JavaScript</a
+                >
+                <ul>
+                  <li><a href="#promise">Promise</a></li>
+                  <li><a href="#then">Then</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
       <h1 id="asynchronous-code">Asynchronous Code</h1>
       <p>
         <strong>Syncronous</strong> code is executed in sequence - each
@@ -163,7 +162,6 @@
       </ul>
       <h4 id="examples">Examples</h4>
       <p class="demo">Simulate an I/O or CPU bound operation.</p>
-
       <p>
         We&#39;re mostly concerned with consuming promises, but here&#39;s an
         example of a function that returns a promise.
@@ -190,7 +188,6 @@
 <span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  });</span></span>
 <span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">&#x3C;!--</span><span style="color:#986801;--shiki-dark:#E5C07B">DOTMARK_DIV</span><span style="color:#0184BC;--shiki-dark:#56B6C2">&#x3C;/</span><span style="color:#383A42;--shiki-dark:#E06C75">div</span><span style="color:#0184BC;--shiki-dark:#56B6C2">></span><span style="color:#986801;--shiki-dark:#E5C07B">DOTMARK_DIV</span><span style="color:#0184BC;--shiki-dark:#56B6C2">--></span></span></code></pre>
       <p class="demo">Example: Run an async operation to avoid blocking</p>
-
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
         style="
@@ -208,7 +205,6 @@
 <span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">console</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"Doing other work..."</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
 <span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">console</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"Doing even more work..."</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span></code></pre>
       <p class="demo">Example: Run several async operations</p>
-
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
         style="
@@ -227,7 +223,6 @@
 <span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#986801;--shiki-dark:#E5C07B"> p3</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "Process C"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">longRunningOperation</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#E06C75">p3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">then</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(() </span><span style="color:#A626A4;--shiki-dark:#C678DD">=></span><span style="color:#383A42;--shiki-dark:#E5C07B"> console</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">`Finished </span><span style="color:#CA1243;--shiki-dark:#C678DD">${</span><span style="color:#383A42;--shiki-dark:#E06C75">p3</span><span style="color:#CA1243;--shiki-dark:#C678DD">}</span><span style="color:#50A14F;--shiki-dark:#98C379">`</span><span style="color:#383A42;--shiki-dark:#ABB2BF">));</span></span></code></pre>
       <p class="demo">Example: Chain several async operations</p>
-
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
         style="
@@ -249,7 +244,6 @@
 <span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  })</span></span>
 <span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">then</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(() </span><span style="color:#A626A4;--shiki-dark:#C678DD">=></span><span style="color:#383A42;--shiki-dark:#E5C07B"> console</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">`Finished all processes.`</span><span style="color:#383A42;--shiki-dark:#ABB2BF">));</span></span></code></pre>
       <p class="demo">Example: Returning a value</p>
-
       <p>The <code>then</code> method can also return a value.</p>
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
@@ -276,7 +270,6 @@
 <span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// Call it once...</span></span>
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">chainedWorkFunction</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">then</span><span style="color:#383A42;--shiki-dark:#ABB2BF">((</span><span style="color:#383A42;font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">=></span><span style="color:#383A42;--shiki-dark:#E5C07B"> console</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">`Final value: </span><span style="color:#CA1243;--shiki-dark:#C678DD">${</span><span style="color:#383A42;--shiki-dark:#E06C75">result</span><span style="color:#CA1243;--shiki-dark:#C678DD">}</span><span style="color:#50A14F;--shiki-dark:#98C379">`</span><span style="color:#383A42;--shiki-dark:#ABB2BF">));</span></span></code></pre>
       <p class="demo">Example: Chaining returned values</p>
-
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
         style="

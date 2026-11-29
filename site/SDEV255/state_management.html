@@ -33,45 +33,33 @@
   </head>
   <body class="bg-light">
     <div class="content-wrapper">
-      <ul>
-        <li>
-          <a href="#state-management">State Management</a>
-          <ul>
-            <li><a href="#http-cache">HTTP Cache</a></li>
-            <li>
-              <a href="#javascript-web-storage">JavaScript: Web Storage</a>
-              <ul>
-                <li><a href="#description">Description</a></li>
-                <li><a href="#use-cases">Use Cases</a></li>
-                <li><a href="#examples">Examples</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="#cookies">Cookies</a>
-              <ul>
-                <li><a href="#description-1">Description</a></li>
-                <li><a href="#use-cases-1">Use Cases</a></li>
-                <li>
-                  <a href="#why-the-bad-rap">Why the Bad Rap?</a>
-                  <ul>
-                    <li><a href="#privacy-concerns">Privacy concerns</a></li>
-                    <li><a href="#security-concerns">Security Concerns</a></li>
-                    <li>
-                      <a href="#performance-concerns">Performance Concerns</a>
-                    </li>
-                    <li>
-                      <a href="#so-uh-should-i-accept-cookies"
-                        >So uh... Should I Accept Cookies?</a
-                      >
-                    </li>
-                  </ul>
-                </li>
-                <li><a href="#examples-1">Examples</a></li>
-              </ul>
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <div class="toc">
+        <ul>
+          <li>
+            <a href="#state-management">State Management</a>
+            <ul>
+              <li><a href="#http-cache">HTTP Cache</a></li>
+              <li>
+                <a href="#javascript-web-storage">JavaScript: Web Storage</a>
+                <ul>
+                  <li><a href="#description">Description</a></li>
+                  <li><a href="#use-cases">Use Cases</a></li>
+                  <li><a href="#examples">Examples</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#cookies">Cookies</a>
+                <ul>
+                  <li><a href="#description-1">Description</a></li>
+                  <li><a href="#use-cases-1">Use Cases</a></li>
+                  <li><a href="#why-the-bad-rap">Why the Bad Rap?</a></li>
+                  <li><a href="#examples-1">Examples</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
       <figure>
         <img
           src="https://opendoorsorganizing.com/wp-content/uploads/2020/08/Portfolio-Cover-Shot-Before-3.jpg"
@@ -79,7 +67,6 @@
           style="width: 60%; height: auto"
         />
       </figure>
-
       <h1 id="state-management">State Management</h1>
       <p>
         <strong>State</strong> is the condition of a system / application at a
@@ -102,7 +89,6 @@
           />
         </span>
       </figure>
-
       <p>
         <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching"
           >HTTP Caching</a
@@ -204,13 +190,12 @@
         </span>
         <figcaption>World's Largest Cookie</figcaption>
       </figure>
-
       <p>
         <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies"
           >HTTP Cookies</a
         >
       </p>
-      <h3 id="description">Description</h3>
+      <h3 id="description-1">Description</h3>
       <p>
         <strong>Purpose:</strong> Store small pieces of data that need to be
         sent back to the server with subsequent requests.
@@ -235,7 +220,7 @@
       <p>
         <strong><em>Do not store sensitive data in cookies.</em></strong>
       </p>
-      <h3 id="use-cases">Use Cases</h3>
+      <h3 id="use-cases-1">Use Cases</h3>
       <ul>
         <li>Retaining user login for duration of session</li>
         <li>User preferences / personalization</li>
@@ -303,7 +288,7 @@
         browsers and privacy laws.
       </p>
       <p>E.g: Domain and path restrictions, SameSite attribute</p>
-      <h3 id="examples">Examples</h3>
+      <h3 id="examples-1">Examples</h3>
       <p>
         Can set a cookie on the server side with PHP (or other server-side
         languages).

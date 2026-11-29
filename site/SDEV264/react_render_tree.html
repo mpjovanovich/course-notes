@@ -33,19 +33,21 @@
   </head>
   <body class="bg-light">
     <div class="content-wrapper">
+      <div class="toc">
+        <ul>
+          <li>
+            <a href="#the-render-tree">The Render Tree</a>
+            <ul>
+              <li>
+                <a href="#updating-the-render-tree">Updating the Render Tree</a>
+              </li>
+              <li><a href="#optimized-rendering">Optimized Rendering</a></li>
+              <li><a href="#state-hoisting">State Hoisting</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
       <h1 id="the-render-tree">The Render Tree</h1>
-      <ul>
-        <li>
-          <a href="#the-render-tree">The Render Tree</a>
-          <ul>
-            <li>
-              <a href="#updating-the-render-tree">Updating the Render Tree</a>
-            </li>
-            <li><a href="#optimized-rendering">Optimized Rendering</a></li>
-            <li><a href="#state-hoisting">State Hoisting</a></li>
-          </ul>
-        </li>
-      </ul>
       <p>Recall that in HTML we have a Document Object Model (DOM) tree.</p>
       <ul>
         <li>Hierarchical structure of elements</li>
@@ -75,7 +77,6 @@
           style="width: 75%; height: auto"
         />
       </figure>
-
       <p>
         React native uses the operating system&#39;s native rendering engine to
         render the user interface.

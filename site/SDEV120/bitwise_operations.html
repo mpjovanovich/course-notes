@@ -39,8 +39,16 @@
             <a href="#bitwise-operations">Bitwise Operations</a>
             <ul>
               <li><a href="#operator-symbols">Operator Symbols</a></li>
+              <li><a href="#bitmasking">Bitmasking</a></li>
               <li>
-                <a href="#bitmasking">Bitmasking</a>
+                <a href="#working-in-bytes">Working in Bytes</a>
+                <ul>
+                  <li><a href="#decimal-bytes">Decimal Bytes</a></li>
+                  <li><a href="#hexadecimal-bytes">Hexadecimal Bytes</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#applications">Applications</a>
                 <ul>
                   <li>
                     <a href="#graphics-applications">Graphics Applications</a>
@@ -50,14 +58,13 @@
                       >Networking Applications</a
                     >
                   </li>
+                  <li><a href="#boolean-flags">Boolean Flags</a></li>
                 </ul>
               </li>
-              <li><a href="#boolean-flags">Boolean Flags</a></li>
             </ul>
           </li>
         </ul>
       </div>
-
       <h1 id="bitwise-operations">Bitwise Operations</h1>
       <p>
         Many times in computing, we need to manipulate individual bits of data.
@@ -179,7 +186,6 @@
           <em>Result:</em> <strong><code>00001101</code></strong>
         </p>
       </div>
-
       <div
         class="focusContent example mathTable hideHeaderRow firstColLabels lastRowResult"
       >
@@ -246,7 +252,6 @@
           <em>Result:</em> <strong><code>00101111</code></strong>
         </p>
       </div>
-
       <h2 id="working-in-bytes">Working in Bytes</h2>
       <p>
         Recall that a byte is 8 bits. In many cases, the most common way to
@@ -381,7 +386,6 @@
           >
         </p>
       </div>
-
       <h3 id="networking-applications">Networking Applications</h3>
       <h4 id="mac-address">MAC Address</h4>
       <p>
@@ -439,7 +443,6 @@
           tabindex="0"
         ><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">ifconfig</span></span></code></pre>
       </div>
-
       <hr />
       <h4 id="subnet-masking">Subnet Masking</h4>
       <p>
@@ -480,7 +483,6 @@
           Network portion = <strong><code>192.168.1.0</code></strong>
         </p>
       </div>
-
       <h3 id="boolean-flags">Boolean Flags</h3>
       <p>
         A <strong>bit array</strong> is a data structure that uses a single byte
