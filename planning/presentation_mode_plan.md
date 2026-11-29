@@ -55,11 +55,12 @@ Done when a grouping rule is chosen.
 
 Done when you can walk through a whole page and back using only the keyboard.
 
-### 3. Keep the URL and links in step
+### 3. Keep the URL and links in step (done)
 
 - Update the URL hash on each screen change, without adding history entries.
 - TOC and in-page links open the screen containing their target, including deeper
-  headings and repeat clicks on the same link.
+  headings and repeat clicks on the same link. A TOC selection closes the TOC
+  panel.
 - Opening or reloading a URL with a hash, then entering the mode, starts there.
 
 Done when every TOC link on the suggested pages opens the right screen.

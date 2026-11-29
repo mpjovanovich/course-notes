@@ -64,6 +64,34 @@
     );
   };
 
+  const topLevelElementContaining = (node) =>
+    contentElements().find((element) => element.contains(node));
+
+  const linkedElement = (hash) => {
+    const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+    return target && topLevelElementContaining(target) ? target : null;
+  };
+
+  // Replacing the entry keeps the back button from stepping through screens.
+  const setUrlHash = (id) =>
+    history.replaceState(history.state, "", `#${id}`);
+
+  // The reading line can miss a linked heading: a short section leaves the next
+  // heading above the line, and the last sections can't scroll up to it.
+  const elementToPresent = () => {
+    const target = linkedElement(window.location.hash);
+    if (target) {
+      const { top } = target.getBoundingClientRect();
+      const pageBottom = document.documentElement.scrollHeight;
+      const atBottom = window.scrollY + window.innerHeight >= pageBottom - 1;
+      const atTop = Math.abs(top) <= 1;
+      if (atTop || (atBottom && top >= 0 && top < window.innerHeight)) {
+        return topLevelElementContaining(target);
+      }
+    }
+    return elementBeingRead();
+  };
+
   // Bootstrap turns on smooth scrolling, so instant has to be requested.
   const scrollInstantly = (top) =>
     window.scrollTo({ top, behavior: "instant" });
@@ -71,12 +99,36 @@
   const showScreenContaining = (target) => {
     for (const screen of groupIntoScreens(contentElements())) {
       const isCurrent = screen.includes(target);
+      const heading = screen.find((element) => headingLevel(element) !== null);
+      if (isCurrent && heading) {
+        setUrlHash(heading.id);
+      }
       screen.forEach((element, index) => {
         element.classList.toggle("presentationHidden", !isCurrent);
         element.classList.toggle("presentationTop", isCurrent && index === 0);
       });
     }
     scrollInstantly(0);
+  };
+
+  const showLinkedElement = (target) => {
+    const container = topLevelElementContaining(target);
+    showScreenContaining(container);
+    // A screen's opening heading is already in view at the top.
+    if (
+      target !== container ||
+      !container.classList.contains("presentationTop")
+    ) {
+      target.scrollIntoView({ behavior: "instant" });
+    }
+    setUrlHash(target.id);
+  };
+
+  const closeTableOfContents = () => {
+    // Clicking the button also keeps its arrow icon in step with the panel.
+    if (wrapper.querySelector(".toc.show")) {
+      wrapper.querySelector(".toc-toggle").click();
+    }
   };
 
   const showAdjacentScreen = (step) => {
@@ -118,13 +170,38 @@
       if (presenting) {
         showWholePage();
       } else {
-        showScreenContaining(elementBeingRead());
+        showScreenContaining(elementToPresent());
       }
       presenting = !presenting;
     } else if (presenting && event.key in SCREEN_STEP_KEYS) {
       // Otherwise the arrow would also scroll the page sideways.
       event.preventDefault();
       showAdjacentScreen(SCREEN_STEP_KEYS[event.key]);
+    }
+  });
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    const hasModifier =
+      event.ctrlKey || event.metaKey || event.altKey || event.shiftKey;
+    if (!presenting || !link || hasModifier) {
+      return;
+    }
+    const target = linkedElement(link.getAttribute("href"));
+    if (target) {
+      event.preventDefault();
+      showLinkedElement(target);
+      if (link.closest(".toc")) {
+        closeTableOfContents();
+      }
+    }
+  });
+
+  // Covers hashes typed into the address bar.
+  window.addEventListener("hashchange", () => {
+    const target = linkedElement(window.location.hash);
+    if (presenting && target) {
+      showLinkedElement(target);
     }
   });
 })();
