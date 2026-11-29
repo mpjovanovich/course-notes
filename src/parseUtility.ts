@@ -4,6 +4,7 @@ import path from "path";
 import prettier from "prettier";
 import { config } from "./config.js";
 import { makeHeadingIdsUnique } from "./headingUtility.js";
+import { addTableOfContents } from "./tocUtility.js";
 
 /***********************************
  * Constants and Types
@@ -32,6 +33,7 @@ async function compileMarkdownFileToHtml(
   let { frontmatter, content } = extractFrontmatter(markdown);
   let html = await parseDotmark(content);
   html = makeHeadingIdsUnique(html);
+  html = addTableOfContents(html);
   html = getSiteHtml(html, outputFileDepth, frontmatter);
   html = await prettier.format(html, PRETTIER_OPTIONS);
   await fs.writeFile(outputFilePath, html);

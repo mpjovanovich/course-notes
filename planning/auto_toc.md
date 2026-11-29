@@ -43,8 +43,6 @@ be written or updated by hand.
 ## Open questions
 
 - Do any pages need to opt out, or change the depth, through frontmatter?
-  - Yes, I believe there are some pages that have frontmatter telling them to not generate a TOC.
-- Do any handwritten TOCs omit headings or use custom labels worth keeping?
-  - No, this was previously using a VS Code extension to generate the TOC. Some of the current behavior may have had to do with that.
+  - No
 - dotmark inserts heading text without parsing inline Markdown. Does any heading rely on formatting that should be fixed at the same time?
-  - Not sure what this is asking.
+  - Yes, backticks need preserved. This is used almost exclusively for code keywords.
