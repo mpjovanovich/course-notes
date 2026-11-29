@@ -6,13 +6,13 @@ the next begins. Behavior is tried out by hand as it is built.
 
 ## Decisions
 
-| Question                                                         | Answer                                                                     |
-| ---------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| Does a heading with no content of its own share the next screen? | Yes                                                                        |
-| How is the mode entered?                                         | A "Present" button; keyboard shortcut TBD                                  |
-| Which headings start a screen?                                   | H1, H2, and H3                                                             |
-| Do Page Up and Page Down (presentation remotes) change screens?  | No, only the left and right arrows                                         |
-| What feedback shows that the mode is on?                         | A control bar while presenting (step 4b)                                   |
+| Question                                                         | Answer                                    |
+| ---------------------------------------------------------------- | ----------------------------------------- |
+| Does a heading with no content of its own share the next screen? | Yes                                       |
+| How is the mode entered?                                         | A "Present" button; keyboard shortcut TBD |
+| Which headings start a screen?                                   | H1, H2, and H3                            |
+| Do Page Up and Page Down (presentation remotes) change screens?  | No, only the left and right arrows        |
+| What feedback shows that the mode is on?                         | A control bar while presenting (step 4b)  |
 
 ## Design notes
 
@@ -72,7 +72,7 @@ Make the mode visible and easy to leave, each as its own small change:
 - 4a. "Present" button as the only way in, replacing the `f` key (done).
 - 4b. Control bar while presenting: mode label, previous and next buttons, screen
   counter, and exit. `Esc` also exits. Add space so the bar doesn't cover
-  content. The bar replaces the button's "Exit" state.
+  content. The bar replaces the button's "Exit" state (done).
 - 4c. Screen reader announcements for mode and screen changes.
 
 Then:
@@ -81,6 +81,10 @@ Then:
 - Deploy with `./deploy.sh full`, since a partial deploy rebuilds only changed
   content.
 - Decide whether spotlight mode is still worth building.
+
+### 4.5
+
+We seem to have lost the "Home" link in the TOC that jumps to the course home page. This is necessary, so it needs added back in.
 
 ### 5. Spotlight mode (optional)
 

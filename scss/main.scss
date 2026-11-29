@@ -281,11 +281,44 @@ pre {
   }
 }
 
-// Phones aren't used for presenting, but an active mode must stay escapable.
+// Phones aren't used for presenting.
 @include media-breakpoint-down(md) {
-  .presentationButton:not(.presenting) {
+  .presentationButton {
     display: none;
   }
+}
+
+.presentationBar {
+  position: fixed;
+  bottom: $spacer * 0.5;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 998;
+  display: flex;
+  align-items: center;
+  gap: $spacer * 0.5;
+  padding: $spacer * 0.25 $spacer * 0.5 $spacer * 0.25 $spacer;
+  font-size: $font-size-base * 0.7;
+  white-space: nowrap;
+  background: $white;
+  border: 1px solid $gray-300;
+  border-radius: 2rem;
+  box-shadow: $box-shadow-sm;
+
+  // An author display rule would otherwise override the hidden attribute.
+  &[hidden] {
+    display: none;
+  }
+}
+
+.presentationCounter {
+  min-width: 4em;
+  text-align: center;
+}
+
+// Keeps the bar from covering the end of a screen.
+.presentationActive {
+  padding-bottom: $spacer * 4;
 }
 
 .toc {

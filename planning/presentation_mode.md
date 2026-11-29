@@ -21,15 +21,20 @@ Non-goals: slides, handouts, and new dependencies.
 ## Shared behavior
 
 - The default view is the normal scrolling page.
-- An icon button with hover text ("Present") enters presentation mode and
-  becomes an exit button while active. It is hidden on phone-sized screens unless
-  the mode is on. Leaving keeps the current place. A keyboard shortcut for
-  activation is TBD.
+- An icon button with hover text ("Present") enters presentation mode. It is
+  hidden on phone-sized screens. A keyboard shortcut for activation is TBD.
+- While presenting, a small bar at the bottom replaces that button. It shows
+  "Presentation mode", previous and next buttons, a screen counter, and an exit
+  button.
+- The exit button or `Esc` leaves the mode, keeping the current place.
 - A new section starts at each top-level H1, H2, or H3. Headings inside wrappers
   don't start sections, so focus boxes stay intact.
 - The TOC is not part of any section.
 - Left and right arrows move between sections, with no scroll animation.
-- Up and down arrows scroll as usual.
+- Up and down arrows scroll as usual. Page Up and Page Down don't change
+  sections.
+- A heading with no content of its own shares a screen with the deeper heading
+  that follows it.
 - The URL hash tracks the current section. TOC and in-page links open the
   section that contains their target, including H4 and deeper headings.
 - Keys are ignored while typing in a form field or holding a modifier key.
@@ -69,6 +74,3 @@ Both use the same section navigation.
 
 - Which keyboard shortcut toggles the mode? TBD. A single character is too easy
   to press by accident (WCAG 2.1.4); `Alt+Shift+P` was suggested.
-- Should a heading with no content of its own (an H1 directly followed by an H2)
-  share a screen with the next section? Proposal: yes.
-- Should a presentation remote work (Page Up and Page Down)?

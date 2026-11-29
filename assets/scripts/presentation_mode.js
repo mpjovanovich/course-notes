@@ -12,21 +12,54 @@
       (element) => !element.matches(".toc, .toc-toggle")
     );
 
-  const toggleButton = document.createElement("button");
-  toggleButton.type = "button";
-  toggleButton.className = "presentationButton btn btn-light btn-sm";
-
-  const labelToggleButton = () => {
-    const [icon, label] = presenting
-      ? ["bi-x-lg", "Exit presentation mode"]
-      : ["bi-easel", "Present"];
-    toggleButton.innerHTML = `<i class="bi ${icon}" aria-hidden="true"></i>`;
-    // The button shows only an icon, so it needs a name for hover and for
-    // screen readers.
-    toggleButton.title = label;
-    toggleButton.setAttribute("aria-label", label);
-    toggleButton.classList.toggle("presenting", presenting);
+  // Buttons show only an icon, so each needs a name for hover and for screen
+  // readers.
+  const createIconButton = (icon, label, className) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = `${className} btn btn-light btn-sm`;
+    button.innerHTML = `<i class="bi ${icon}" aria-hidden="true"></i>`;
+    button.title = label;
+    button.setAttribute("aria-label", label);
+    return button;
   };
+
+  const presentButton = createIconButton(
+    "bi-easel",
+    "Present",
+    "presentationButton"
+  );
+  const previousButton = createIconButton(
+    "bi-chevron-left",
+    "Previous screen (left arrow)",
+    "presentationBarButton"
+  );
+  const nextButton = createIconButton(
+    "bi-chevron-right",
+    "Next screen (right arrow)",
+    "presentationBarButton"
+  );
+  const exitButton = createIconButton(
+    "bi-x-lg",
+    "Exit presentation mode (Esc)",
+    "presentationBarButton"
+  );
+
+  const screenCounter = document.createElement("span");
+  screenCounter.className = "presentationCounter";
+
+  const controlBar = document.createElement("div");
+  controlBar.className = "presentationBar";
+  controlBar.setAttribute("role", "group");
+  controlBar.setAttribute("aria-label", "Presentation controls");
+  controlBar.hidden = true;
+  controlBar.append(
+    "Presentation mode",
+    previousButton,
+    screenCounter,
+    nextButton,
+    exitButton
+  );
 
   const headingLevel = (element) => {
     const match = element.tagName.match(/^H([1-6])$/);
@@ -111,8 +144,19 @@
   const scrollInstantly = (top) =>
     window.scrollTo({ top, behavior: "instant" });
 
+  const updateControlBar = (index, count) => {
+    screenCounter.textContent = `${index + 1} / ${count}`;
+    previousButton.disabled = index === 0;
+    nextButton.disabled = index === count - 1;
+  };
+
   const showScreenContaining = (target) => {
-    for (const screen of groupIntoScreens(contentElements())) {
+    const screens = groupIntoScreens(contentElements());
+    updateControlBar(
+      screens.findIndex((screen) => screen.includes(target)),
+      screens.length
+    );
+    for (const screen of screens) {
       const isCurrent = screen.includes(target);
       const heading = screen.find((element) => headingLevel(element) !== null);
       if (isCurrent && heading) {
@@ -175,13 +219,17 @@
       showScreenContaining(elementToPresent());
     }
     presenting = !presenting;
-    labelToggleButton();
+    presentButton.hidden = presenting;
+    controlBar.hidden = !presenting;
+    wrapper.classList.toggle("presentationActive", presenting);
   };
 
   if (contentElements().length) {
-    toggleButton.addEventListener("click", togglePresentation);
-    labelToggleButton();
-    document.body.appendChild(toggleButton);
+    presentButton.addEventListener("click", togglePresentation);
+    exitButton.addEventListener("click", togglePresentation);
+    previousButton.addEventListener("click", () => showAdjacentScreen(-1));
+    nextButton.addEventListener("click", () => showAdjacentScreen(1));
+    document.body.append(presentButton, controlBar);
   }
 
   const isTyping = (target) =>
@@ -194,7 +242,9 @@
       return;
     }
 
-    if (presenting && event.key in SCREEN_STEP_KEYS) {
+    if (presenting && event.key === "Escape") {
+      togglePresentation();
+    } else if (presenting && event.key in SCREEN_STEP_KEYS) {
       // Otherwise the arrow would also scroll the page sideways.
       event.preventDefault();
       showAdjacentScreen(SCREEN_STEP_KEYS[event.key]);
