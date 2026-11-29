@@ -207,6 +207,7 @@
     contentElements().forEach((element) =>
       element.classList.remove("presentationHidden", "presentationTop")
     );
+    wrapper.classList.remove("presentationActive");
     scrollInstantly(
       window.scrollY + target.getBoundingClientRect().top - offset
     );
@@ -216,12 +217,13 @@
     if (presenting) {
       showWholePage();
     } else {
-      showScreenContaining(elementToPresent());
+      const target = elementToPresent();
+      wrapper.classList.add("presentationActive");
+      showScreenContaining(target);
     }
     presenting = !presenting;
     presentButton.hidden = presenting;
     controlBar.hidden = !presenting;
-    wrapper.classList.toggle("presentationActive", presenting);
   };
 
   if (contentElements().length) {

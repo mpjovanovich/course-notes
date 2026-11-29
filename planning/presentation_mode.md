@@ -45,7 +45,8 @@ Both use the same section navigation.
 
 ### Focus mode (build first)
 
-- Only the current section is shown, starting at the top.
+- Only the current section is shown, starting at the top, with a small gap above
+  it.
 - Long sections scroll and stop at their own end.
 
 ### Spotlight mode (later, for comparison)

@@ -316,9 +316,15 @@ pre {
   text-align: center;
 }
 
-// Keeps the bar from covering the end of a screen.
 .presentationActive {
+  padding-top: $spacer * 2;
+  // Keeps the bar from covering the end of a screen.
   padding-bottom: $spacer * 4;
+
+  // The same gap when a link scrolls to a target partway down a screen.
+  [id] {
+    scroll-margin-top: $spacer * 2;
+  }
 }
 
 .toc {
