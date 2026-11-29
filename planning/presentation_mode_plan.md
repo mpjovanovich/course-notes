@@ -78,7 +78,8 @@ Make the mode visible and easy to leave, each as its own small change:
 
 Then:
 
-- Fix problems found while using it.
+- Fix problems found while using it. Done so far: a smaller, faded control bar
+  in the bottom-right corner.
 - Deploy with `./deploy.sh full`, since a partial deploy rebuilds only changed
   content.
 - Decide whether spotlight mode is still worth building.

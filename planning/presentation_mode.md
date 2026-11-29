@@ -23,9 +23,10 @@ Non-goals: slides, handouts, and new dependencies.
 - The default view is the normal scrolling page.
 - An icon button with hover text ("Present") enters presentation mode. It is
   hidden on phone-sized screens. A keyboard shortcut for activation is TBD.
-- While presenting, a small bar at the bottom replaces that button. It shows
-  "Presentation mode", previous and next buttons, a screen counter, and an exit
-  button.
+- While presenting, a small, faded bar in the bottom-right corner replaces that
+  button. It shows the presentation icon (hover text "Presentation mode"),
+  previous and next buttons, a screen counter, and an exit button. It turns solid
+  on hover or keyboard focus.
 - The exit button or `Esc` leaves the mode, keeping the current place.
 - Screen readers are told when the mode turns on or off, and the number and title
   of each new screen.

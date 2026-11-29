@@ -48,13 +48,20 @@
   const screenCounter = document.createElement("span");
   screenCounter.className = "presentationCounter";
 
+  // Marks the bar as belonging to the mode, matching the button that starts it.
+  const modeIcon = document.createElement("i");
+  modeIcon.className = "bi bi-easel";
+  modeIcon.title = "Presentation mode";
+  modeIcon.setAttribute("role", "img");
+  modeIcon.setAttribute("aria-label", "Presentation mode");
+
   const controlBar = document.createElement("div");
   controlBar.className = "presentationBar";
   controlBar.setAttribute("role", "group");
   controlBar.setAttribute("aria-label", "Presentation controls");
   controlBar.hidden = true;
   controlBar.append(
-    "Presentation mode",
+    modeIcon,
     previousButton,
     screenCounter,
     nextButton,

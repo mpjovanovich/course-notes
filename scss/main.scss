@@ -291,19 +291,25 @@ pre {
 .presentationBar {
   position: fixed;
   bottom: $spacer * 0.5;
-  left: 50%;
-  transform: translateX(-50%);
+  right: $spacer * 0.5;
   z-index: 998;
   display: flex;
   align-items: center;
-  gap: $spacer * 0.5;
-  padding: $spacer * 0.25 $spacer * 0.5 $spacer * 0.25 $spacer;
-  font-size: $font-size-base * 0.7;
+  gap: $spacer * 0.25;
+  padding: $spacer * 0.125 $spacer * 0.25 $spacer * 0.125 $spacer * 0.5;
+  font-size: $font-size-base * 0.6;
+  opacity: 0.5;
   white-space: nowrap;
   background: $white;
   border: 1px solid $gray-300;
   border-radius: 2rem;
   box-shadow: $box-shadow-sm;
+
+  // Not :focus-within, which would keep the bar solid after a mouse click.
+  &:hover,
+  &:has(:focus-visible) {
+    opacity: 1;
+  }
 
   // An author display rule would otherwise override the hidden attribute.
   &[hidden] {
@@ -311,8 +317,20 @@ pre {
   }
 }
 
+.presentationBarButton {
+  padding: $spacer * 0.125 $spacer * 0.375;
+  font-size: inherit;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+
+  &:disabled {
+    background: transparent;
+  }
+}
+
 .presentationCounter {
-  min-width: 4em;
+  min-width: 3.5em;
   text-align: center;
 }
 
