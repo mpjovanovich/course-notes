@@ -73,7 +73,8 @@ Make the mode visible and easy to leave, each as its own small change:
 - 4b. Control bar while presenting: mode label, previous and next buttons, screen
   counter, and exit. `Esc` also exits. Add space so the bar doesn't cover
   content. The bar replaces the button's "Exit" state (done).
-- 4c. Screen reader announcements for mode and screen changes.
+- 4c. Screen reader announcements for mode and screen changes (done; not yet
+  tried with a screen reader).
 
 Then:
 

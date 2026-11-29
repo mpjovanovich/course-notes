@@ -27,6 +27,8 @@ Non-goals: slides, handouts, and new dependencies.
   "Presentation mode", previous and next buttons, a screen counter, and an exit
   button.
 - The exit button or `Esc` leaves the mode, keeping the current place.
+- Screen readers are told when the mode turns on or off, and the number and title
+  of each new screen.
 - A new section starts at each top-level H1, H2, or H3. Headings inside wrappers
   don't start sections, so focus boxes stay intact.
 - The TOC is not part of any section.
@@ -70,6 +72,8 @@ Both use the same section navigation.
 - Pinning a table or code block. Look-back is usually within the same section,
   so this isn't needed at first.
 - Larger text while presenting.
+- Keeping keyboard focus when the "Present" button or control bar is hidden, or
+  an arrow button becomes disabled.
 
 ## Open questions
 

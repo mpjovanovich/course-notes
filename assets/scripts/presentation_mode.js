@@ -61,6 +61,16 @@
     exitButton
   );
 
+  // Screen readers say nothing when content is swapped, so changes are written
+  // here. The region must be on the page before its text first changes.
+  const announcer = document.createElement("div");
+  announcer.className = "visually-hidden";
+  announcer.setAttribute("role", "status");
+
+  const announce = (message) => {
+    announcer.textContent = message;
+  };
+
   const headingLevel = (element) => {
     const match = element.tagName.match(/^H([1-6])$/);
     return match ? Number(match[1]) : null;
@@ -152,16 +162,22 @@
 
   const showScreenContaining = (target) => {
     const screens = groupIntoScreens(contentElements());
-    updateControlBar(
-      screens.findIndex((screen) => screen.includes(target)),
-      screens.length
+    const currentIndex = screens.findIndex((screen) => screen.includes(target));
+    updateControlBar(currentIndex, screens.length);
+
+    const heading = screens[currentIndex].find(
+      (element) => headingLevel(element) !== null
     );
+    if (heading) {
+      setUrlHash(heading.id);
+    }
+    const position = `Screen ${currentIndex + 1} of ${screens.length}`;
+    const title = heading ? `: ${heading.textContent.trim()}` : "";
+    const entering = presenting ? "" : "Presentation mode on. ";
+    announce(entering + position + title);
+
     for (const screen of screens) {
       const isCurrent = screen.includes(target);
-      const heading = screen.find((element) => headingLevel(element) !== null);
-      if (isCurrent && heading) {
-        setUrlHash(heading.id);
-      }
       screen.forEach((element, index) => {
         element.classList.toggle("presentationHidden", !isCurrent);
         element.classList.toggle("presentationTop", isCurrent && index === 0);
@@ -216,6 +232,7 @@
   const togglePresentation = () => {
     if (presenting) {
       showWholePage();
+      announce("Presentation mode off");
     } else {
       const target = elementToPresent();
       wrapper.classList.add("presentationActive");
@@ -231,7 +248,7 @@
     exitButton.addEventListener("click", togglePresentation);
     previousButton.addEventListener("click", () => showAdjacentScreen(-1));
     nextButton.addEventListener("click", () => showAdjacentScreen(1));
-    document.body.append(presentButton, controlBar);
+    document.body.append(presentButton, controlBar, announcer);
   }
 
   const isTyping = (target) =>

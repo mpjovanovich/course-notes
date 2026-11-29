@@ -43,5 +43,6 @@ Rationale: the site works well but looks unfinished.
 
 ## Smaller items
 
+- Add test coverage, including presentation mode.
 - `prettier` is imported by `src/parseUtility.ts` but not listed in
   `package.json`.
