@@ -83,7 +83,7 @@ Then:
   content.
 - Decide whether spotlight mode is still worth building.
 
-### 4.5
+### 4.5 (done)
 
 We seem to have lost the "Home" link in the TOC that jumps to the course home page. This is necessary, so it needs added back in.
 

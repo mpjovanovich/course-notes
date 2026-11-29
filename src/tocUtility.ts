@@ -2,14 +2,23 @@ const TOC_HEADING_REGEX = /<h([1-3])\s+id="([^"]*)"\s*>([\s\S]*?)<\/h\1\s*>/g;
 
 type Heading = { level: number; id: string; label: string };
 type TocEntry = Heading & { children: TocEntry[] };
+export type CourseHomeLink = { label: string; href: string };
 
-export function addTableOfContents(html: string): string {
+export function addTableOfContents(
+  html: string,
+  courseHome?: CourseHomeLink
+): string {
   const headings = findHeadings(html);
   if (headings.length === 0) {
     return html;
   }
 
-  return `<div class="toc">${renderList(nestByLevel(headings))}</div>\n${html}`;
+  const homeItem = courseHome
+    ? `<li><a class="toc-home" href="${courseHome.href}">${courseHome.label}</a></li>`
+    : "";
+  const items = homeItem + renderItems(nestByLevel(headings));
+
+  return `<div class="toc"><ul>${items}</ul></div>\n${html}`;
 }
 
 function findHeadings(html: string): Heading[] {
@@ -42,10 +51,12 @@ function nestByLevel(headings: Heading[]): TocEntry[] {
   return topEntries;
 }
 
-function renderList(entries: TocEntry[]): string {
+function renderItems(entries: TocEntry[]): string {
   const items = entries.map(({ id, label, children }) => {
-    const childList = children.length ? renderList(children) : "";
+    const childList = children.length
+      ? `<ul>${renderItems(children)}</ul>`
+      : "";
     return `<li><a href="#${id}">${label}</a>${childList}</li>`;
   });
-  return `<ul>${items.join("")}</ul>`;
+  return items.join("");
 }

@@ -4,7 +4,7 @@ import path from "path";
 import prettier from "prettier";
 import { config } from "./config.js";
 import { makeHeadingIdsUnique } from "./headingUtility.js";
-import { addTableOfContents } from "./tocUtility.js";
+import { addTableOfContents, CourseHomeLink } from "./tocUtility.js";
 
 /***********************************
  * Constants and Types
@@ -33,7 +33,8 @@ async function compileMarkdownFileToHtml(
   let { frontmatter, content } = extractFrontmatter(markdown);
   let html = await parseDotmark(content);
   html = makeHeadingIdsUnique(html);
-  html = addTableOfContents(html);
+  const courseHome = getCourseHomeLink(markdownFilePath, outputFileDepth);
+  html = addTableOfContents(html, courseHome);
   html = getSiteHtml(html, outputFileDepth, frontmatter);
   html = await prettier.format(html, PRETTIER_OPTIONS);
   await fs.writeFile(outputFilePath, html);
@@ -69,6 +70,23 @@ function extractFrontmatter(markdown: string): {
 
 function getFileDepth(filePath: string): number {
   return filePath.split("/").length - 2;
+}
+
+// The link is relative so that it works wherever the site is served from.
+// Pages outside a course folder have none.
+function getCourseHomeLink(
+  filePath: string,
+  fileDepth: number
+): CourseHomeLink | undefined {
+  if (fileDepth < 1) {
+    return undefined;
+  }
+
+  const course = filePath.split("/")[1];
+  return {
+    label: `${course} Home`,
+    href: `./${"../".repeat(fileDepth - 1)}index.html`,
+  };
 }
 
 function getSiteHtml(
