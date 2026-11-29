@@ -3,8 +3,9 @@ import fs from "fs-extra";
 import path from "path";
 import prettier from "prettier";
 import { config } from "./config.js";
+import { makeHeadingIdsUnique } from "./headingUtility.js";
 
-/* **********************************
+/***********************************
  * Constants and Types
  * ********************************** */
 
@@ -30,6 +31,7 @@ async function compileMarkdownFileToHtml(
   let markdown = await fs.readFile(markdownFilePath, "utf-8");
   let { frontmatter, content } = extractFrontmatter(markdown);
   let html = await parseDotmark(content);
+  html = makeHeadingIdsUnique(html);
   html = getSiteHtml(html, outputFileDepth, frontmatter);
   html = await prettier.format(html, PRETTIER_OPTIONS);
   await fs.writeFile(outputFilePath, html);

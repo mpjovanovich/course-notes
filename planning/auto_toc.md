@@ -20,7 +20,7 @@ be written or updated by hand.
 - The compiler generates the TOC at build time.
 - It keeps the current markup (`<div class="toc">` containing nested `<ul>`), so
   the existing script and styles keep working.
-- It lists H1 through H3, nested by level.
+- It lists H1 through H3, nested by level (decided).
 - Headings inside wrappers are included.
 - A page with no listed headings gets no TOC.
 - Repeated IDs get a numeric suffix (`example`, `example-1`, `example-2`). The
@@ -42,8 +42,9 @@ be written or updated by hand.
 
 ## Open questions
 
-- Is H1–H3 the right depth? Some handwritten TOCs go to H4 or H5.
-- Do any pages need to opt out, or change depth, through frontmatter?
+- Do any pages need to opt out, or change the depth, through frontmatter?
+  - Yes, I believe there are some pages that have frontmatter telling them to not generate a TOC.
 - Do any handwritten TOCs omit headings or use custom labels worth keeping?
-- dotmark inserts heading text without parsing inline Markdown. Does any heading
-  rely on formatting that should be fixed at the same time?
+  - No, this was previously using a VS Code extension to generate the TOC. Some of the current behavior may have had to do with that.
+- dotmark inserts heading text without parsing inline Markdown. Does any heading rely on formatting that should be fixed at the same time?
+  - Not sure what this is asking.

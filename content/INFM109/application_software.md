@@ -126,6 +126,8 @@ With locally installed software, _you_ decide when (or if) to update. With SaaS,
 
 /~
 
+~.focusContent.exercise
+
 **Activity: The Taxonomy Grid**
 
 In class, let's place five applications you use regularly on the grid below (purpose × platform). Then, for each one, say whether it is mainly **locally hosted** or **SaaS**.
