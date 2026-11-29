@@ -3,21 +3,6 @@ title: Structured Query Language
 course: DBMS110
 ---
 
-~.toc
-
-- [Structured Query Language (SQL)](#structured-query-language-sql)
-  - [SQL Syntax](#sql-syntax)
-    - [Comments](#comments)
-    - [Formatting and Style](#formatting-and-style)
-  - [Types of SQL Statements](#types-of-sql-statements)
-    - [Data Definition Language (DDL)](#data-definition-language-ddl)
-    - [Data Manipulation Language (DML)](#data-manipulation-language-dml)
-    - [Other Operations](#other-operations)
-  - [ANSI SQL](#ansi-sql)
-    - [Dialects of SQL](#dialects-of-sql)
-
-/~
-
 # Structured Query Language (SQL)
 
 **Structured Query Language (SQL)** is a language used to interact with a relational database.

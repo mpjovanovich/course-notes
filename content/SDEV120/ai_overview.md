@@ -2,24 +2,6 @@
 title: Overview of AI
 ---
 
-~.toc
-
-- [Artificial Intelligence](#artificial-intelligence)
-  - [Expert Systems](#expert-systems)
-  - [Machine Learning](#machine-learning)
-    - [Supervised Learning](#supervised-learning)
-    - [Artificial Neural Networks](#artificial-neural-networks)
-      - [Single layer perceptron](#single-layer-perceptron)
-      - [Layered Neural Networks (Deep Learning)](#layered-neural-networks-deep-learning)
-    - [Generative AI](#generative-ai)
-  - [Industry and Market Considerations](#industry-and-market-considerations)
-    - [GPU Market and Compute Resources](#gpu-market-and-compute-resources)
-  - [Challenges and Considerations in AI](#challenges-and-considerations-in-ai)
-    - [Technical Challenges](#technical-challenges)
-    - [Ethical and Regulatory Considerations](#ethical-and-regulatory-considerations)
-
-/~
-
 # Artificial Intelligence
 
 <figure>

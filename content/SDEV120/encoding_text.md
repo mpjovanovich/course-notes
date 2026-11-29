@@ -3,32 +3,6 @@ title: Encoding Text for Computing
 course: SDEV120
 ---
 
-~.toc
-
-- [Encoding Text for Computing](#encoding-text-for-computing)
-  - [ASCII (American Standard Code for Information Interchange)](#ascii-american-standard-code-for-information-interchange)
-    - [How many values?](#how-many-values)
-    - [What Kinds of Characters?](#what-kinds-of-characters)
-      - [Control Characters](#control-characters)
-      - [Printable Characters](#printable-characters)
-        - [Numbers](#numbers)
-        - [Letters](#letters)
-        - [Punctuation and Symbols](#punctuation-and-symbols)
-  - [Unicode (Universal Character Set)](#unicode-universal-character-set)
-    - [How many values?](#how-many-values-1)
-      - [UTF-8 (8-bit Unicode Transformation Format)](#utf-8-8-bit-unicode-transformation-format)
-      - [UTF-16 (16-bit Unicode Transformation Format)](#utf-16-16-bit-unicode-transformation-format)
-      - [UTF-32 (32-bit Unicode Transformation Format)](#utf-32-32-bit-unicode-transformation-format)
-    - [What Kinds of (additional) Characters?](#what-kinds-of-additional-characters)
-      - [Scripts (writing systems)](#scripts-writing-systems)
-      - [Mathematical symbols](#mathematical-symbols)
-      - [Currency](#currency)
-      - [Notational Systems](#notational-systems)
-      - [Emojis](#emojis)
-    - [Usage](#usage)
-
-/~
-
 # Encoding Text for Computing
 
 <figure>

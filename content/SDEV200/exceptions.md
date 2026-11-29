@@ -3,18 +3,6 @@ title: Exceptions
 course: SDEV200
 ---
 
-~.toc
-
-- [Exceptions](#exceptions)
-  - [Try / Catch Blocks](#try--catch-blocks)
-  - [The Exception Object](#the-exception-object)
-  - [Exception Types](#exception-types)
-  - [Try-With-Resources](#try-with-resources)
-  - [Propagating Exceptions](#propagating-exceptions)
-  - [Validating vs Exception Handling](#validating-vs-exception-handling)
-
-/~
-
 # Exceptions
 
 In Java, errors are handled via **exceptions**.

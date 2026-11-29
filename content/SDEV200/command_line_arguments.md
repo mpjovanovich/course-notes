@@ -3,12 +3,6 @@ title: Command Line Arguments
 course: SDEV200
 ---
 
-~.toc
-
-- [Command Line Arguments](#command-line-arguments)
-
-/~
-
 # Command Line Arguments
 
 We've seen that every program must have a `main` method that accepts a `String[]` array as an argument.

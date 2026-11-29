@@ -3,24 +3,6 @@ title: Error Handling and Input Validation
 course: SDEV140
 ---
 
-~.toc
-
-- [Error Handling and Input Validation](#error-handling-and-input-validation)
-  - [Exception Handling](#exception-handling)
-    - [VS Code Exception Settings](#vs-code-exception-settings)
-    - [Try / Except Blocks](#try--except-blocks)
-      - [General Syntax](#general-syntax)
-      - [The Exception Object](#the-exception-object)
-    - [Types of Exceptions](#types-of-exceptions)
-  - [Validation](#validation)
-    - [Validating with Try / Except](#validating-with-try--except)
-    - [Looping Until Valid Input](#looping-until-valid-input)
-      - [Data Type Validation](#data-type-validation)
-      - [Range Validation](#range-validation)
-      - [Categorical Validation](#categorical-validation)
-
-/~
-
 # Error Handling and Input Validation
 
 **Validation** is the process of ensuring that data is correct and useful.

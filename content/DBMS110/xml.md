@@ -3,14 +3,6 @@ title: XML
 course: DBMS110
 ---
 
-~.toc
-
-- [XML](#xml)
-  - [Format](#format)
-    - [Examples](#examples)
-
-/~
-
 # XML
 
 **XML** stands for **eXtensible Markup Language**.

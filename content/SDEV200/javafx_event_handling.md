@@ -3,16 +3,6 @@ title: JavaFX Event Handling
 course: SDEV200
 ---
 
-~.toc
-
-- [JavaFX Event Handling](#javafx-event-handling)
-  - [Event Handling](#event-handling)
-  - [Lambda Expressions](#lambda-expressions)
-  - [Accessing Control Properties](#accessing-control-properties)
-  - [Example](#example)
-
-/~
-
 # JavaFX Event Handling
 
 JavaFX event handling is the process of responding to user interactions, such as clicking a button or typing in a text field.

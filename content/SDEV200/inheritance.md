@@ -3,18 +3,6 @@ title: Inheritance
 course: SDEV200
 ---
 
-~.toc
-
-- [Inheritance](#inheritance)
-  - [Superclass](#superclass)
-  - [Subclass](#subclass)
-  - [Why use a Derived Class?](#why-use-a-derived-class)
-  - [Why use Inheritance?](#why-use-inheritance)
-  - [Inheritance in Java](#inheritance-in-java)
-  - [Inheritance Example](#inheritance-example)
-
-/~
-
 # Inheritance
 
 **Inheritance** is the idea of extending functionality from an existing class.

@@ -3,15 +3,6 @@ title: File Based Data Stores
 course: DBMS110
 ---
 
-~.toc
-
-- [File Based Data Stores](#file-based-data-stores)
-  - [Text Files](#text-files)
-  - [Delimited Files](#delimited-files)
-  - [Spreadsheets](#spreadsheets)
-
-/~
-
 # File Based Data Stores
 
 A **data store** is exactly what it sounds like - a way to store data.

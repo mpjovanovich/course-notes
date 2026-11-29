@@ -3,18 +3,6 @@ title: Mid-term Review of Concepts
 course: SDEV200
 ---
 
-~.toc
-
-- [Mid-term Review of Concepts](#mid-term-review-of-concepts)
-  - [Code Formatting](#code-formatting)
-  - [Application Structure](#application-structure)
-  - [Classes and Program Flow](#classes-and-program-flow)
-  - [Development Tests](#development-tests)
-  - [Best Practices by Example](#best-practices-by-example)
-  - [Closing Announcements](#closing-announcements)
-
-/~
-
 # Mid-term Review of Concepts
 
 ## Code Formatting

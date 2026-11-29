@@ -3,11 +3,6 @@ title: Data Hierarchies
 course: SDEV265
 ---
 
-- [Data Hierarchies](#data-hierarchies)
-  - [Software (Code)](#software-code)
-  - [Database](#database)
-  - [Data Architectures](#data-architectures)
-
 # Data Hierarchies
 
 Data hierarchies are used to organize data in a structured way. This is useful for understanding how data is related and how it can be accessed.

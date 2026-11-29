@@ -3,16 +3,6 @@ title: Abstraction
 course: SDEV140
 ---
 
-~.toc
-
-- [Abstraction](#abstraction)
-  - [Interface vs. Implementation](#interface-vs-implementation)
-  - [Abstract Classes and Methods](#abstract-classes-and-methods)
-  - [Example: Shape as an Abstract Base Class](#example-shape-as-an-abstract-base-class)
-  - [Interfaces in Other Languages](#interfaces-in-other-languages)
-
-/~
-
 # Abstraction
 
 Primary purpose of **abstraction** is to hide complexity of some part of the system behind a simpler interface.

@@ -4,26 +4,6 @@ course: SDEV120
 showBreadcrumb: false
 ---
 
-~.toc
-
-- [SDEV120](#sdev120)
-  - [Announcements](#announcements)
-  - [M00: Orientation](#m00-orientation)
-  - [M01: Algorithms and Structured Programming](#m01-algorithms-and-structured-programming)
-  - [M02: Boolean Algebra](#m02-boolean-algebra)
-  - [M03: Functional Arithmetic and Expression Parsing](#m03-functional-arithmetic-and-expression-parsing)
-  - [M04: Logic Gates and Circuits](#m04-logic-gates-and-circuits)
-  - [M05: System Modeling](#m05-system-modeling)
-  - [Midterm Review](#midterm-review)
-  - [M06: Intro to Programming](#m06-intro-to-programming)
-  - [M07: Selection Structures](#m07-selection-structures)
-  - [M08: Loops and Iteration](#m08-loops-and-iteration)
-  - [M09: Data Representation and Encoding](#m09-data-representation-and-encoding)
-  - [M10: Programming Paradigms](#m10-programming-paradigms)
-  - [Final Review](#final-review)
-
-/~
-
 # SDEV120
 
 <figure>

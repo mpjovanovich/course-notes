@@ -3,15 +3,6 @@ title: CSS Size Units
 course: SDEV153
 ---
 
-- [CSS Size Units](#css-size-units)
-  - [Screen Units Summary](#screen-units-summary)
-  - [Absolute Units](#absolute-units)
-    - [Screen Media](#screen-media)
-  - [Relative Units](#relative-units)
-    - [Fonts and Typography](#fonts-and-typography)
-    - [Containers](#containers)
-  - [Demos](#demos)
-
 # CSS Size Units
 
 ## Screen Units Summary

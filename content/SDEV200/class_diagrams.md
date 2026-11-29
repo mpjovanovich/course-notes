@@ -3,15 +3,6 @@ title: Class Diagrams
 course: SDEV200
 ---
 
-~.toc
-
-- [Class Diagrams](#class-diagrams)
-  - [Class Diagram Components](#class-diagram-components)
-    - [Basics](#basics)
-    - [Relationships](#relationships)
-
-/~
-
 # Class Diagrams
 
 A **class diagram** is a UML diagram that represents the classes in a program and the relationships between them.

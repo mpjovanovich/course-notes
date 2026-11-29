@@ -3,14 +3,6 @@ title: Primary and Foreign Keys
 course: DBMS110
 ---
 
-~.toc
-
-- [Primary Keys](#primary-keys)
-    - [Compound Keys](#compound-keys)
-- [Foreign Keys](#foreign-keys)
-
-/~
-
 # Primary Keys
 
 A **primary key** is an attribute (or set of attributes) that uniquely identifies an entity.

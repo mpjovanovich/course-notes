@@ -3,16 +3,6 @@ title: Fundamentals of Coding
 course: SDEV140
 ---
 
-~.toc
-
-- [Module 01: Fundamentals of Coding](#module-01-fundamentals-of-coding)
-  - [Day 1](#day-1)
-    - [Lecture](#lecture)
-    - [Exercise: Learning the Coding Environment](#exercise-learning-the-coding-environment)
-    - [Exercise: Input and Output](#exercise-input-and-output)
-
-/~
-
 # Module 01: Fundamentals of Coding
 
 ## Day 1

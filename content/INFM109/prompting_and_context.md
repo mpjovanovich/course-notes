@@ -3,23 +3,6 @@ title: Prompting and Context
 course: INFM109
 ---
 
-~.toc
-
-- [Prompting and Context](#prompting-and-context)
-  - [Why Prompts Matter](#why-prompts-matter)
-  - [Context: What the Model Can and Can't Know](#context-what-the-model-can-and-cant-know)
-  - [Basic Techniques](#basic-techniques)
-    - [Start a New Chat for New Tasks](#start-a-new-chat-for-new-tasks)
-    - [Ask to Reflect on Previous Responses](#ask-to-reflect-on-previous-responses)
-    - [Set the Role or Context](#set-the-role-or-context)
-    - [Specify the Output Format](#specify-the-output-format)
-    - [Use Examples](#use-examples)
-    - [Request Step-by-Step Reasoning](#request-step-by-step-reasoning)
-    - [Break Large Tasks into Pieces](#break-large-tasks-into-pieces)
-    - [Prompt Refinement](#prompt-refinement)
-
-/~
-
 # Prompting and Context
 
 **Prompting** is the skill of crafting effective instructions for LLMs to get the best possible responses. Since LLMs predict based on patterns, how you ask matters significantly.

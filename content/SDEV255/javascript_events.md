@@ -3,20 +3,6 @@ title: JavaScript - Events
 course: SDEV255
 ---
 
-- [Events](#events)
-  - [Intro](#intro)
-  - [Common Events](#common-events)
-  - [Listening for Events](#listening-for-events)
-    - [Inline Event Handlers](#inline-event-handlers)
-    - [Property Event Handlers](#property-event-handlers)
-    - [AddEventListener Method](#addeventlistener-method)
-  - [Setting the Event Handler Function](#setting-the-event-handler-function)
-    - [Named Functions](#named-functions)
-    - [Anonymous Functions](#anonymous-functions)
-  - [DOMContentLoaded - Waiting for the Document to Load](#domcontentloaded---waiting-for-the-document-to-load)
-  - [The Event Object](#the-event-object)
-  - [Event Bubbling](#event-bubbling)
-
 # Events
 
 ## Intro

@@ -3,16 +3,6 @@ title: Version Control Strategies
 course: SDEV265
 ---
 
-~.toc
-
-- [Version Control Strategies](#version-control-strategies)
-  - [Agile](#agile)
-    - [GitFlow](#gitflow)
-  - [Continuous](#continuous)
-    - [Trunk Based Development](#trunk-based-development)
-
-/~
-
 # Version Control Strategies
 
 ## Agile

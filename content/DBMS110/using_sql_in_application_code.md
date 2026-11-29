@@ -3,12 +3,6 @@ title: Using SQL in Application Code
 course: DBMS110
 ---
 
-~.toc
-
-- [Using SQL in Application Code](#using-sql-in-application-code)
-
-/~
-
 # Using SQL in Application Code
 
 Up until now we have written SQL in dedicated programs designed for ad hoc queries. However, most applications will need to use SQL in some way.

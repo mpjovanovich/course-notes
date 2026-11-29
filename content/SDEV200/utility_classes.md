@@ -3,16 +3,6 @@ title: Utility Classes
 course: SDEV200
 ---
 
-~.toc
-
-- [Utility Classes](#utility-classes)
-  - [String](#string)
-  - [Arrays](#arrays)
-  - [Math](#math)
-  - [Random](#random)
-
-/~
-
 # Utility Classes
 
 Unlike traditional classes, which are designed to hold state, **utility classes** are meant to provide static methods for common operations.

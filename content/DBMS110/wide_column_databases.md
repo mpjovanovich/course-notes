@@ -3,15 +3,6 @@ title: Wide-Column Databases
 course: DBMS110
 ---
 
-~.toc
-
-- [Wide-Column Databases](#wide-column-databases)
-  - [Definition](#definition)
-  - [Example Databases](#example-databases)
-  - [Use Cases](#use-cases)
-
-/~
-
 # Wide-Column Databases
 
 ## Definition

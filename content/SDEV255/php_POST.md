@@ -3,15 +3,6 @@ title: PHP - POST
 course: SDEV255
 ---
 
-- [POST](#post)
-  - [POST (vs GET)](#post-vs-get)
-    - [Security](#security)
-    - [Data Format](#data-format)
-    - [Summary: Which to Use?](#summary-which-to-use)
-  - [Verifying that a Form was Submitted](#verifying-that-a-form-was-submitted)
-  - [PHP POST Array](#php-post-array)
-  - [Verifying that a Form was Submitted](#verifying-that-a-form-was-submitted-1)
-
 # POST
 
 A POST request is used to send data to a server to create or update a resource.

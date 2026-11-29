@@ -3,24 +3,6 @@ title: Large Language Models
 course: INFM109
 ---
 
-~.toc
-
-- [Large Language Models](#large-language-models)
-  - [What is an LLM?](#what-is-an-llm)
-    - [LLMs Are Not Databases](#llms-are-not-databases)
-  - [Key Concepts Vocabulary](#key-concepts-vocabulary)
-    - [Tokenization](#tokenization)
-    - [Context Window](#context-window)
-    - [Generative Models](#generative-models)
-    - [The System Prompt](#the-system-prompt)
-  - [Training Process](#training-process)
-    - [Pre-training](#pre-training)
-    - [Knowledge Cutoffs](#knowledge-cutoffs)
-    - [Post-training (Fine-tuning)](#post-training-fine-tuning)
-    - [Safety Considerations](#safety-considerations)
-
-/~
-
 # Large Language Models
 
 ## What is an LLM?

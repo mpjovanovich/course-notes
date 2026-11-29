@@ -3,15 +3,6 @@ title: React Native Orientation
 course: SDEV264
 ---
 
-- [React Native Orientation](#react-native-orientation)
-  - [What is React Native?](#what-is-react-native)
-  - [Native Development: Android](#native-development-android)
-  - [Native Development: iOS](#native-development-ios)
-  - [React Native Development](#react-native-development)
-  - [Who is using it?](#who-is-using-it)
-  - [Advantages to React Native](#advantages-to-react-native)
-  - [Advantages to Native Development](#advantages-to-native-development)
-
 # React Native Orientation
 
 <figure>

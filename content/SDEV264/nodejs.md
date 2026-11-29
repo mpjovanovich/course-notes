@@ -3,14 +3,6 @@ title: Node.js Technologies
 course: SDEV264
 ---
 
-- [Node.js Technologies](#nodejs-technologies)
-  - [Node.js](#nodejs)
-    - [Typical Uses](#typical-uses)
-    - [Subcomponents](#subcomponents)
-  - [Packages](#packages)
-  - [Expo](#expo)
-  - [Android Studio](#android-studio)
-
 # Node.js Technologies
 
 ## Node.js

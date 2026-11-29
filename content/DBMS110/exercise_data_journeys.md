@@ -3,14 +3,6 @@ title: Exercise: Data Journeys
 course: DBMS110
 ---
 
-~.toc
-
-- [Exercise: Data Journeys](#exercise-data-journeys)
-  - [Instructions](#instructions)
-  - [Considerations](#considerations)
-
-/~
-
 # Exercise: Data Journeys
 
 We will perform this exercise in groups starting with this file: [dbms110_input_transform_output](dbms110_input_transform_output.excalidraw).

@@ -3,17 +3,6 @@ title: Inheritance
 course: SDEV140
 ---
 
-~.toc
-
-- [Inheritance](#inheritance)
-  - [Base Class](#base-class)
-  - [Derived Class](#derived-class)
-  - [Why use Inheritance?](#why-use-inheritance)
-  - [Inheritance vs. Composition](#inheritance-vs-composition)
-  - [Example: Shape Hierarchy](#example-shape-hierarchy)
-
-/~
-
 # Inheritance
 
 - **Inheritance** is the idea of extending functionality from an existing class.

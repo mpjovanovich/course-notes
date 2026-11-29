@@ -3,11 +3,6 @@ title: Home
 course: SDEV153
 ---
 
-- [Announcements](#announcements)
-- [Agenda](#agenda)
-- [Module 01](#module-01)
-  - [Day 1](#day-1)
-
 # Announcements
 
 <figure>

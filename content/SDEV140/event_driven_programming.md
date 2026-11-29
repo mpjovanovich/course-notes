@@ -3,18 +3,6 @@ title: Event Driven Programming
 course: SDEV140
 ---
 
-~.toc
-
-- [Event Driven Programming](#event-driven-programming)
-  - [The Producer Consumer Pattern](#the-producer-consumer-pattern)
-  - [Events](#events)
-  - [Event Loop](#event-loop)
-  - [Writing an Event Loop in Python](#writing-an-event-loop-in-python)
-  - [GUI Development](#gui-development)
-  - [JavaScript Examples](#javascript-examples)
-
-/~
-
 # Event Driven Programming
 
 ## The Producer Consumer Pattern

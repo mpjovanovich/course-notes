@@ -3,22 +3,6 @@ title: The Metric System for Computing
 course: SDEV120
 ---
 
-~.toc
-
-- [Metric Prefixes](#metric-prefixes)
-  - [Decimal Chart](#decimal-chart)
-  - [Binary Chart](#binary-chart)
-    - [Prefix Conversions](#prefix-conversions)
-      - [Going down the chart](#going-down-the-chart)
-      - [Going up the chart](#going-up-the-chart)
-  - [Decimal Applications for Metric Prefixes](#decimal-applications-for-metric-prefixes)
-    - [Data Transfer Rates](#data-transfer-rates)
-    - [Device Speeds](#device-speeds)
-    - [Extreme Scales](#extreme-scales)
-  - [Binary Applications for Metric Prefixes](#binary-applications-for-metric-prefixes)
-
-/~
-
 # Metric Prefixes
 
 - Used to give friendly names to certain multiples in a base.

@@ -3,20 +3,6 @@ title: File Parsing
 course: SDEV140
 ---
 
-~.toc
-
-- [File Parsing](#file-parsing)
-  - [Validating Data](#validating-data)
-  - [Cleaning Data](#cleaning-data)
-  - [Example: Parsing a CSV File](#example-parsing-a-csv-file)
-  - [Useful Functions](#useful-functions)
-  - [Shorthand Conditionals](#shorthand-conditionals)
-  - [Truthy / Falsy Values](#truthy--falsy-values)
-  - [Validation Patterns: Guard Clauses](#validation-patterns-guard-clauses)
-  - [Third Party Libraries](#third-party-libraries)
-
-/~
-
 # File Parsing
 
 **File parsing** is the process of extracting and transforming data from a file into a usable format.

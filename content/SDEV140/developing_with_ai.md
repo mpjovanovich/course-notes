@@ -3,19 +3,6 @@ title: Developing with AI
 course: SDEV140
 ---
 
-~.toc
-
-- [Developing with AI](#developing-with-ai)
-  - [Prompt Driven Development](#prompt-driven-development)
-    - [Demo: Cannonball Application](#demo-cannonball-application)
-  - [Web IDEs vs IDE Integration](#web-ides-vs-ide-integration)
-  - [Tips for Prompting](#tips-for-prompting)
-    - [Exercise:](#exercise)
-  - [Essential Skills for the Modern Software Developer](#essential-skills-for-the-modern-software-developer)
-  - [Final Course Takeaways](#final-course-takeaways)
-
-/~
-
 # Developing with AI
 
 ## Prompt Driven Development

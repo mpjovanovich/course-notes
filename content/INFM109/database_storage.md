@@ -3,14 +3,6 @@ title: Database Storage
 course: INFM109
 ---
 
-~.toc
-
-- [Database Storage](#database-storage)
-  - [Assignment: Using a Database](#assignment-using-a-database)
-  - [TODO: more to come...](#todo-more-to-come)
-
-/~
-
 # Database Storage
 
 A **database** is an organized collection of data along with the systems and methods used to store, manage, and access that data.

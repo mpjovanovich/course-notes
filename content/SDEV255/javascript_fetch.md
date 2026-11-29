@@ -3,11 +3,6 @@ title: JavaScript Fetch API
 course: SDEV255
 ---
 
-- [JavaScript Fetch API](#javascript-fetch-api)
-  - [Advantages Over Full Page Reload:](#advantages-over-full-page-reload)
-  - [Return Types](#return-types)
-  - [Typical Fetch API Usage](#typical-fetch-api-usage)
-
 # JavaScript Fetch API
 
 The **Fetch API** is way to make HTTP requests in JavaScript using promises.

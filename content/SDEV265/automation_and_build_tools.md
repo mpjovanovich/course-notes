@@ -3,12 +3,6 @@ title: Automation and Build Tools
 course: SDEV265
 ---
 
-~.toc
-
-- [Automation and Build Tools](#automation-and-build-tools)
-
-/~
-
 # Automation and Build Tools
 
 ~.focusContent.lookout

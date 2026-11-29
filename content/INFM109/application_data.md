@@ -3,17 +3,6 @@ title: Data in Applications
 course: INFM109
 ---
 
-~.toc
-
-- [Data in Applications](#data-in-applications)
-  - [Data Capture](#data-capture)
-  - [Data Storage](#data-storage)
-  - [Open vs Proprietary File Formats](#open-vs-proprietary-file-formats)
-  - [Interoperability](#interoperability)
-  - [Vendor Lock-in](#vendor-lock-in)
-
-/~
-
 # Data in Applications
 
 From an informatics perspective, an application is largely a machine for **capturing**, **storing**, and **exchanging** data.

@@ -3,12 +3,6 @@ title: Singly Linked List
 course: SDEV200
 ---
 
-~.toc
-
-- [Singly Linked List](#singly-linked-list)
-
-/~
-
 # Singly Linked List
 
 ```java

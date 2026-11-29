@@ -3,13 +3,6 @@ title: Abstract Classes and Methods
 course: SDEV200
 ---
 
-~.toc
-
-- [Abstract Classes and Methods](#abstract-classes-and-methods)
-  - [Abstract Class Example](#abstract-class-example)
-
-/~
-
 # Abstract Classes and Methods
 
 **Abstract classes** are classes that cannot be instantiated (created using the `new` keyword).

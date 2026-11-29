@@ -2,18 +2,6 @@
 title: GitHub Classroom
 ---
 
-~.toc
-
-- [GitHub Classroom](#github-classroom)
-  - [Accepting Assignments](#accepting-assignments)
-  - [Submitting Assignments](#submitting-assignments)
-  - [Finding Your Repository (Organizations)](#finding-your-repository-organizations)
-  - [Viewing Instructor Feedback](#viewing-instructor-feedback)
-    - [GitHub Web](#github-web)
-    - [VS Code Extension](#vs-code-extension)
-
-/~
-
 # GitHub Classroom
 
 GitHub Classroom allows you to keep track of repositories that are created by your instructor for the course.

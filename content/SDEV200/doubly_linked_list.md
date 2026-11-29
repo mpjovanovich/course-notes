@@ -3,12 +3,6 @@ title: Doubly Linked List
 course: SDEV200
 ---
 
-~.toc
-
-- [Doubly Linked List](#doubly-linked-list)
-
-/~
-
 # Doubly Linked List
 
 ```java

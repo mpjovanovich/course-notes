@@ -3,13 +3,6 @@ title: Distributed Systems
 course: SDEV265
 ---
 
-- [Distributed Systems](#distributed-systems)
-  - [Physical vs Logical Separation](#physical-vs-logical-separation)
-  - [Advantages of Distributed Systems](#advantages-of-distributed-systems)
-  - [Challenges of Distributed Systems](#challenges-of-distributed-systems)
-  - [Case Study: Building a Distributed Application](#case-study-building-a-distributed-application)
-  - [Case Study: Hadoop](#case-study-hadoop)
-
 # Distributed Systems
 
 A **distributed system** is a collection of independent computers that appear to the user as a single coherent system.

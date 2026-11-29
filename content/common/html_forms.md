@@ -2,47 +2,6 @@
 title: HTML Forms
 ---
 
-~.toc
-
-- [HTML Forms](#html-forms)
-  - [Purpose](#purpose)
-  - [Form Attributes](#form-attributes)
-    - [Action](#action)
-    - [Method](#method)
-  - [User Centered Design](#user-centered-design)
-    - [General Goals](#general-goals)
-    - [Why is it important?:](#why-is-it-important)
-    - [Affordance](#affordance)
-    - [Signifiers](#signifiers)
-    - [Constraints](#constraints)
-    - [Mapping](#mapping)
-    - [Feedback](#feedback)
-  - [Child Elements](#child-elements)
-    - [Fieldset and Legend](#fieldset-and-legend)
-    - [Label](#label)
-      - [Explicit Label](#explicit-label)
-      - [Implicit Label](#implicit-label)
-    - [Input](#input)
-      - [Button Inputs](#button-inputs)
-      - [Multivalued Inputs](#multivalued-inputs)
-        - [Checkbox Selection](#checkbox-selection)
-        - [Select and Radio Button Selection](#select-and-radio-button-selection)
-      - [Text Inputs](#text-inputs)
-      - [Date and Time Inputs](#date-and-time-inputs)
-      - [Numeric Inputs](#numeric-inputs)
-      - [Other Inputs](#other-inputs)
-  - [Form Constraints](#form-constraints)
-  - [Autocomplete](#autocomplete)
-  - [Styling Forms](#styling-forms)
-    - [Selecting Input Elements by Type](#selecting-input-elements-by-type)
-    - [Psuedo-Classes](#psuedo-classes)
-      - [Focus](#focus)
-      - [Invalid vs User-invalid](#invalid-vs-user-invalid)
-  - [Summary of Best Practices](#summary-of-best-practices)
-  - [Demo - Tying it All Together](#demo---tying-it-all-together)
-
-/~
-
 # HTML Forms
 
 **Prof put this in here to remind himself to do this later - separate usability notes from form notes.**

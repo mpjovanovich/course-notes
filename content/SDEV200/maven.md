@@ -3,16 +3,6 @@ title: Building Java Projects with Maven
 course: SDEV200
 ---
 
-~.toc
-
-- [Building Java Projects with Maven](#building-java-projects-with-maven)
-  - [Maven](#maven)
-  - [Maven Project Structure](#maven-project-structure)
-    - [Source Code](#source-code)
-    - [pom.xml](#pomxml)
-
-/~
-
 # Building Java Projects with Maven
 
 ## Maven

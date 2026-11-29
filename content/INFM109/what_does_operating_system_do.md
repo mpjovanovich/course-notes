@@ -3,28 +3,6 @@ title: What does an Operating System Do?
 course: INFM109
 ---
 
-~.toc
-
-- [What does an Operating System Do?](#what-does-an-operating-system-do)
-  - [Access to Hardware](#access-to-hardware)
-  - [Process Management](#process-management)
-  - [Memory Management](#memory-management)
-    - [Paging](#paging)
-    - [Paging and Swap Space](#paging-and-swap-space)
-    - [Thrashing](#thrashing)
-    - [Virtual Memory](#virtual-memory)
-    - [Safe Memory Access](#safe-memory-access)
-  - [Multitasking OS](#multitasking-os)
-    - [Interleaved Execution](#interleaved-execution)
-    - [Multitasking vs Parallel Processing](#multitasking-vs-parallel-processing)
-  - [Input/Output (IO)](#inputoutput-io)
-    - [Buffers](#buffers)
-    - [Device Drivers](#device-drivers)
-  - [File Systems](#file-systems)
-    - [Disk Partitioning](#disk-partitioning)
-
-/~
-
 # What does an Operating System Do?
 
 The programs that we use directly are called **applications**.

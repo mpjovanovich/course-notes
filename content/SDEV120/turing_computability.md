@@ -3,16 +3,6 @@ title: Turing and Computability
 course: SDEV120
 ---
 
-~.toc
-
-- [Computability](#computability)
-  - [Alan Turing](#alan-turing)
-  - [The Halting Problem](#the-halting-problem)
-- [The Turing Machine](#the-turing-machine)
-  - [Consequences for Modern Computing](#consequences-for-modern-computing)
-
-/~
-
 # Computability
 
 <figure>

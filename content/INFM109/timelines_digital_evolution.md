@@ -3,20 +3,6 @@ title: Timelines - Digital Evolution
 course: INFM109
 ---
 
-~.toc
-
-- [Timelines](#timelines)
-  - [How our Technology Evolved](#how-our-technology-evolved)
-    - [General Computing](#general-computing)
-    - [Internet](#internet)
-    - [Personal Computers and Devices](#personal-computers-and-devices)
-  - [Expected Tech Literacy Through the Digital Age](#expected-tech-literacy-through-the-digital-age)
-  - [Paradigm Shifts](#paradigm-shifts)
-    - [Terminology](#terminology)
-    - [Key Changes](#key-changes)
-
-/~
-
 # Timelines
 
 <figure>

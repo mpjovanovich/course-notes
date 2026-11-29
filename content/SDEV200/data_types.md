@@ -3,20 +3,6 @@ title: Data Types
 course: SDEV200
 ---
 
-~.toc
-
-- [Data Types](#data-types)
-  - [Primitive Data Types](#primitive-data-types)
-  - [Which Type to Choose](#which-type-to-choose)
-  - [Data Type Suffixes](#data-type-suffixes)
-  - [Data Type Conversions](#data-type-conversions)
-    - [Implicit Conversion](#implicit-conversion)
-    - [Explicit Conversion](#explicit-conversion)
-    - [String Conversions](#string-conversions)
-  - [Special Note: String Comparison](#special-note-string-comparison)
-
-/~
-
 # Data Types
 
 Java is a statically typed language. This means that:

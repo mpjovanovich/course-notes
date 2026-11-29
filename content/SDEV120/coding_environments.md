@@ -3,19 +3,6 @@ title: Coding Environments
 course: SDEV120
 ---
 
-~.toc
-
-- [Coding Environments](#coding-environments)
-  - [Integrated Development Environments (IDEs)](#integrated-development-environments-ides)
-    - [Features](#features)
-      - [Syntax Highlighting](#syntax-highlighting)
-      - [Auto-Formatting](#auto-formatting)
-      - [Code Completion](#code-completion)
-      - [Debugging](#debugging)
-      - [Version Control Integration](#version-control-integration)
-
-/~
-
 # Coding Environments
 
 <figure>

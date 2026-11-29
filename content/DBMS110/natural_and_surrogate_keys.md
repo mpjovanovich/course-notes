@@ -3,17 +3,6 @@ title: Natural and Surrogate Keys
 course: DBMS110
 ---
 
-~.toc
-
-- [Natural and Surrogate Keys](#natural-and-surrogate-keys)
-  - [Natural Keys](#natural-keys)
-    - [Compound Keys](#compound-keys)
-  - [Surrogate Keys](#surrogate-keys)
-    - [Advantages of Surrogate Keys](#advantages-of-surrogate-keys)
-    - [Mental Model for Surrogate Keys](#mental-model-for-surrogate-keys)
-
-/~
-
 # Natural and Surrogate Keys
 
 We learned that each record in a table must have a unique identifier called the **primary key**. What we choose for that key has consequences for the database system.

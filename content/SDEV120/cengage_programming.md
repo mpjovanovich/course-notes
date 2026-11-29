@@ -2,26 +2,6 @@
 title: Cengage Programming Assignments
 ---
 
-~.toc
-
-- [Cengage Programming Assignments](#cengage-programming-assignments)
-  - [Which Browser to Use](#which-browser-to-use)
-  - [Enabling Popups](#enabling-popups)
-  - [Orientation With the IDE](#orientation-with-the-ide)
-    - [Using Files](#using-files)
-    - [Running Code](#running-code)
-      - [Output](#output)
-      - [Understanding Errors](#understanding-errors)
-      - [Debugging With Breakpoints](#debugging-with-breakpoints)
-        - [Stepping Through Code](#stepping-through-code)
-        - [Tracking Values](#tracking-values)
-  - [Checking Your Work with Cengage](#checking-your-work-with-cengage)
-    - [Accessing the Companion Tool](#accessing-the-companion-tool)
-    - [Running Tests](#running-tests)
-  - [Submitting Assignments](#submitting-assignments)
-
-/~
-
 # Cengage Programming Assignments
 
 ## Which Browser to Use

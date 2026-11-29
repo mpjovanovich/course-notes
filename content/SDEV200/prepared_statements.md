@@ -3,16 +3,6 @@ title: Prepared Statements
 course: SDEV200
 ---
 
-~.toc
-
-- [Prepared Statements](#prepared-statements)
-  - [Example](#example)
-  - [SQL Injection](#sql-injection)
-  - [Naive Implementation](#naive-implementation)
-  - [Prepared Statements](#prepared-statements-1)
-
-/~
-
 # Prepared Statements
 
 **Prepared Statements** are a way to execute SQL statements with parameters.

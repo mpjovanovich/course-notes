@@ -3,10 +3,6 @@ title: Virtualization
 course: INFM109
 ---
 
-~.toc
-
-/~
-
 # Virtualization
 
 <figure>

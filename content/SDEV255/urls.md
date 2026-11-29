@@ -3,14 +3,6 @@ title: URLs
 course: SDEV255
 ---
 
-- [Understanding URL](#understanding-url)
-  - [Protocol](#protocol)
-  - [Domain Name](#domain-name)
-  - [Localhost](#localhost)
-  - [Port](#port)
-  - [Default ports:](#default-ports)
-  - [Path](#path)
-
 # Understanding URL
 
 <figure>

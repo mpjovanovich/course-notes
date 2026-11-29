@@ -3,26 +3,6 @@ title: PHP - Intro
 course: SDEV255
 ---
 
-- [PHP: Intro](#php-intro)
-- [Syntax](#syntax)
-  - [Printing Output](#printing-output)
-  - [PHP Variable Naming Conventions](#php-variable-naming-conventions)
-- [Basic Data Types](#basic-data-types)
-  - [Type Casting](#type-casting)
-  - [Strings](#strings)
-  - [String Concatenation](#string-concatenation)
-  - [Common String Functions](#common-string-functions)
-  - [Arrays](#arrays)
-  - [Indexed Arrays](#indexed-arrays)
-  - [Associative Arrays](#associative-arrays)
-    - [Array Functions](#array-functions)
-- [Embedding PHP in HTML](#embedding-php-in-html)
-  - [Shorthand Echo](#shorthand-echo)
-- [Configuration](#configuration)
-  - [php.ini](#phpini)
-    - [Things we Might Change](#things-we-might-change)
-  - [Displaying phpinfo()](#displaying-phpinfo)
-
 # PHP: Intro
 
 PHP allows us to create **dynamic web pages**.

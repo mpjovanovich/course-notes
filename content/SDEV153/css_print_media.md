@@ -3,10 +3,6 @@ title: CSS Print Media
 course: SDEV153
 ---
 
-- [CSS for Print Media](#css-for-print-media)
-  - [Common Print Units](#common-print-units)
-  - [CSS Print Media Rule](#css-print-media-rule)
-
 # CSS for Print Media
 
 - CSS can be used to style the printed version of a web page.

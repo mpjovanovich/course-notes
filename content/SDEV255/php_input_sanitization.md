@@ -3,19 +3,6 @@ title: PHP - Sanitization
 course: SDEV255
 ---
 
-- [Sanitization](#sanitization)
-  - [Validation vs Sanitization](#validation-vs-sanitization)
-  - [Purpose of Sanitization](#purpose-of-sanitization)
-  - [Removing Unwanted Values](#removing-unwanted-values)
-    - [trim()](#trim)
-    - [strip_tags()](#strip_tags)
-  - [Escaping Values](#escaping-values)
-    - [Cross-Site Scripting (XSS)](#cross-site-scripting-xss)
-      - [How XSS Works](#how-xss-works)
-      - [XSS Example](#xss-example)
-    - [htmlspecialchars()](#htmlspecialchars)
-  - [Topics for Later](#topics-for-later)
-
 # Sanitization
 
 ## Validation vs Sanitization

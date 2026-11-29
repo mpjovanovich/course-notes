@@ -3,16 +3,6 @@ title: Modeling M:N Relationships
 course: DBMS110
 ---
 
-~.toc
-
-- [Modeling Many-to-Many (M:N) Relationships](#modeling-many-to-many-mn-relationships)
-  - [Process for Modeling M:N Relationships](#process-for-modeling-mn-relationships)
-  - [Example: Author to Book](#example-author-to-book)
-  - [Exercises](#exercises)
-  - [Full Walkthrough](#full-walkthrough)
-
-/~
-
 # Modeling Many-to-Many (M:N) Relationships
 
 When identifying entities and relationships at a high level, we often encounter many-to-many (M:N) relationships.

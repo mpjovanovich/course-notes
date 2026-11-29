@@ -3,16 +3,6 @@ title: Input / Output
 course: SDEV200
 ---
 
-~.toc
-
-- [Output](#output)
-- [Input](#input)
-  - [Basic Usage](#basic-usage)
-  - [Scanner Methods](#scanner-methods)
-  - [The Input Buffer](#the-input-buffer)
-
-/~
-
 # Output
 
 We use the following methods to output data to the console:

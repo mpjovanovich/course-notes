@@ -3,8 +3,6 @@ title: Feasibility
 course: SDEV265
 ---
 
-- [Feasibility Study](#feasibility-study)
-
 # Feasibility Study
 
 An early step to figure out whether or not to move forward with a project.

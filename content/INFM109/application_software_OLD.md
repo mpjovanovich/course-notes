@@ -3,27 +3,6 @@ title: Application Software
 course: INFM109
 ---
 
-~.toc
-
-- [Software Applications: Types, Uses, and Management](#software-applications-types-uses-and-management)
-  - [Types of Applications](#types-of-applications)
-    - [Classification of Applications](#classification-of-applications)
-      - [Local vs Remote](#local-vs-remote)
-      - [Native vs Web](#native-vs-web)
-    - [Design Considerations](#design-considerations)
-    - [Productivity Applications](#productivity-applications)
-    - [Graphics Technologies](#graphics-technologies)
-      - [Bitmap/raster graphics](#bitmapraster-graphics)
-      - [Vector graphics](#vector-graphics)
-      - [Compression](#compression)
-  - [Software Business \& Management](#software-business--management)
-    - [Payment Models](#payment-models)
-    - [Software Distribution Channels](#software-distribution-channels)
-    - [Target Markets](#target-markets)
-    - [Software Updates and Versioning](#software-updates-and-versioning)
-
-/~
-
 # Software Applications: Types, Uses, and Management
 
 ## Types of Applications

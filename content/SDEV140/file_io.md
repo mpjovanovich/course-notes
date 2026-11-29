@@ -3,23 +3,6 @@ title: File I/O
 course: SDEV140
 ---
 
-~.toc
-
-- [File I/O](#file-io)
-  - [What is a file?](#what-is-a-file)
-  - [Loading a File](#loading-a-file)
-  - [Saving a File](#saving-a-file)
-  - [File Access Modes](#file-access-modes)
-  - [Checking for file Existence](#checking-for-file-existence)
-  - [File I/O Functions in Python](#file-io-functions-in-python)
-  - [Context Managers](#context-managers)
-  - [Reading: Line by Line vs Entire File](#reading-line-by-line-vs-entire-file)
-    - [Whole File](#whole-file)
-    - [Line by Line](#line-by-line)
-  - [Writing](#writing)
-
-/~
-
 # File I/O
 
 **I/O** = Input/Output

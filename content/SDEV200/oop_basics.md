@@ -3,16 +3,6 @@ title: Object Oriented Programming
 course: SDEV200
 ---
 
-~.toc
-
-- [Object Oriented Programming](#object-oriented-programming)
-  - [Definitions](#definitions)
-  - [Creating a Class in Java](#creating-a-class-in-java)
-  - [Constructors](#constructors)
-  - [The `this` Keyword](#the-this-keyword)
-
-/~
-
 # Object Oriented Programming
 
 ## Definitions

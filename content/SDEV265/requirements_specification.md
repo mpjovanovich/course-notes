@@ -3,24 +3,6 @@ title: Requirements Specification
 course: SDEV265
 ---
 
-~.toc
-
-- [Requirements Sepecification](#requirements-sepecification)
-  - [User Requirements](#user-requirements)
-  - [System Requirements (Functional Specifications)](#system-requirements-functional-specifications)
-  - [Keywords](#keywords)
-  - [Natural Language vs Structured Formats](#natural-language-vs-structured-formats)
-- [Functional vs Non-Functional Requirements (vs Business Rules)](#functional-vs-non-functional-requirements-vs-business-rules)
-  - [Functional Requirements](#functional-requirements)
-  - [Non-Functional Requirements](#non-functional-requirements)
-    - [Product Requirements](#product-requirements)
-    - [Organizational Requirements](#organizational-requirements)
-    - [External Requirements](#external-requirements)
-    - [Using Quantitative Metrics](#using-quantitative-metrics)
-  - [Business Rules](#business-rules)
-
-/~
-
 # Requirements Sepecification
 
 _Reference:_

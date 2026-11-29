@@ -3,20 +3,6 @@ title: The Internet
 course: INFM109
 ---
 
-~.toc
-
-- [The Internet](#the-internet)
-  - [URLs](#urls)
-  - [Domain Name System (DNS)](#domain-name-system-dns)
-  - [IP Addresses](#ip-addresses)
-  - [Client-Server Model](#client-server-model)
-  - [TCP](#tcp)
-  - [The Physical Path](#the-physical-path)
-  - [HTTP and HTTPS](#http-and-https)
-  - [Putting it All Together: A Round Trip](#putting-it-all-together-a-round-trip)
-
-/~
-
 # The Internet
 
 The **Internet** is a global network that connects computers all around the world. It consists of:

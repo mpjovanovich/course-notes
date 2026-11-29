@@ -3,17 +3,6 @@ title: Propositional Logic - Order of Operations
 course: SDEV120
 ---
 
-~.toc
-
-- [Order of Operations](#order-of-operations)
-  - [Arithmetic Order of Operations](#arithmetic-order-of-operations)
-    - [Modulus](#modulus)
-    - [Practice Problems](#practice-problems)
-  - [Logical Order of Operations](#logical-order-of-operations)
-    - [Practice Problems](#practice-problems-1)
-
-/~
-
 # Order of Operations
 
 ## Arithmetic Order of Operations

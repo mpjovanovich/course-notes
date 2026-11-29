@@ -3,16 +3,6 @@ title: Data Type Challenges and Limitations
 course: SDEV120
 ---
 
-~.toc
-
-- [Data Type Challenges and Limitations](#data-type-challenges-and-limitations)
-  - [Truncation](#truncation)
-  - [Rounding Errors](#rounding-errors)
-  - [Overflow](#overflow)
-  - [Underflow](#underflow)
-
-/~
-
 # Data Type Challenges and Limitations
 
 ## Truncation

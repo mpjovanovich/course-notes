@@ -3,18 +3,6 @@ title: Software Testing Hierarchy
 course: SDEV265
 ---
 
-~.toc
-
-- [Software Testing Hierarchy](#software-testing-hierarchy)
-  - [Unit Testing](#unit-testing)
-    - [What does a unit test look like?](#what-does-a-unit-test-look-like)
-    - [Faking and Mocking](#faking-and-mocking)
-  - [Integration Testing](#integration-testing)
-  - [End-to-End (E2E) testing](#end-to-end-e2e-testing)
-  - [Summary](#summary)
-
-/~
-
 # Software Testing Hierarchy
 
 <figure>

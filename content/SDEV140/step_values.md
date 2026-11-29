@@ -3,13 +3,6 @@ title: Step Values
 course: SDEV140
 ---
 
-~.toc
-
-- [Step Values](#step-values)
-  - [Off by One Errors](#off-by-one-errors)
-
-/~
-
 # Step Values
 
 - We can **increment** or **decrement** the step value by a value other than 1.

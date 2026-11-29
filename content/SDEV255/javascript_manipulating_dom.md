@@ -3,25 +3,6 @@ title: JavaScript - Manipulating the DOM
 course: SDEV255
 ---
 
-- [Manipulating the DOM](#manipulating-the-dom)
-  - [Document Object Model (DOM)](#document-object-model-dom)
-  - [DOM Tree](#dom-tree)
-  - [Getting Elements from the DOM](#getting-elements-from-the-dom)
-    - [By ID](#by-id)
-    - [By CSS Selector](#by-css-selector)
-      - [Selecting Elements by ID:](#selecting-elements-by-id)
-      - [Selecting Elements by Class:](#selecting-elements-by-class)
-      - [Selecting Elements by Tag Name:](#selecting-elements-by-tag-name)
-      - [Selecting Nested Elements:](#selecting-nested-elements)
-    - [Getting Children of an Element](#getting-children-of-an-element)
-  - [Modifying HTML Elements](#modifying-html-elements)
-    - [Changing Element Text:](#changing-element-text)
-    - [Form Input Retrieval:](#form-input-retrieval)
-    - [Changing Element Style:](#changing-element-style)
-    - [Changing Element Attributes:](#changing-element-attributes)
-  - [Adding and Removing Elements](#adding-and-removing-elements)
-  - [CSS vs JavaScript](#css-vs-javascript)
-
 # Manipulating the DOM
 
 ## Document Object Model (DOM)

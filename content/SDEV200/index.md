@@ -3,20 +3,6 @@ title: Home
 course: SDEV200
 ---
 
-~.toc
-
-- [SDEV200](#sdev200)
-  - [Module 01](#module-01)
-  - [Module 02](#module-02)
-  - [Module 03](#module-03)
-  - [Module 04](#module-04)
-  - [Module 05](#module-05)
-  - [Module 0X](#module-0x)
-  - [Mid-term Review of Concepts](#mid-term-review-of-concepts)
-  - [Module 06](#module-06)
-
-/~
-
 # SDEV200
 
 ## Module 01

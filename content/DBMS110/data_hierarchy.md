@@ -3,14 +3,6 @@ title: The Data Hierarchy
 course: DBMS110
 ---
 
-~.toc
-
-- [The Data Hierarchy](#the-data-hierarchy)
-  - [Database (Relational)](#database-relational)
-  - [Object-Oriented](#object-oriented)
-
-/~
-
 # The Data Hierarchy
 
 Data in an information system is organized into a hierarchy of levels of detail.

@@ -3,15 +3,6 @@ title: Data and Information
 course: DBMS110
 ---
 
-~.toc
-
-- [Data and Information](#data-and-information)
-  - [Information vs Data](#information-vs-data)
-  - [Information Systems](#information-systems)
-  - [How Data is Used](#how-data-is-used)
-
-/~
-
 # Data and Information
 
 ## Information vs Data

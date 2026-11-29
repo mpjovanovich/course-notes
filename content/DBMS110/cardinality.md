@@ -3,16 +3,6 @@ title: Cardinality
 course: DBMS110
 ---
 
-~.toc
-
-- [Cardinality](#cardinality)
-  - [Connecting Entities with Cardinality Notation](#connecting-entities-with-cardinality-notation)
-  - [Update:](#update)
-  - [Shorthand Notation](#shorthand-notation)
-  - [Examples and Exercises](#examples-and-exercises)
-
-/~
-
 # Cardinality
 
 We've seen how entities can be related to other entities using foreign keys.

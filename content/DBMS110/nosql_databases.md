@@ -3,14 +3,6 @@ title: NoSQL Databases
 course: DBMS110
 ---
 
-~.toc
-
-- [NoSQL Databases](#nosql-databases)
-  - [Why Relational Databases?](#why-relational-databases)
-  - [Why NoSQL?](#why-nosql)
-
-/~
-
 # NoSQL Databases
 
 **NoSQL** database is a term that generally refers to a database that is not the traditional relational model. It does not mean that SQL is not used. You may hear it referred to as "not only SQL".

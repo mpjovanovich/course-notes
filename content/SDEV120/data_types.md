@@ -3,17 +3,6 @@ title: Data Types
 course: SDEV120
 ---
 
-~.toc
-
-- [Data Types](#data-types)
-  - [Checking Data Type in Python](#checking-data-type-in-python)
-  - [Numeric Data Types](#numeric-data-types)
-  - [Text Data Types](#text-data-types)
-  - [Boolean Data Types](#boolean-data-types)
-  - [Compound Data Types](#compound-data-types)
-
-/~
-
 # Data Types
 
 - A **data type** tells the compiler or interpreter what type of data a variable / constant is allowed and intended to hold.

@@ -4,22 +4,6 @@ course: DBMS110
 showBreadcrumb: false
 ---
 
-~.toc
-
-- [DBMS110](#dbms110)
-  - [Announcements](#announcements)
-  - [Module 00: Course Introduction](#module-00-course-introduction)
-  - [Module 01: Introduction to Databases](#module-01-introduction-to-databases)
-  - [Module 02: Fundamentals of Sets](#module-02-fundamentals-of-sets)
-  - [Module 03: Data Modeling and ERDs](#module-03-data-modeling-and-erds)
-  - [Module 04: SQL CRUD Operations](#module-04-sql-crud-operations)
-  - [Module 05: Database Design and Normalization](#module-05-database-design-and-normalization)
-  - [Module 06: SQL JOINs and Relational Queries](#module-06-sql-joins-and-relational-queries)
-  - [Module 07: Unstructured Data and Relational Alternatives](#module-07-unstructured-data-and-relational-alternatives)
-  - [Module 08: Business Intelligence and Data Analytics](#module-08-business-intelligence-and-data-analytics)
-
-/~
-
 # DBMS110
 
 ## Announcements

@@ -3,21 +3,6 @@ title: Cybersecurity Threat Landscape
 course: INFM109
 ---
 
-~.toc
-
-- [Cybersecurity Threat Landscape](#cybersecurity-threat-landscape)
-  - [Types of Cyberattacks](#types-of-cyberattacks)
-    - [Malware](#malware)
-    - [Ransomware](#ransomware)
-    - [Distributed Denial of Service (DDoS)](#distributed-denial-of-service-ddos)
-    - [Phishing](#phishing)
-    - [Man in the Middle Attack](#man-in-the-middle-attack)
-    - [Code Injection](#code-injection)
-    - [Demo: SQL Injection Attach](#demo-sql-injection-attach)
-    - [Exercise: How to Scam Users 101](#exercise-how-to-scam-users-101)
-
-/~
-
 # Cybersecurity Threat Landscape
 
 ## Types of Cyberattacks

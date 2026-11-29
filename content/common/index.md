@@ -2,17 +2,6 @@
 title: Common Resources
 ---
 
-~.toc
-
-- [Coding Punctuation](#coding-punctuation)
-- [Command Line (Bash)](#command-line-bash)
-- [Python](#python)
-- [Visual Studio Code](#visual-studio-code)
-- [Source Control (Git and GitHub)](#source-control-git-and-github)
-- [Additional Resources](#additional-resources)
-
-/~
-
 # Coding Punctuation
 
 - [Coding Punctuation](coding_punctuation.html)

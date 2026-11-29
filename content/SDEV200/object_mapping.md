@@ -3,13 +3,6 @@ title: Object Mapping
 course: SDEV200
 ---
 
-~.toc
-
-- [Object Mapping](#object-mapping)
-  - [Example](#example)
-
-/~
-
 # Object Mapping
 
 We typically want to deal with objects in our code, not with raw data from a database.

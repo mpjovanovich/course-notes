@@ -3,16 +3,6 @@ title: Hexadecimal Numbers
 course: SDEV120
 ---
 
-~.toc
-
-- [Hexadecimal Numbers](#hexadecimal-numbers)
-  - [Convert: Binary to Hex](#convert-binary-to-hex)
-  - [Convert: Hex to Binary](#convert-hex-to-binary)
-    - [Example 1](#example-1)
-    - [Example 2](#example-2)
-
-/~
-
 # Hexadecimal Numbers
 
 Hexadecimal (hex) offers a nice, compact way to represent binary numbers.

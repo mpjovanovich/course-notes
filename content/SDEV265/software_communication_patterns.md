@@ -3,18 +3,6 @@ title: Software Communication Patterns
 course: SDEV265
 ---
 
-- [Software Communication Patterns](#software-communication-patterns)
-  - [Types of Communication](#types-of-communication)
-    - [Inter-Thread Communication (ITC)](#inter-thread-communication-itc)
-    - [Inter-Process Communication (IPC)](#inter-process-communication-ipc)
-    - [Inter-Service Communication (ISC)](#inter-service-communication-isc)
-  - [Communication Patterns](#communication-patterns)
-    - [Request-Response](#request-response)
-    - [Broadcast](#broadcast)
-    - [Publish-Subscribe](#publish-subscribe)
-      - [Push](#push)
-      - [Pull](#pull)
-
 # Software Communication Patterns
 
 **Software Communication Patterns** are design patterns that describe how software components communicate with each other.

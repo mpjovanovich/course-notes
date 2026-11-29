@@ -3,18 +3,6 @@ title: Data Types
 course: SDEV200
 ---
 
-~.toc
-
-- [JavaFX Layout and Controls](#javafx-layout-and-controls)
-  - [Scene](#scene)
-  - [Container Classes](#container-classes)
-  - [Basic Controls](#basic-controls)
-  - [Styling](#styling)
-  - [Example](#example)
-  - [Nesting Controls](#nesting-controls)
-
-/~
-
 # JavaFX Layout and Controls
 
 JavaFX works by arranging controls in a scene, which is then displayed in a window.

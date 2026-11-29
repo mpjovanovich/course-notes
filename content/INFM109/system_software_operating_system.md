@@ -3,23 +3,6 @@ title: System Software and the Operating System
 course: INFM109
 ---
 
-~.toc
-
-- [System Software and the Operating System](#system-software-and-the-operating-system)
-  - [Overview](#overview)
-  - [Ownership and Licensing Models](#ownership-and-licensing-models)
-    - [Open Source vs Closed Source](#open-source-vs-closed-source)
-    - [Proprietary vs Non-Proprietary](#proprietary-vs-non-proprietary)
-    - [Examples](#examples)
-  - [Major OS's in Use Today](#major-oss-in-use-today)
-    - [Microsoft Windows](#microsoft-windows)
-    - [MacOS](#macos)
-    - [Unix / Linux](#unix--linux)
-      - [The Kernel](#the-kernel)
-      - [Linux Distributions](#linux-distributions)
-
-/~
-
 # System Software and the Operating System
 
 ## Overview

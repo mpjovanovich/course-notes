@@ -2,34 +2,6 @@
 title: Basic Shell Commands
 ---
 
-~.toc
-
-- [Terminal Emulators](#terminal-emulators)
-  - [Native Shells](#native-shells)
-  - [VS Code Terminal](#vs-code-terminal)
-  - [Navigation](#navigation)
-    - [Absolute Paths](#absolute-paths)
-    - [Relative Paths](#relative-paths)
-- [Shell Commands](#shell-commands)
-  - [Utility Commands](#utility-commands)
-    - [Clear the Terminal](#clear-the-terminal)
-    - [Exit the Terminal](#exit-the-terminal)
-  - [Directory Traversal](#directory-traversal)
-    - [Print Which Directory You Are In](#print-which-directory-you-are-in)
-    - [List the Contents of a Directory](#list-the-contents-of-a-directory)
-    - [Change Directory](#change-directory)
-  - [File Manipulation](#file-manipulation)
-    - [Create a New Folder](#create-a-new-folder)
-    - [Remove a Directory](#remove-a-directory)
-    - [Create a New File](#create-a-new-file)
-    - [Copy a File](#copy-a-file)
-    - [Move a File](#move-a-file)
-    - [Rename a File](#rename-a-file)
-    - [Delete a File](#delete-a-file)
-  - [What Should I Be Able to Do?](#what-should-i-be-able-to-do)
-
-/~
-
 # Terminal Emulators
 
 - A **terminal** is a program that allows you to interact with the operating system.

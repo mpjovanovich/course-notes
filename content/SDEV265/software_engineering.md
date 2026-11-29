@@ -3,19 +3,6 @@ title: Software Engineering
 course: SDEV265
 ---
 
-- [Software Engineering](#software-engineering)
-  - [Why is software engineering important?](#why-is-software-engineering-important)
-  - [The Balancing Act](#the-balancing-act)
-  - [Attributes of Good Software](#attributes-of-good-software)
-  - [Fundamental Activities of Software Engineering](#fundamental-activities-of-software-engineering)
-  - [Software Engineering vs Software Development](#software-engineering-vs-software-development)
-  - [Ethical Considerations](#ethical-considerations)
-    - [Dillemas](#dillemas)
-      - [Case 1: The Abusive Boss](#case-1-the-abusive-boss)
-      - [Case 2: The Negligent Coworker](#case-2-the-negligent-coworker)
-      - [Case 3: The Unethical Project](#case-3-the-unethical-project)
-    - [Issues](#issues)
-
 # Software Engineering
 
 ## Why is software engineering important?

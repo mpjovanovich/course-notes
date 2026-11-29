@@ -3,10 +3,6 @@ title: Open/Closed Principle
 course: SDEV265
 ---
 
-- [Open/Closed Principle](#openclosed-principle)
-  - [Abstract Base Classes](#abstract-base-classes)
-  - [Interfaces](#interfaces)
-
 # Open/Closed Principle
 
 "Software entities should be open for extension but closed for modification."

@@ -3,12 +3,6 @@ title: PHP - Functions
 course: SDEV255
 ---
 
-- [Functions](#functions)
-  - [Strict Types](#strict-types)
-  - [Parts of a Function](#parts-of-a-function)
-  - [Basic syntax](#basic-syntax)
-  - [Variable Scope](#variable-scope)
-
 # Functions
 
 ## Strict Types

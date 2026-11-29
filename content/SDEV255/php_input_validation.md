@@ -3,15 +3,6 @@ title: PHP - Input Validation
 course: SDEV255
 ---
 
-- [Input Validation](#input-validation)
-  - [Presence Checks](#presence-checks)
-    - [Truthy and Falsy](#truthy-and-falsy)
-    - [Built in Functions](#built-in-functions)
-    - [Comparison of Functions](#comparison-of-functions)
-  - [Data Type Checks](#data-type-checks)
-  - [Value Checks](#value-checks)
-  - [Regular Expression Checks](#regular-expression-checks)
-
 # Input Validation
 
 ## Presence Checks

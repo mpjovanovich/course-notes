@@ -3,18 +3,6 @@ title: Application Software in Informatics
 course: INFM109
 ---
 
-~.toc
-
-- [Application Software in Informatics](#application-software-in-informatics)
-  - [Overview](#overview)
-  - [A Taxonomy of Application Software](#a-taxonomy-of-application-software)
-    - [By Purpose](#by-purpose)
-    - [By Delivery](#by-delivery)
-      - [By Platform](#by-platform)
-      - [By Hosting Model](#by-hosting-model)
-
-/~
-
 # Application Software in Informatics
 
 ## Overview

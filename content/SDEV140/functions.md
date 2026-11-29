@@ -3,23 +3,6 @@ title: Functions and Modularity
 course: SDEV140
 ---
 
-~.toc
-
-- [Functions in Python](#functions-in-python)
-  - [What are Functions?](#what-are-functions)
-  - [How are Functions Used?](#how-are-functions-used)
-  - [Key Components](#key-components)
-  - [Basic Examples](#basic-examples)
-  - [Why do we use Functions?](#why-do-we-use-functions)
-  - [Function Naming Conventions](#function-naming-conventions)
-  - [Parameters vs. Arguments](#parameters-vs-arguments)
-    - [Parameters](#parameters)
-    - [Arguments](#arguments)
-  - [Walkthrough: Creating an HTML Report](#walkthrough-creating-an-html-report)
-  - [Refactoring](#refactoring)
-
-/~
-
 # Functions in Python
 
 ## What are Functions?

@@ -3,12 +3,6 @@ title: Feature Scoping and Analysis
 course: SDEV265
 ---
 
-~.toc
-
-- [Feature Scoping and Analysis](#feature-scoping-and-analysis)
-
-/~
-
 # Feature Scoping and Analysis
 
 Software features aren't built in isolation. Before writing code, developers benefit from up front analysis - even for the most seemingly simple projects.

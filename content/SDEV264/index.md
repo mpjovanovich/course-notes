@@ -7,30 +7,6 @@ course: SDEV264
  <img src="images/huang_xiangjian_searching_for_my_parents.jpg" alt="" style="width: 100%;height: auto;">
 </figure>
 
-- [Announcements](#announcements)
-- [Schedule](#schedule)
-  - [Module 01: HTML, CSS, and TypeScript](#module-01-html-css-and-typescript)
-    - [Day 1](#day-1)
-    - [Day 2](#day-2)
-  - [Module 02: Creating an Application in React Native](#module-02-creating-an-application-in-react-native)
-    - [Day 3](#day-3)
-  - [Module 03: Component Based Layouts](#module-03-component-based-layouts)
-    - [Day 4:](#day-4)
-  - [Module 04: Parent-Child Communication](#module-04-parent-child-communication)
-    - [Day 5](#day-5)
-    - [Day 6](#day-6)
-    - [Day 7](#day-7)
-    - [Day 8](#day-8)
-    - [Day 9](#day-9)
-    - [Day 10](#day-10)
-  - [Module 05: Navigation](#module-05-navigation)
-    - [Day 11... 12... 13](#day-11-12-13)
-  - [Module 06: Web Requests](#module-06-web-requests)
-    - [Day 14](#day-14)
-  - [Day 15](#day-15)
-  - [Module 07: Working with a Data Store](#module-07-working-with-a-data-store)
-  - [Day 16](#day-16)
-
 # Announcements
 
 - Code review schedule posted.

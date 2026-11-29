@@ -3,14 +3,6 @@ title: Compiling and Running a Program
 course: SDEV200
 ---
 
-~.toc
-
-- [Compiling and Running a Program](#compiling-and-running-a-program)
-  - [Compilation](#compilation)
-  - [Running the Program](#running-the-program)
-
-/~
-
 # Compiling and Running a Program
 
 ## Compilation

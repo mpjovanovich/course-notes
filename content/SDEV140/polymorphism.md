@@ -3,14 +3,6 @@ title: Polymorphism
 course: SDEV140
 ---
 
-~.toc
-
-- [Polymorphism](#polymorphism)
-  - [The Payoff](#the-payoff)
-  - [Example: Functions that Accept Any Shape](#example-functions-that-accept-any-shape)
-
-/~
-
 # Polymorphism
 
 **Polymorphism**: Allows objects of different classes to be treated as objects of a common superclass.

@@ -3,20 +3,6 @@ title: SQL SELECT Statement
 course: DBMS110
 ---
 
-~.toc
-
-- [SQL SELECT Statement](#sql-select-statement)
-  - [Asterisk (All Columns)](#asterisk-all-columns)
-  - [Column Lists](#column-lists)
-  - [DISTINCT](#distinct)
-  - [WHERE Clause](#where-clause)
-    - [Operators](#operators)
-  - [LIKE Operator](#like-operator)
-  - [ORDER BY Clause](#order-by-clause)
-  - [LIMIT Clause](#limit-clause)
-
-/~
-
 # SQL SELECT Statement
 
 The `SELECT` statement is used to retrieve data from the database.

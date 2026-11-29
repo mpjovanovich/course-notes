@@ -3,14 +3,6 @@ title: Home
 course: SDEV255
 ---
 
-~.toc
-
-- [SDEV 255](#sdev-255)
-  - [Announcements](#announcements)
-  - [Module 00: Overview of Course Technologies](#module-00-overview-of-course-technologies)
-
-/~
-
 # SDEV 255
 
 ## Announcements

@@ -3,17 +3,6 @@ title: Multidimensional Arrays
 course: SDEV140
 ---
 
-~.toc
-
-- [Multidimensional Arrays](#multidimensional-arrays)
-  - [When to Use Multidimensional Arrays](#when-to-use-multidimensional-arrays)
-  - [Python - Lists of Lists](#python---lists-of-lists)
-  - [Accessing and Modifying Values](#accessing-and-modifying-values)
-  - [Example - Tic Tac Toe](#example---tic-tac-toe)
-  - [Example: Pet Database as List of Lists](#example-pet-database-as-list-of-lists)
-
-/~
-
 # Multidimensional Arrays
 
 <figure>

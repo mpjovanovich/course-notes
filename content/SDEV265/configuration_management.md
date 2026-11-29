@@ -3,10 +3,6 @@ title: Configuration Management
 course: SDEV265
 ---
 
-- [Configuration Management](#configuration-management)
-  - [Versioning](#versioning)
-- [Source Control](#source-control)
-
 # Configuration Management
 
 ## Versioning

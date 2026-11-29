@@ -3,24 +3,6 @@ title: Intro to Full Stack Development
 course: SDEV255
 ---
 
-- [Intro to Full Stack Development](#intro-to-full-stack-development)
-  - [The Client-Server Model](#the-client-server-model)
-  - [Request / Response Cycle](#request--response-cycle)
-    - [Front-end vs. Back-end](#front-end-vs-back-end)
-    - [Hardware Components and Tiered Architectures](#hardware-components-and-tiered-architectures)
-    - [Web Design vs. Web Development](#web-design-vs-web-development)
-- [Development Environments](#development-environments)
-  - [Local Development Environment](#local-development-environment)
-- [Technology Stack](#technology-stack)
-  - [The XAMPP Stack](#the-xampp-stack)
-    - [Web Browser](#web-browser)
-    - [JavaScript](#javascript)
-    - [Apache](#apache)
-    - [PHP](#php)
-    - [MariaDB](#mariadb)
-    - [SQL](#sql)
-    - [Summary of the Stack](#summary-of-the-stack)
-
 # Intro to Full Stack Development
 
 A **web application** is a program that:

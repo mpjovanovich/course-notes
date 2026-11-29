@@ -3,22 +3,6 @@ title: What is AI?
 course: INFM109
 ---
 
-~.toc
-
-- [What is AI?](#what-is-ai)
-  - [AI vs Human Intelligence](#ai-vs-human-intelligence)
-  - [AI in Daily Life](#ai-in-daily-life)
-  - [Classical vs Modern AI: A Paradigm Shift](#classical-vs-modern-ai-a-paradigm-shift)
-    - [Classical AI](#classical-ai)
-    - [Modern AI](#modern-ai)
-  - [Machine Learning](#machine-learning)
-    - [Supervised Learning](#supervised-learning)
-    - [Artificial Neural Networks](#artificial-neural-networks)
-      - [Training](#training)
-      - [Inference](#inference)
-
-/~
-
 # What is AI?
 
 <figure>

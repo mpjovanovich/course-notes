@@ -3,15 +3,6 @@ title: JSON
 course: DBMS110
 ---
 
-~.toc
-
-- [JSON](#json)
-  - [Format](#format)
-    - [Examples](#examples)
-    - [Serialization](#serialization)
-
-/~
-
 # JSON
 
 **JSON** stands for **JavaScript Object Notation**.

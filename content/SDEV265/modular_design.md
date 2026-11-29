@@ -3,14 +3,6 @@ title: Modular Design
 course: SDEV265
 ---
 
-- [Modular Design](#modular-design)
-  - [Benefits of Modular Design](#benefits-of-modular-design)
-  - [Principles of Modular Design](#principles-of-modular-design)
-    - [Cohesion](#cohesion)
-    - [Coupling](#coupling)
-  - [Strategies for Modular Design](#strategies-for-modular-design)
-    - [Decomposition](#decomposition)
-
 # Modular Design
 
 **Modules** are self-contained units that can be combined to create a larger system. They can be reused in other systems, which can save time and effort.

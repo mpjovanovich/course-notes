@@ -3,16 +3,6 @@ title: Software Architectural Patterns
 course: SDEV265
 ---
 
-- [Software Architectural Patterns](#software-architectural-patterns)
-  - [Layered Architectures](#layered-architectures)
-    - [Monolithic Architecture](#monolithic-architecture)
-    - [Multi-tier Architecture](#multi-tier-architecture)
-      - [Three-tier Architecture Example](#three-tier-architecture-example)
-  - [Service Architectures](#service-architectures)
-    - [Service-oriented Architecture (SOA)](#service-oriented-architecture-soa)
-    - [Microservices](#microservices)
-    - [Summary](#summary)
-
 # Software Architectural Patterns
 
 ## Layered Architectures

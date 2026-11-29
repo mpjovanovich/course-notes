@@ -3,17 +3,6 @@ title: Set Basics
 course: DBMS110
 ---
 
-~.toc
-
-- [Set Basics](#set-basics)
-  - [Definition of a Set](#definition-of-a-set)
-  - [The Null Set](#the-null-set)
-  - [Subsets](#subsets)
-  - [Venn Diagrams](#venn-diagrams)
-  - [Relation to SQL](#relation-to-sql)
-
-/~
-
 # Set Basics
 
 ## Definition of a Set

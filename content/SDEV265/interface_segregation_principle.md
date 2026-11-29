@@ -3,9 +3,6 @@ title: Interface Segregation Principle
 course: SDEV265
 ---
 
-- [Interface Segregation Principle](#interface-segregation-principle)
-  - [Example](#example)
-
 # Interface Segregation Principle
 
 "Clients should not be forced to depend upon interfaces that they do not use."

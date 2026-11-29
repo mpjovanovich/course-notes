@@ -3,15 +3,6 @@ title: JavaScript - JSON
 course: SDEV255
 ---
 
-- [JSON](#json)
-  - [How is it used?](#how-is-it-used)
-    - [Serialization](#serialization)
-    - [Representing Objects](#representing-objects)
-  - [Syntax](#syntax)
-  - [Serialization](#serialization-1)
-    - [Serialize to a String](#serialize-to-a-string)
-    - [Deserialize from a String](#deserialize-from-a-string)
-
 # JSON
 
 - **JSON** stands for **JavaScript Object Notation**.

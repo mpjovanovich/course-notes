@@ -3,14 +3,6 @@ title: Loops Introduction
 course: SDEV140
 ---
 
-~.toc
-
-- [Loops Introduction](#loops-introduction)
-  - [Pseudocode](#pseudocode)
-  - [Flowchart](#flowchart)
-
-/~
-
 # Loops Introduction
 
 <figure>

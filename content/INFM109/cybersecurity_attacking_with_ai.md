@@ -3,18 +3,6 @@ title: Attacking with AI
 course: INFM109
 ---
 
-~.toc
-
-- [Attacking with AI](#attacking-with-ai)
-  - [Automated Social Engineering](#automated-social-engineering)
-  - [Deepfakes and Impersonation](#deepfakes-and-impersonation)
-  - [AI-Powered Reconnaissance](#ai-powered-reconnaissance)
-  - [Attacking AI Powered Applications](#attacking-ai-powered-applications)
-    - [Jailbreaking](#jailbreaking)
-    - [Prompt Injection](#prompt-injection)
-
-/~
-
 # Attacking with AI
 
 AI has made traditional attack vectors cheaper, more powerful, and more difficult to detect.

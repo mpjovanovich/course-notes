@@ -3,23 +3,6 @@ title: Networking Communication Patterns
 course: INFM109
 ---
 
-~.toc
-
-- [Networking Communication Patterns](#networking-communication-patterns)
-  - [Communication Timing](#communication-timing)
-    - [Synchronous](#synchronous)
-    - [Asynchronous](#asynchronous)
-  - [Communication Models](#communication-models)
-    - [Client-Server](#client-server)
-    - [Peer-to-Peer (P2P)](#peer-to-peer-p2p)
-  - [Data Exchange Patterns](#data-exchange-patterns)
-    - [Pull](#pull)
-    - [Polling](#polling)
-    - [Push](#push)
-    - [Persistent Connection](#persistent-connection)
-
-/~
-
 # Networking Communication Patterns
 
 ## Communication Timing

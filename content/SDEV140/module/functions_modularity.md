@@ -3,18 +3,6 @@ title: Functions and Modularity
 course: SDEV140
 ---
 
-~.toc
-
-- [Module 05: Functions and Modularity](#module-05-functions-and-modularity)
-  - [Day 1](#day-1)
-    - [Lecture](#lecture)
-    - [Exercise: Functions](#exercise-functions)
-    - [Lab: Distance Formula Calculator](#lab-distance-formula-calculator)
-  - [Day 2](#day-2)
-    - [Lecture](#lecture-1)
-
-/~
-
 # Module 05: Functions and Modularity
 
 ## Day 1

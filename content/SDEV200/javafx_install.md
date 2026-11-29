@@ -3,19 +3,6 @@ title: JavaFX Installation
 course: SDEV200
 ---
 
-~.toc
-
-- [JavaFX Installation](#javafx-installation)
-  - [Download JavaFX SDK](#download-javafx-sdk)
-  - [Extract the Libraries](#extract-the-libraries)
-  - [Set up VS Code](#set-up-vs-code)
-  - [Create a Test File](#create-a-test-file)
-  - [Compile the Program](#compile-the-program)
-  - [Run the Program](#run-the-program)
-  - [Configure VS Code Debugging](#configure-vs-code-debugging)
-
-/~
-
 # JavaFX Installation
 
 ## Download JavaFX SDK

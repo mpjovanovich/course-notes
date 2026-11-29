@@ -3,32 +3,6 @@ title: Functions and Modularity
 course: SDEV120
 ---
 
-~.toc
-
-- [Functions](#functions)
-  - [Overview: Why Functions?](#overview-why-functions)
-    - [Code Reuse](#code-reuse)
-    - [Code Consistency](#code-consistency)
-    - [Code Organization](#code-organization)
-    - [Code Readability](#code-readability)
-    - [Code Testability](#code-testability)
-    - [Code Portability](#code-portability)
-  - [Anatomy of a Function](#anatomy-of-a-function)
-    - [Python Functions](#python-functions)
-      - [Calling Functions and Returning Results](#calling-functions-and-returning-results)
-      - [Parameter Naming](#parameter-naming)
-      - [Void Functions](#void-functions)
-  - [The `main` Function](#the-main-function)
-  - [Variable Scope](#variable-scope)
-    - [Local Scope](#local-scope)
-    - [Global Scope](#global-scope)
-  - [Value Passing](#value-passing)
-  - [The Call Stack](#the-call-stack)
-    - [Stack Data Structure](#stack-data-structure)
-    - [Stack Frames](#stack-frames)
-
-/~
-
 # Functions
 
 A **function** is a block of code that is grouped together to perform a specific task.

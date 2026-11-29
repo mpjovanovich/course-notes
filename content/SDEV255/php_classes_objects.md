@@ -3,21 +3,6 @@ title: PHP - Classes and Objects
 course: SDEV255
 ---
 
-- [Classes and Objects](#classes-and-objects)
-  - [Review of OOP](#review-of-oop)
-    - [Basics](#basics)
-      - [Example Classes](#example-classes)
-  - [Creating a Class in PHP](#creating-a-class-in-php)
-  - [Instantiating an Object](#instantiating-an-object)
-  - [Accessing Properties and Methods](#accessing-properties-and-methods)
-    - [String Interpolation with Objects](#string-interpolation-with-objects)
-    - [The `$this` Keyword](#the-this-keyword)
-  - [Constructors](#constructors)
-  - [Controlling Access](#controlling-access)
-    - [Getters and Setters](#getters-and-setters)
-    - [Private Methods](#private-methods)
-  - [Objects as Properties](#objects-as-properties)
-
 # Classes and Objects
 
 <p class="demo">Text Demos</p>

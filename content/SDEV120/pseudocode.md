@@ -3,17 +3,6 @@ title: PseudoCode
 course: SDEV120
 ---
 
-~.toc
-
-- [PseudoCode](#pseudocode)
-  - [What is PseudoCode?](#what-is-pseudocode)
-  - [Why use PseudoCode?](#why-use-pseudocode)
-  - [How do I write PseudoCode?](#how-do-i-write-pseudocode)
-  - [Examples](#examples)
-  - [Critical Thinking Exercise](#critical-thinking-exercise)
-
-/~
-
 # PseudoCode
 
 <figure>

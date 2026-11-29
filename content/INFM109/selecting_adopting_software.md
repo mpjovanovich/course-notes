@@ -3,19 +3,6 @@ title: Selecting and Adopting Software
 course: INFM109
 ---
 
-~.toc
-
-- [Selecting and Adopting Software](#selecting-and-adopting-software)
-  - [Commercial vs Open Source](#commercial-vs-open-source)
-  - [Build vs Buy](#build-vs-buy)
-  - [Licensing Models](#licensing-models)
-  - [Total Cost of Ownership](#total-cost-of-ownership)
-  - [Integration and Legacy Systems](#integration-and-legacy-systems)
-  - [Change Management](#change-management)
-  - [Software Updates and Versioning](#software-updates-and-versioning)
-
-/~
-
 # Selecting and Adopting Software
 
 ## Commercial vs Open Source

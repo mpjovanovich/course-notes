@@ -3,14 +3,6 @@ title: Home
 course: SDEV140
 ---
 
-~.toc
-
-- [SDEV140](#sdev140)
-  - [Announcements](#announcements)
-  - [Modules](#modules)
-
-/~
-
 # SDEV140
 
 ## Announcements

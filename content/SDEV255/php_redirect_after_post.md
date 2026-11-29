@@ -3,14 +3,6 @@ title: PHP - Redirect After POST
 course: SDEV255
 ---
 
-- [The Redirect After POST (RAP) Pattern](#the-redirect-after-post-rap-pattern)
-  - [Pattern](#pattern)
-  - [Benefits:](#benefits)
-  - [Example](#example)
-  - [Pages](#pages)
-  - [Flow](#flow)
-  - [Code](#code)
-
 # The Redirect After POST (RAP) Pattern
 
 ## Pattern

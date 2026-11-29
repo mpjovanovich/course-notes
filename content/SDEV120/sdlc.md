@@ -3,23 +3,6 @@ title: SDLC
 course: SDEV120
 ---
 
-~.toc
-
-- [Software Development Life Cycle (SDLC)](#software-development-life-cycle-sdlc)
-  - [Trends](#trends)
-  - [Paradigms](#paradigms)
-    - [Linear](#linear)
-      - [Summary](#summary)
-      - [Methodologies](#methodologies)
-    - [Iterative](#iterative)
-      - [Summary](#summary-1)
-      - [Methodologies](#methodologies-1)
-    - [Continuous](#continuous)
-      - [Summary](#summary-2)
-      - [Methodologies](#methodologies-2)
-
-/~
-
 # Software Development Life Cycle (SDLC)
 
 <figure>

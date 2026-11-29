@@ -3,12 +3,6 @@ title: String Formatting
 course: SDEV200
 ---
 
-~.toc
-
-- [String Formatting](#string-formatting)
-
-/~
-
 # String Formatting
 
 We can get fine control over the formatting of strings using the `printf()` method and **format specifiers**.

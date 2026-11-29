@@ -3,16 +3,6 @@ title: JDBC
 course: SDEV200
 ---
 
-~.toc
-
-- [JDBC](#jdbc)
-  - [SQLite JDBC Driver](#sqlite-jdbc-driver)
-    - [Documentation](#documentation)
-    - [Maven Dependency](#maven-dependency)
-    - [Usage](#usage)
-
-/~
-
 # JDBC
 
 **JDBC (Java Database Connectivity)** is Java's way to interact with databases.

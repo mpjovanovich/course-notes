@@ -3,29 +3,6 @@ title: Intro to JavaScript
 course: SDEV255
 ---
 
-~.toc
-
-- [Syntax and Basic Concepts](#syntax-and-basic-concepts)
-  - [Comments](#comments)
-  - [console.log()](#consolelog)
-  - [Semicolons](#semicolons)
-  - [Curly Braces](#curly-braces)
-  - [Variables and Constants](#variables-and-constants)
-    - [Data Types](#data-types)
-    - [Declaration and Scope](#declaration-and-scope)
-  - [Strings](#strings)
-    - [Concatenation](#concatenation)
-    - [Template Literals](#template-literals)
-  - [Arrays](#arrays)
-  - [If Statements](#if-statements)
-  - [Loops](#loops)
-    - [While](#while)
-    - [For](#for)
-    - [Foreach](#foreach)
-  - [Functions](#functions)
-
-/~
-
 # Syntax and Basic Concepts
 
 ## Comments

@@ -3,17 +3,6 @@ title: React Native Application Structure
 course: SDEV264
 ---
 
-- [React Native Application Structure](#react-native-application-structure)
-  - [assets](#assets)
-  - [node_modules](#node_modules)
-  - [.gitingore](#gitingore)
-  - [app.json](#appjson)
-  - [App.tsx](#apptsx)
-  - [babel.config.js](#babelconfigjs)
-  - [package-lock.json](#package-lockjson)
-  - [package.json](#packagejson)
-  - [tsconfig.json](#tsconfigjson)
-
 # React Native Application Structure
 
 <figure>

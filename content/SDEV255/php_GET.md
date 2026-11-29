@@ -3,20 +3,6 @@ title: PHP - GET
 course: SDEV255
 ---
 
-- [GET](#get)
-  - [Query Strings](#query-strings)
-    - [Parts of a Query String](#parts-of-a-query-string)
-    - [Sources of GET Request](#sources-of-get-request)
-    - [Form with GET Method](#form-with-get-method)
-  - [PHP GET Array](#php-get-array)
-    - [Missing Parameters](#missing-parameters)
-    - [Patterns for Checking Parameter Set](#patterns-for-checking-parameter-set)
-  - [GET Examples](#get-examples)
-    - [Self-linking Page](#self-linking-page)
-    - [Maintaining State](#maintaining-state)
-    - [Calculator Program](#calculator-program)
-  - [Passing an Array via GET](#passing-an-array-via-get)
-
 # GET
 
 A GET request is used to request data from a specified resource.

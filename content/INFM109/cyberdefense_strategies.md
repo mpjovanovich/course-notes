@@ -3,33 +3,6 @@ title: Cyber Defense Strategies
 course: INFM109
 ---
 
-~.toc
-
-- [Cyberdefense Strategies](#cyberdefense-strategies)
-  - [Security Principles](#security-principles)
-    - [Shift Left](#shift-left)
-    - [Building a Security Culture](#building-a-security-culture)
-      - [What does "shift left" look like for different IT professions?](#what-does-shift-left-look-like-for-different-it-professions)
-    - [Principle of Least Privilege](#principle-of-least-privilege)
-  - [Technical Controls](#technical-controls)
-    - [Hashing and Encryption](#hashing-and-encryption)
-      - [Key Differences Between Hashing and Encryption](#key-differences-between-hashing-and-encryption)
-      - [Hashing](#hashing)
-      - [Encryption](#encryption)
-      - [Digital Signatures](#digital-signatures)
-    - [User and Group Permissions](#user-and-group-permissions)
-      - [Basic permission types:](#basic-permission-types)
-  - [Active Threat Monitoring](#active-threat-monitoring)
-    - [Threat Intelligence](#threat-intelligence)
-    - [Using CISA Resources](#using-cisa-resources)
-  - [Implementing a Comprehensive Defense Strategy](#implementing-a-comprehensive-defense-strategy)
-    - [Layered Security (Defense in Depth)](#layered-security-defense-in-depth)
-    - [Security Monitoring and Incident Response](#security-monitoring-and-incident-response)
-      - [Key monitoring activities:](#key-monitoring-activities)
-  - [Key Takeaways](#key-takeaways)
-
-/~
-
 # Cyberdefense Strategies
 
 ## Security Principles

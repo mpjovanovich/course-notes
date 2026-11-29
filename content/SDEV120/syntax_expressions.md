@@ -3,18 +3,6 @@ title: Syntax and Expressions
 course: SDEV120
 ---
 
-~.toc
-
-## Table of Contents
-
-- [Syntax and Expressions](#syntax-and-expressions)
-  - [Syntax](#syntax)
-    - [Natural Language Syntax](#natural-language-syntax)
-    - [Programming Language Syntax](#programming-language-syntax)
-  - [Operators](#operators)
-
-/~
-
 # Syntax and Expressions
 
 In this lecture, we'll explore how to build a programming language from the ground up. To do so we'll need to understand the basic components of code: syntax, literals, variables, operators, expressions, and statements.

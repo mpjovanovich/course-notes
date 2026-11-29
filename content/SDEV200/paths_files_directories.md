@@ -3,12 +3,6 @@ title: Paths, Files, and Directories
 course: SDEV200
 ---
 
-~.toc
-
-- [Paths, Files, and Directories](#paths-files-and-directories)
-
-/~
-
 # Paths, Files, and Directories
 
 The `Path` interface is a new API that was added in Java 7. It should be preferred over the old `File` class.

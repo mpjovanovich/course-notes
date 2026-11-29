@@ -3,19 +3,6 @@ title: Document-Oriented Databases
 course: DBMS110
 ---
 
-~.toc
-
-- [Document-Oriented Databases](#document-oriented-databases)
-  - [Definition](#definition)
-  - [Example Databases](#example-databases)
-  - [Use Cases](#use-cases)
-    - [Self-Contained Data Structure](#self-contained-data-structure)
-    - [Hierarchical Data](#hierarchical-data)
-    - [Flexible Data](#flexible-data)
-    - [Distributed Data](#distributed-data)
-
-/~
-
 # Document-Oriented Databases
 
 ## Definition

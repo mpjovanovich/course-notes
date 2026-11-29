@@ -3,27 +3,6 @@ title: Arrays
 course: SDEV140
 ---
 
-~.toc
-
-- [Arrays](#arrays)
-  - [Definitions](#definitions)
-  - [Manipulating Arrays](#manipulating-arrays)
-    - [Creating a List](#creating-a-list)
-    - [Adding to a List](#adding-to-a-list)
-    - [Accessing a List Element](#accessing-a-list-element)
-    - [Reassigning an Array Element](#reassigning-an-array-element)
-    - [Getting the Length of a List](#getting-the-length-of-a-list)
-  - [Looping Through Lists](#looping-through-lists)
-    - [Looping by Index](#looping-by-index)
-    - ["foreach" Loops](#foreach-loops)
-  - [Strings are Lists (Sort of)](#strings-are-lists-sort-of)
-  - [Common List Applications](#common-list-applications)
-  - [Searching Lists](#searching-lists)
-    - [Linear Search](#linear-search)
-    - [Binary Search](#binary-search)
-
-/~
-
 # Arrays
 
 <figure>

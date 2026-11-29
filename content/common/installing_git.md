@@ -2,13 +2,6 @@
 title: Installing Git
 ---
 
-~.toc
-
-- [Windows](#windows)
-- [Mac](#mac)
-
-/~
-
 # Windows
 
 _Download Link:_

@@ -3,21 +3,6 @@ title: Types of Data
 course: SDEV265
 ---
 
-- [Types of Data](#types-of-data)
-  - [Structured Data](#structured-data)
-    - [Advantages:](#advantages)
-    - [Disdvantages:](#disdvantages)
-  - [Unstructured Data](#unstructured-data)
-    - [Advantages:](#advantages-1)
-    - [Disadvantages:](#disadvantages)
-  - [Semi-Structured Data](#semi-structured-data)
-    - [Advantages:](#advantages-2)
-    - [Disadvantages:](#disadvantages-1)
-- [Data Formats](#data-formats)
-  - [Delimited](#delimited)
-  - [XML (eXtensible Markup Language)](#xml-extensible-markup-language)
-  - [JSON (JavaScript Object Notation)](#json-javascript-object-notation)
-
 ## Types of Data
 
 ### Structured Data

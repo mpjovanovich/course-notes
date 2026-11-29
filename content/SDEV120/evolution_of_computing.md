@@ -3,19 +3,6 @@ title: Evolution of Computing
 course: SDEV120
 ---
 
-~.toc
-
-- [Evolution of Computing](#evolution-of-computing)
-  - [Early Computing](#early-computing)
-  - [Transitors](#transitors)
-  - [Moore's Law](#moores-law)
-  - [Continued Growth?](#continued-growth)
-  - [Kurzweil's Commentaries](#kurzweils-commentaries)
-  - [Alternatives to Von Neumann Architecture](#alternatives-to-von-neumann-architecture)
-  - [Alternatives to Transistor Based Computing](#alternatives-to-transistor-based-computing)
-
-/~
-
 # Evolution of Computing
 
 ## Early Computing

@@ -3,16 +3,6 @@ title: Variables and Constants
 course: SDEV120
 ---
 
-~.toc
-
-- [Variables](#variables)
-- [Constants](#constants)
-- [Declaration and Naming](#declaration-and-naming)
-  - [Naming Conventions](#naming-conventions)
-  - [Best Practices](#best-practices)
-
-/~
-
 # Variables
 
 <figure>

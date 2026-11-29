@@ -3,12 +3,6 @@ title: Case Study - Tic Tac Toe
 course: SDEV200
 ---
 
-~.toc
-
-- [Case Study - Tic Tac Toe](#case-study---tic-tac-toe)
-
-/~
-
 # Case Study - Tic Tac Toe
 
 Here is a realistic example of OOP in action. It highlights the importance of encapsulation:

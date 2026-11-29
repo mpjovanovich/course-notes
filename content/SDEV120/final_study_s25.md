@@ -3,35 +3,6 @@ title: Final Study Guide
 course: SDEV120
 ---
 
-~.toc
-
-- [Final Exam Study Guide](#final-exam-study-guide)
-    - [M06: Intro to Programming](#m06-intro-to-programming)
-      - [Coding Environments](#coding-environments)
-      - [Input, Output, and Comments in Python](#input-output-and-comments-in-python)
-      - [Variables and Constants](#variables-and-constants)
-      - [Data Types](#data-types)
-    - [M07: Selection Structures](#m07-selection-structures)
-      - [Selection Structures](#selection-structures)
-    - [M08: Loops and Iteration](#m08-loops-and-iteration)
-      - [Programming with Loops](#programming-with-loops)
-      - [Step Values](#step-values)
-    - [M09: Data Representation and Encoding](#m09-data-representation-and-encoding)
-      - [Intro to Computer Numbering Systems](#intro-to-computer-numbering-systems)
-      - [Binary Numbers](#binary-numbers)
-      - [Hexadecimal Numbers](#hexadecimal-numbers)
-      - [Metric System for Computing](#metric-system-for-computing)
-      - [Bitwise Operations](#bitwise-operations)
-      - [Numeric Data Types](#numeric-data-types)
-      - [Text Data Types](#text-data-types)
-    - [M10: Programming Paradigms](#m10-programming-paradigms)
-      - [Turing and Computability](#turing-and-computability)
-      - [Von Neumann Architecture](#von-neumann-architecture)
-      - [Evolution of Computing](#evolution-of-computing)
-      - [Evolution of Programming](#evolution-of-programming)
-
-/~
-
 # Final Exam Study Guide
 
 ### M06: Intro to Programming

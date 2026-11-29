@@ -23,11 +23,6 @@ https://reactnavigation.org/docs/handling-safe-area
     - To center actual text use textAlign and textAlignVertical (as opposed to justifyContent and alignItems)
 -->
 
-- [Layouts and Alignment](#layouts-and-alignment)
-  - [Flexbox](#flexbox)
-    - [Alignment](#alignment)
-    - [Demos](#demos)
-
 # Layouts and Alignment
 
 ## Flexbox

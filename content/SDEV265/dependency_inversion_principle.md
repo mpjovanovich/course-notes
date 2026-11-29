@@ -3,9 +3,6 @@ title: Dependency Inversion Principle
 course: SDEV265
 ---
 
-- [Dependency Inversion Principle](#dependency-inversion-principle)
-  - [Example](#example)
-
 # Dependency Inversion Principle
 
 "High-level modules should not depend on low-level modules. Both should depend on abstractions. Abstractions should not depend on details. Details should depend on abstractions."

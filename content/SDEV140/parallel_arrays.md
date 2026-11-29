@@ -3,14 +3,6 @@ title: Parallel Arrays
 course: SDEV140
 ---
 
-~.toc
-
-- [Parallel Arrays](#parallel-arrays)
-  - [Definition](#definition)
-  - [Examples](#examples)
-
-/~
-
 # Parallel Arrays
 
 ## Definition

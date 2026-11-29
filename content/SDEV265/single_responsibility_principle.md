@@ -3,10 +3,6 @@ title: Single Responsibility Principle
 course: SDEV265
 ---
 
-- [Single Responsibility Principle](#single-responsibility-principle)
-  - [Refactoring for Single Responsibility](#refactoring-for-single-responsibility)
-  - [Command Query Separation](#command-query-separation)
-
 # Single Responsibility Principle
 
 "A class should have only one reason to change."

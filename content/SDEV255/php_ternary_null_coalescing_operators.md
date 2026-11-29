@@ -3,10 +3,6 @@ title: PHP - Ternary If, Null Coalescing
 course: SDEV255
 ---
 
-- [Ternary If](#ternary-if)
-- [Null Coalescing](#null-coalescing)
-- [Comparison of Techniques](#comparison-of-techniques)
-
 # Ternary If
 
 - **Ternary** = 3 parts

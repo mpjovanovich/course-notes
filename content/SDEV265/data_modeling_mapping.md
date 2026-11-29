@@ -6,18 +6,6 @@ course: SDEV265
 > "A database is not just a collection of data, it's a collection of answers to questions that we haven't yet thought to ask"
 > -Fred Brooks, former IBM Fellow
 
-- [Data Modeling](#data-modeling)
-  - [Database](#database)
-    - [Entity-Relationship Diagram (ERD)](#entity-relationship-diagram-erd)
-      - [Cardinality](#cardinality)
-      - [Crow's Foot Notation](#crows-foot-notation)
-  - [Software Application](#software-application)
-    - [Class Diagram](#class-diagram)
-  - [Object-Relational Mapping (ORM)](#object-relational-mapping-orm)
-    - [Case Studies](#case-studies)
-      - [Example 1](#example-1)
-      - [Example 2](#example-2)
-
 # Data Modeling
 
 **Data models** are used to define and organize structured data and interfaces within a software system.

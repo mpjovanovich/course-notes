@@ -3,19 +3,6 @@ title: Intro to Computer Numbering Systems
 course: SDEV120
 ---
 
-~.toc
-
-- [Intro to Computer Numbering Systems](#intro-to-computer-numbering-systems)
-  - [Everyday Numbering Systems](#everyday-numbering-systems)
-    - [Base 10](#base-10)
-    - [Base 12 and 24](#base-12-and-24)
-    - [Base 60](#base-60)
-  - [Computer Numbering Systems](#computer-numbering-systems)
-    - [Binary](#binary)
-    - [Hexadecimal](#hexadecimal)
-
-/~
-
 # Intro to Computer Numbering Systems
 
 We can use any number of symbols to represent the same numeric value.

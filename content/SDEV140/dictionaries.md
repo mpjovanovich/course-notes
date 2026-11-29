@@ -3,28 +3,6 @@ title: Dictionaries
 course: SDEV140
 ---
 
-~.toc
-
-- [Dictionaries](#dictionaries)
-  - [Why use a Dictionary?](#why-use-a-dictionary)
-  - [Creating a Dictionary](#creating-a-dictionary)
-  - [Accessing Values](#accessing-values)
-  - [Adding new Key-Value Pairs](#adding-new-key-value-pairs)
-  - [Modifying Values](#modifying-values)
-  - [Removing Key-Value Pairs](#removing-key-value-pairs)
-  - [Checking if a Key Exists](#checking-if-a-key-exists)
-  - [Iterating Through a Dictionary](#iterating-through-a-dictionary)
-  - [Demos: Accessing Values in a Dictionary - Weather Forecast](#demos-accessing-values-in-a-dictionary---weather-forecast)
-    - [Version 1 - Normal Dictionary:](#version-1---normal-dictionary)
-    - [Version 2 - Dictionary of Arrays:](#version-2---dictionary-of-arrays)
-    - [Version 3 - Dictionary of Dictionaries:](#version-3---dictionary-of-dictionaries)
-  - [Demos: Building a Dynamic Dictionary - Student Grades Program](#demos-building-a-dynamic-dictionary---student-grades-program)
-    - [Version 1: Normal Dictionary](#version-1-normal-dictionary)
-    - [Version 2: Dictionary of Arrays](#version-2-dictionary-of-arrays)
-    - [Version 3: Dictionary of Dictionaries](#version-3-dictionary-of-dictionaries)
-
-/~
-
 # Dictionaries
 
 A dictionary is a collection of **key-value pairs**.

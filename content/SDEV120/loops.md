@@ -3,20 +3,6 @@ title: Loops
 course: SDEV120
 ---
 
-~.toc
-
-- [Loops](#loops)
-  - [Why Loops?](#why-loops)
-- [Types of loops](#types-of-loops)
-  - [`while` Loops](#while-loops)
-  - [Step Values](#step-values)
-  - [Off by One Errors](#off-by-one-errors)
-  - [Nested Loops](#nested-loops)
-  - [Sentinel Values](#sentinel-values)
-    - [Priming Read](#priming-read)
-
-/~
-
 # Loops
 
 ## Why Loops?

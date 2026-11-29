@@ -3,25 +3,6 @@ title: CSS Responsive Design
 course: SDEV153
 ---
 
-- [Responsive Design](#responsive-design)
-  - [Key Concepts of Responsive Design](#key-concepts-of-responsive-design)
-    - [Fluid Grids](#fluid-grids)
-      - [A Responsive Grid Demo](#a-responsive-grid-demo)
-    - [Fluid Media](#fluid-media)
-      - [max-width](#max-width)
-      - [srcset](#srcset)
-      - [A Responsive Media Demo](#a-responsive-media-demo)
-    - [Media Queries](#media-queries)
-  - [Media Queries](#media-queries-1)
-    - [The Viewport](#the-viewport)
-    - [Syntax](#syntax)
-    - [Width and Height](#width-and-height)
-      - [Breakpoints](#breakpoints)
-    - [Orientation](#orientation)
-    - [Combining Media Queries](#combining-media-queries)
-    - [A Media-Query Based Responsive Layout Demo](#a-media-query-based-responsive-layout-demo)
-  - [Testing Responsive Design](#testing-responsive-design)
-
 # Responsive Design
 
 **Responsive design** is a design approach that creates dynamic changes to the appearance of a website, depending on the screen size and orientation of the device being used to view it.

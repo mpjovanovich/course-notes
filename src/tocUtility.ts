@@ -1,17 +1,9 @@
-const HANDWRITTEN_TOC_REGEX = /<div[^>]*\sclass="(?:[^"]*\s)?toc(?:\s[^"]*)?"/;
-// Some pages have a handwritten TOC as a plain list without the toc wrapper.
-const UNWRAPPED_TOC_REGEX = /<ul>\s*<li>\s*<a\s+href="#/;
 const TOC_HEADING_REGEX = /<h([1-3])\s+id="([^"]*)"\s*>([\s\S]*?)<\/h\1\s*>/g;
 
 type Heading = { level: number; id: string; label: string };
 type TocEntry = Heading & { children: TocEntry[] };
 
 export function addTableOfContents(html: string): string {
-  // Temporary: pages keep a handwritten TOC until it is removed from the content.
-  if (HANDWRITTEN_TOC_REGEX.test(html) || UNWRAPPED_TOC_REGEX.test(html)) {
-    return html;
-  }
-
   const headings = findHeadings(html);
   if (headings.length === 0) {
     return html;

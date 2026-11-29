@@ -3,14 +3,6 @@ title: Entity Relationship Diagrams
 course: DBMS110
 ---
 
-~.toc
-
-- [Entity Relationship Diagrams](#entity-relationship-diagrams)
-  - [Entities](#entities)
-  - [Relationships](#relationships)
-
-/~
-
 # Entity Relationship Diagrams
 
 An **entity relationship diagram (ERD)** is a diagram that represents:

@@ -3,10 +3,6 @@ title: Intro to JSX
 course: SDEV264
 ---
 
-- [JSX](#jsx)
-  - [Core Components](#core-components)
-  - [Custom Components](#custom-components)
-
 # JSX
 
 [React: JSX](https://react.dev/learn/writing-markup-with-jsx)

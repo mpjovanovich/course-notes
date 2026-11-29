@@ -3,17 +3,6 @@ title: Critical Perspectives on Software
 course: INFM109
 ---
 
-~.toc
-
-- [Critical Perspectives on Software](#critical-perspectives-on-software)
-  - [Privacy and Telemetry](#privacy-and-telemetry)
-  - [The Subscription Economy](#the-subscription-economy)
-  - [Obsolescence and End of Support](#obsolescence-and-end-of-support)
-  - [Dark Patterns and Default Settings](#dark-patterns-and-default-settings)
-  - [Summary](#summary)
-
-/~
-
 # Critical Perspectives on Software
 
 ## Privacy and Telemetry

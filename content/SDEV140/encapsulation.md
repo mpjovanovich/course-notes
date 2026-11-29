@@ -3,19 +3,6 @@ title: Encapsulation
 course: SDEV140
 ---
 
-~.toc
-
-- [Encapsulation](#encapsulation)
-  - [Access Modifiers](#access-modifiers)
-  - [Pythonic Guidelines - Controlling Access](#pythonic-guidelines---controlling-access)
-  - [Summary](#summary)
-- [Examples](#examples)
-  - [Example 1: Maintaining State](#example-1-maintaining-state)
-  - [Example 2: Public API with Private Helpers](#example-2-public-api-with-private-helpers)
-  - [Exercise: Vet Clinic Application, v3](#exercise-vet-clinic-application-v3)
-
-/~
-
 # Encapsulation
 
 Primary purposes of **encapsulation** are to:

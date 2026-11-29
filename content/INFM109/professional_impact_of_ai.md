@@ -3,15 +3,6 @@ title: Professional Impact of AI
 course: INFM109
 ---
 
-~.toc
-
-- [Professional Impact of AI](#professional-impact-of-ai)
-  - [Professional Trends](#professional-trends)
-  - [AI in a Learning Setting](#ai-in-a-learning-setting)
-  - [Preparing for an AI-Integrated Future](#preparing-for-an-ai-integrated-future)
-
-/~
-
 # Professional Impact of AI
 
 AI is rapidly changing the technology workforce — this closes out what these models are and how they work by asking what it means for the people using them professionally.

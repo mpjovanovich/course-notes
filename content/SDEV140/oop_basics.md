@@ -3,23 +3,6 @@ title: Object Oriented Programming
 course: SDEV140
 ---
 
-~.toc
-
-- [Object Oriented Programming](#object-oriented-programming)
-  - [Basics](#basics)
-    - [Example Classes](#example-classes)
-  - [Creating a Class in Python](#creating-a-class-in-python)
-    - [Pythonic Guidelines - Class Names](#pythonic-guidelines---class-names)
-  - [Instantiating an Object](#instantiating-an-object)
-  - [Accessing Properties and Methods](#accessing-properties-and-methods)
-    - [The `self` Keyword](#the-self-keyword)
-  - [Constructors](#constructors)
-  - [Exercises](#exercises)
-    - [Exercise: Vet Clinic Application, v1](#exercise-vet-clinic-application-v1)
-    - [Exercise: Vet Clinic Application, v2](#exercise-vet-clinic-application-v2)
-
-/~
-
 # Object Oriented Programming
 
 ## Basics

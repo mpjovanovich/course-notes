@@ -3,16 +3,6 @@ title: How are Databases Used?
 course: DBMS110
 ---
 
-~.toc
-
-- [How are Databases Used?](#how-are-databases-used)
-  - [End Users](#end-users)
-  - [Analysts](#analysts)
-  - [Software Developers](#software-developers)
-  - [Database Administrators (DBA)](#database-administrators-dba)
-
-/~
-
 # How are Databases Used?
 
 ## End Users

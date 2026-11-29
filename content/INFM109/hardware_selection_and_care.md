@@ -3,26 +3,6 @@ title: Hardware Selection & Care
 course: INFM109
 ---
 
-~.toc
-
-- [Computer Hardware: Choosing and Maintaining Your System](#computer-hardware-choosing-and-maintaining-your-system)
-  - [Graphics](#graphics)
-  - [Power](#power)
-  - [Connectivity](#connectivity)
-    - [Types of Ports](#types-of-ports)
-    - [Using Adapters](#using-adapters)
-  - [Performance Considerations](#performance-considerations)
-  - [Reading a Spec Sheet](#reading-a-spec-sheet)
-  - [Maintenance and Protection](#maintenance-and-protection)
-    - [Device Drivers](#device-drivers)
-    - [Power Protection](#power-protection)
-    - [Warranty and Coverage](#warranty-and-coverage)
-    - [Practical Data Management](#practical-data-management)
-    - [System Images and Restore Points](#system-images-and-restore-points)
-  - [Conclusion: Making Informed Decisions](#conclusion-making-informed-decisions)
-
-/~
-
 # Computer Hardware: Choosing and Maintaining Your System
 
 ## Graphics

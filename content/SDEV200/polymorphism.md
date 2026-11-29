@@ -3,13 +3,6 @@ title: Polymorphism
 course: SDEV200
 ---
 
-~.toc
-
-- [Polymorphism](#polymorphism)
-  - [Polymorphism Example](#polymorphism-example)
-
-/~
-
 # Polymorphism
 
 In the previous notes, we saw how we can use inheritance or interfaces to define a contract for a method that must be implemented by a subclass or implementing class.

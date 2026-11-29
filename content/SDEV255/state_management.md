@@ -3,22 +3,6 @@ title: Client Side State Management
 course: SDEV255
 ---
 
-- [State Management](#state-management)
-  - [HTTP Cache](#http-cache)
-  - [JavaScript: Web Storage](#javascript-web-storage)
-    - [Description](#description)
-    - [Use Cases](#use-cases)
-    - [Examples](#examples)
-  - [Cookies](#cookies)
-    - [Description](#description-1)
-    - [Use Cases](#use-cases-1)
-    - [Why the Bad Rap?](#why-the-bad-rap)
-      - [Privacy concerns](#privacy-concerns)
-      - [Security Concerns](#security-concerns)
-      - [Performance Concerns](#performance-concerns)
-      - [So uh... Should I Accept Cookies?](#so-uh-should-i-accept-cookies)
-    - [Examples](#examples-1)
-
 <figure>
  <img src="https://opendoorsorganizing.com/wp-content/uploads/2020/08/Portfolio-Cover-Shot-Before-3.jpg" alt="" style="width: 60%;height: auto;">
 </figure>

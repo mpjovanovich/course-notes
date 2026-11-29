@@ -3,15 +3,6 @@ title: Software Testing Approaches
 course: SDEV265
 ---
 
-~.toc
-
-- [Software Testing Approaches](#software-testing-approaches)
-  - [Black-box vs white-box testing](#black-box-vs-white-box-testing)
-  - [Test-Driven-Development (TDD)](#test-driven-development-tdd)
-  - [Behavior-Driven-Development (BDD)](#behavior-driven-development-bdd)
-
-/~
-
 # Software Testing Approaches
 
 ## Black-box vs white-box testing

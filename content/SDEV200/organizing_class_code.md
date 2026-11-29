@@ -3,13 +3,6 @@ title: Organizing Code Within a Class
 course: SDEV200
 ---
 
-~.toc
-
-- [Organizing Code Within a Class](#organizing-code-within-a-class)
-  - [Template](#template)
-
-/~
-
 # Organizing Code Within a Class
 
 There are no hard rules for organizing code within a class. However, there are some common conventions:

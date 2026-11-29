@@ -3,19 +3,6 @@ title: Requirements Elicitation
 course: SDEV265
 ---
 
-~.toc
-
-- [Requirements Elicitation](#requirements-elicitation)
-  - [Techniques](#techniques)
-    - [Interview](#interview)
-    - [Observe](#observe)
-  - [Challenges](#challenges)
-    - [Stakeholder Communication](#stakeholder-communication)
-    - [Environmental Factors](#environmental-factors)
-    - [Domain Knowledge](#domain-knowledge)
-
-/~
-
 # Requirements Elicitation
 
 <figure>

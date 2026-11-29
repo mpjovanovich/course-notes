@@ -3,15 +3,6 @@ title: Encapsulation
 course: SDEV200
 ---
 
-~.toc
-
-- [Encapsulation](#encapsulation)
-  - [Access Modifiers](#access-modifiers)
-  - [Information Hiding](#information-hiding)
-  - [Getters and Setters](#getters-and-setters)
-
-/~
-
 # Encapsulation
 
 Primary purposes of **encapsulation** are to:

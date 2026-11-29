@@ -3,23 +3,6 @@ title: Abstract Syntax Trees
 course: SDEV120
 ---
 
-~.toc
-
-- [Tree Structures](#tree-structures)
-  - [Tree Terminology](#tree-terminology)
-  - [Tree Traversal](#tree-traversal)
-- [Abstract Syntax Trees](#abstract-syntax-trees)
-  - [Basic Syntax Tree](#basic-syntax-tree)
-  - [Variables in Syntax Trees](#variables-in-syntax-trees)
-  - [Expanding Function Calls](#expanding-function-calls)
-- [Function Composition](#function-composition)
-  - [Arithmetic Function Composition](#arithmetic-function-composition)
-- [Functions with Multiple Arguments](#functions-with-multiple-arguments)
-- [Boolean Logic in Syntax Trees](#boolean-logic-in-syntax-trees)
-- [For the Homework](#for-the-homework)
-
-/~
-
 ## Tree Structures
 
 A **tree structure** is a data structure that represents a hierarchy of elements. They are used in many areas of computer science.

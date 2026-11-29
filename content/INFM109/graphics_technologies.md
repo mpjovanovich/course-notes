@@ -3,15 +3,6 @@ title: Graphics Technologies
 course: INFM109
 ---
 
-~.toc
-
-- [Graphics Technologies](#graphics-technologies)
-  - [Bitmap/raster graphics](#bitmapraster-graphics)
-  - [Vector graphics](#vector-graphics)
-  - [Compression](#compression)
-
-/~
-
 # Graphics Technologies
 
 ## Bitmap/raster graphics

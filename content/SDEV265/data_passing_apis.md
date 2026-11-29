@@ -3,11 +3,6 @@ title: Data Passing and APIs
 course: SDEV265
 ---
 
-- [Data Passing and APIs](#data-passing-and-apis)
-  - [Application Programming Interface (API)](#application-programming-interface-api)
-  - [Web Services](#web-services)
-  - [Demos](#demos)
-
 # Data Passing and APIs
 
 ## Application Programming Interface (API)

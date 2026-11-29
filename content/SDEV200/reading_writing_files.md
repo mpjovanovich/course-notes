@@ -3,14 +3,6 @@ title: Reading and Writing Files
 course: SDEV200
 ---
 
-~.toc
-
-- [Reading and Writing Files](#reading-and-writing-files)
-  - [Reading Files](#reading-files)
-  - [Writing Files](#writing-files)
-
-/~
-
 # Reading and Writing Files
 
 ## Reading Files

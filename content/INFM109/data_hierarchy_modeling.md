@@ -3,18 +3,6 @@ title: Data Hierarchy
 course: INFM109
 ---
 
-~.toc
-
-- [The Data Hierarchy](#the-data-hierarchy)
-- [Data Modeling](#data-modeling)
-  - [Entities and Relationships](#entities-and-relationships)
-    - [Primary Key](#primary-key)
-    - [Foreign Key](#foreign-key)
-    - [Cardinality](#cardinality)
-    - [Modeling a Domain: Library Checkout System](#modeling-a-domain-library-checkout-system)
-
-/~
-
 # The Data Hierarchy
 
 Data that has inherent structure is often stored in a **database** in the following way:

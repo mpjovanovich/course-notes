@@ -3,11 +3,6 @@ title: Optimizing Loop Performance
 course: SDEV140
 ---
 
-~.toc
-
-
-/~
-
 # Optimizing Loop Performance
 
 ## Performance Analysis

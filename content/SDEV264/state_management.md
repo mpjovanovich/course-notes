@@ -3,12 +3,6 @@ title: Basic State Management
 course: SDEV264
 ---
 
-- [Basic State Management](#basic-state-management)
-  - [Data Binding](#data-binding)
-  - [One-way Data Binding](#one-way-data-binding)
-  - [Two-way Data Binding](#two-way-data-binding)
-  - [State Hooks](#state-hooks)
-
 # Basic State Management
 
 **State** is the set of data that describes the application at a point in time; like a snapshot.

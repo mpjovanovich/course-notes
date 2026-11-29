@@ -3,20 +3,6 @@ title: Programming with Loops
 course: SDEV120
 ---
 
-~.toc
-
-- [Programming with Loops](#programming-with-loops)
-  - [Basics](#basics)
-    - [Print 1-4 Pseudocode](#print-1-4-pseudocode)
-    - [Print 1-4 Flowchart](#print-1-4-flowchart)
-    - [Print 1-4 Python](#print-1-4-python)
-  - [Priming Reads](#priming-reads)
-    - [Sentence Builder Pseudocode](#sentence-builder-pseudocode)
-    - [Sentence Builder Flowchart](#sentence-builder-flowchart)
-    - [Sentence Builder Python](#sentence-builder-python)
-
-/~
-
 # Programming with Loops
 
 <figure>

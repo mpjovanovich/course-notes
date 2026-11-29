@@ -3,16 +3,6 @@ title: Asynchronous JavaScript
 course: SDEV255
 ---
 
-- [Asynchronous Code](#asynchronous-code)
-  - [Blocking Code](#blocking-code)
-    - [I/O Bound](#io-bound)
-    - [CPU Bound](#cpu-bound)
-    - [Async to the Rescue](#async-to-the-rescue)
-  - [Asynchronous Code in JavaScript](#asynchronous-code-in-javascript)
-    - [Promise](#promise)
-    - [Then](#then)
-      - [Examples](#examples)
-
 # Asynchronous Code
 
 **Syncronous** code is executed in sequence - each statement waits for the previous one to finish.

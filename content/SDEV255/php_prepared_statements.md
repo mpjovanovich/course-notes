@@ -3,15 +3,6 @@ title: SQL Prepared Statements
 course: SDEV255
 ---
 
-- [SQL Prepared Statements](#sql-prepared-statements)
-  - [Advantages Over Regular SQL Statements](#advantages-over-regular-sql-statements)
-  - [Naive Dynamic Query Approach: Concatenation](#naive-dynamic-query-approach-concatenation)
-  - [SQL Injection Attack](#sql-injection-attack)
-  - [PHP Prepared Statement Syntax](#php-prepared-statement-syntax)
-    - [Example Insert](#example-insert)
-    - [Example Update](#example-update)
-    - [Example Delete](#example-delete)
-
 # SQL Prepared Statements
 
 A **prepared statement** is a used to execute similar SQL statements repeatedly.

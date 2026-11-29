@@ -3,24 +3,6 @@ title: Business Intelligence
 course: DBMS110
 ---
 
-~.toc
-
-- [Data Access Patterns](#data-access-patterns)
-  - [Online Transaction Processing (OLTP)](#online-transaction-processing-oltp)
-    - [OLTP is designed for:](#oltp-is-designed-for)
-    - [OLTP is optimized for:](#oltp-is-optimized-for)
-    - [OLTP has the following properties:](#oltp-has-the-following-properties)
-  - [Online Analytical Processing (OLAP)](#online-analytical-processing-olap)
-    - [OLAP is designed for:](#olap-is-designed-for)
-    - [OLAP is optimized for:](#olap-is-optimized-for)
-    - [OLAP has the following properties:](#olap-has-the-following-properties)
-- [Extracting Value from Data](#extracting-value-from-data)
-  - [Data Lake](#data-lake)
-  - [Extract, Transform, Load (ETL)](#extract-transform-load-etl)
-  - [Data Mart](#data-mart)
-
-/~
-
 # Data Access Patterns
 
 Data may be considered to follow an OLTP or OLAP pattern. These have very different requirements and purposes.

@@ -3,17 +3,6 @@ title: Key-Value Databases
 course: DBMS110
 ---
 
-~.toc
-
-- [Key-Value Databases](#key-value-databases)
-  - [Definition](#definition)
-  - [Example Databases](#example-databases)
-  - [Use Cases](#use-cases)
-    - [Simple Read and Write](#simple-read-and-write)
-    - [High Speed Caching Layer](#high-speed-caching-layer)
-
-/~
-
 # Key-Value Databases
 
 ## Definition

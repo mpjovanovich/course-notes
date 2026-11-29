@@ -3,17 +3,6 @@ title: Requirements Validation
 course: SDEV265
 ---
 
-~.toc
-
-- [Requirements Validation](#requirements-validation)
-  - [Why validate?](#why-validate)
-  - [How is it done?](#how-is-it-done)
-  - [Agile Validation](#agile-validation)
-  - [Requirements Management](#requirements-management)
-    - [Software Tooling](#software-tooling)
-
-/~
-
 # Requirements Validation
 
 Check if finalized requirements are correct and complete according to customer's needs.

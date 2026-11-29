@@ -3,17 +3,6 @@ title: Data Integrity and Constraints
 course: DBMS110
 ---
 
-~.toc
-
-- [Data Integrity and Constraints](#data-integrity-and-constraints)
-  - [Nullability Constraints](#nullability-constraints)
-  - [Unique Constraints](#unique-constraints)
-  - [Data Type Constraints](#data-type-constraints)
-  - [Domain Constraints](#domain-constraints)
-  - [Referential Integrity Constraints](#referential-integrity-constraints)
-
-/~
-
 # Data Integrity and Constraints
 
 Data comes into a database in many ways: user facing software, automated imports, manual data entry, etc.

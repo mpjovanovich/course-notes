@@ -3,13 +3,6 @@ title: Database Vendors
 course: DBMS110
 ---
 
-~.toc
-
-- [Database Systems](#database-systems)
-  - [Database Systems Comparison](#database-systems-comparison)
-
-/~
-
 # Database Systems
 
 We noted earlier that there is no common "file format" for a database. Many different companies and groups have created their own database formats.

@@ -3,15 +3,6 @@ title: PHP -  Super Global Arrays
 course: SDEV255
 ---
 
-- [PHP: Super Global Arrays](#php-super-global-arrays)
-  - [Use](#use)
-    - [SERVER](#server)
-    - [ENV](#env)
-    - [Covered Elsewhere](#covered-elsewhere)
-  - [Avoid](#avoid)
-    - [REQUEST](#request)
-    - [GLOBALS](#globals)
-
 # PHP: Super Global Arrays
 
 PHP provides a number of **superglobal arrays** that are available in all scopes throughout a script.

@@ -3,16 +3,6 @@ title: Binary Numbers
 course: SDEV120
 ---
 
-~.toc
-
-- [Binary Numbers](#binary-numbers)
-  - [Positional Notation](#positional-notation)
-  - [Convert: Binary to Decimal](#convert-binary-to-decimal)
-  - [Convert: Decimal to Binary](#convert-decimal-to-binary)
-  - [Binary Addition](#binary-addition)
-
-/~
-
 # Binary Numbers
 
 Numbers in base 2 are called **_binary_** numbers: { 0, 1 }

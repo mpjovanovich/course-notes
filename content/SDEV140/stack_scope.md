@@ -3,20 +3,6 @@ title: Call Stack and Variable Scope
 course: SDEV140
 ---
 
-~.toc
-
-- [The Call Stack](#the-call-stack)
-  - [Stack Data Structure](#stack-data-structure)
-  - [Stack Frames](#stack-frames)
-  - [Call Stack](#call-stack)
-- [Variable Scope](#variable-scope)
-  - [Local Scope](#local-scope)
-  - [Function Inputs and Outputs](#function-inputs-and-outputs)
-  - [Global Scope](#global-scope)
-  - [Function Best Practices](#function-best-practices)
-
-/~
-
 # The Call Stack
 
 The **call stack**:

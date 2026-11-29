@@ -4,22 +4,6 @@ course: INFM109
 showBreadcrumb: false
 ---
 
-~.toc
-
-- [INFM109](#infm109)
-  - [Announcements](#announcements)
-  - [Module 00: Course Introduction](#module-00-course-introduction)
-  - [Module 01: Digital Citizenry \& The Internet](#module-01-digital-citizenry--the-internet)
-  - [Module 0X: AI in the Tech Industry](#module-0x-ai-in-the-tech-industry)
-  - [Module 02: Hardware](#module-02-hardware)
-  - [Module 03: Software](#module-03-software)
-  - [Module 04: Program and Web Development](#module-04-program-and-web-development)
-  - [Module 05: Information Systems](#module-05-information-systems)
-  - [Module 06: Networking and Storage](#module-06-networking-and-storage)
-  - [Module 07: Cyber and Digital Security](#module-07-cyber-and-digital-security)
-
-/~
-
 # INFM109
 
 ## Announcements

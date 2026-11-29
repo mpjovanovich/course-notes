@@ -3,29 +3,6 @@ title: Evolution of Programming
 course: SDEV120
 ---
 
-~.toc
-
-- [Evolution of Programming Languages](#evolution-of-programming-languages)
-  - [First Generation](#first-generation)
-  - [Second Generation](#second-generation)
-  - [Third Generation](#third-generation)
-  - [4th and 5th Generations](#4th-and-5th-generations)
-- [Compiled vs Interpreted Code](#compiled-vs-interpreted-code)
-  - [Compiled Code](#compiled-code)
-    - [Advantages](#advantages)
-    - [Disadvantages](#disadvantages)
-    - [Examples](#examples)
-  - [Interpreted Code](#interpreted-code)
-    - [Advantages](#advantages-1)
-    - [Disadvantages](#disadvantages-1)
-    - [Examples](#examples-1)
-- [Language History and Trends](#language-history-and-trends)
-  - [Timeline](#timeline)
-  - [Popularity Metrics](#popularity-metrics)
-  - [Application Domains](#application-domains)
-
-/~
-
 # Evolution of Programming Languages
 
 <figure>

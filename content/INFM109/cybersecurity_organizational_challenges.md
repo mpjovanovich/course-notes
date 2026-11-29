@@ -3,24 +3,6 @@ title: Cybersecurity Organizational Challenges
 course: INFM109
 ---
 
-~.toc
-
-- [Modern Organizational Security Challenges](#modern-organizational-security-challenges)
-  - [1. Increasing IT Complexity](#1-increasing-it-complexity)
-  - [2. Bring Your Own Device (BYOD)](#2-bring-your-own-device-byod)
-    - [Advantages](#advantages)
-    - [Security Risks](#security-risks)
-  - [3. Remote and Hybrid Work Security](#3-remote-and-hybrid-work-security)
-- [Organizational Impact of Cyberattacks](#organizational-impact-of-cyberattacks)
-  - [4. Financial Impact](#4-financial-impact)
-    - [Direct Costs](#direct-costs)
-    - [Indirect Costs](#indirect-costs)
-  - [5. Operational Disruption](#5-operational-disruption)
-  - [6. Reputational Damage](#6-reputational-damage)
-- [Key Takeaways](#key-takeaways)
-
-/~
-
 # Modern Organizational Security Challenges
 
 ## 1. Increasing IT Complexity

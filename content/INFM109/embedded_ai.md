@@ -3,14 +3,6 @@ title: Embedded AI
 course: INFM109
 ---
 
-~.toc
-
-- [Embedded AI](#embedded-ai)
-  - [Computer Access and Tool Integration](#computer-access-and-tool-integration)
-  - [Best Practices for Tool Use](#best-practices-for-tool-use)
-
-/~
-
 # Embedded AI
 
 ## Computer Access and Tool Integration

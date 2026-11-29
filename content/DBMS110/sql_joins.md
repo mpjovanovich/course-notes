@@ -3,19 +3,6 @@ title: SQL Joins
 course: DBMS110
 ---
 
-~.toc
-
-- [SQL Joins](#sql-joins)
-  - [Inner Joins](#inner-joins)
-    - [Basic Syntax](#basic-syntax)
-    - [Selecting Specific Columns](#selecting-specific-columns)
-    - [Filtering and Ordering](#filtering-and-ordering)
-  - [Using Table Aliases](#using-table-aliases)
-  - [Using Column Aliases](#using-column-aliases)
-  - [Query Styles](#query-styles)
-
-/~
-
 # SQL Joins
 
 We've seen how tables are related to each other using foreign keys. We can use these keys in our SQL queries when we need to fetch data from one table that is related to another table.

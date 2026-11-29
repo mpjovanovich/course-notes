@@ -3,31 +3,6 @@ title: Selection
 course: SDEV120
 ---
 
-~.toc
-
-- [Decision](#decision)
-  - [Comparison Operators in Python](#comparison-operators-in-python)
-  - [Single Alternative](#single-alternative)
-    - [Python `if` Statement](#python-if-statement)
-      - [Demo Programs](#demo-programs)
-    - [Example Walkthrough Program](#example-walkthrough-program)
-      - [Pseudocode](#pseudocode)
-  - [Dual Alternative](#dual-alternative)
-    - [Python `if, else` Statement](#python-if-else-statement)
-      - [Demo Programs](#demo-programs-1)
-    - [Example Walkthrough Program](#example-walkthrough-program-1)
-      - [Pseudocode](#pseudocode-1)
-  - [Nested Decision Structures](#nested-decision-structures)
-    - [Example Walkthrough Program](#example-walkthrough-program-2)
-      - [Pseudocode](#pseudocode-2)
-  - [Fallthrough Decisions](#fallthrough-decisions)
-    - [Python `if, elif, else` Statement](#python-if-elif-else-statement)
-      - [Demo Programs](#demo-programs-2)
-    - [Example Walkthrough Program](#example-walkthrough-program-3)
-      - [Pseudocode](#pseudocode-3)
-
-/~
-
 # Decision
 
 **Selection** is the process of taking an action based on a condition.

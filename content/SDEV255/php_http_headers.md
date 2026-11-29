@@ -3,12 +3,6 @@ title: PHP - HTTP Headers
 course: SDEV255
 ---
 
-- [HTTP Headers](#http-headers)
-  - [Common HTTP Headers for PHP](#common-http-headers-for-php)
-  - [Viewing in Developer Tools](#viewing-in-developer-tools)
-  - [Setting Headers with PHP](#setting-headers-with-php)
-    - [Example](#example)
-
 # HTTP Headers
 
 - Sent by the server to the client with the response.

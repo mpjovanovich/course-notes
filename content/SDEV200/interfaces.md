@@ -3,13 +3,6 @@ title: Interfaces
 course: SDEV200
 ---
 
-~.toc
-
-- [Interfaces](#interfaces)
-  - [Interfaces in Java](#interfaces-in-java)
-
-/~
-
 # Interfaces
 
 **Interfaces** are way to define a contract between classes without having to use inheritance.

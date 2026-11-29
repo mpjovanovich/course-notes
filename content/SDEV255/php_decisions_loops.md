@@ -3,18 +3,6 @@ title: PHP - Decisions and Loops
 course: SDEV255
 ---
 
-- [Decisions](#decisions)
-  - [If Statement](#if-statement)
-  - [Ternary Operator](#ternary-operator)
-  - [Null Coalescing Operator](#null-coalescing-operator)
-- [Loops](#loops)
-  - [While Loop](#while-loop)
-  - [For Loop](#for-loop)
-  - [Foreach Loop](#foreach-loop)
-  - [Indexed Arrays](#indexed-arrays)
-  - [Associative Arrays](#associative-arrays)
-  - [Looping in HTML](#looping-in-html)
-
 # Decisions
 
 ## If Statement

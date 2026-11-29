@@ -3,9 +3,6 @@ title: Introduction to the Course
 course: SDEV265
 ---
 
-- [General Stuff](#general-stuff)
-- [Working in Groups](#working-in-groups)
-
 # General Stuff
 
 **Communication**

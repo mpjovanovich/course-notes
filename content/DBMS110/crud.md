@@ -3,12 +3,6 @@ title: CRUD
 course: DBMS110
 ---
 
-~.toc
-
-- [CRUD](#crud)
-
-/~
-
 # CRUD
 
 **CRUD** describes the four main Data Manipulation Language (DML) operations:

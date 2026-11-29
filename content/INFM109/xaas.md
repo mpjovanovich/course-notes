@@ -3,25 +3,6 @@ title: XaaS
 course: INFM109
 ---
 
-~.toc
-
-- [XaaS](#xaas)
-  - [The Cloud](#the-cloud)
-  - [SaaS (Software as a Service)](#saas-software-as-a-service)
-    - [What is SaaS?](#what-is-saas)
-    - [Perpetual vs Subscription Software Licenses](#perpetual-vs-subscription-software-licenses)
-    - [SaaS Examples](#saas-examples)
-    - [Thin vs Thick Client](#thin-vs-thick-client)
-  - [PaaS (Platform as a Service)](#paas-platform-as-a-service)
-    - [What is PaaS?](#what-is-paas)
-    - [PaaS Examples](#paas-examples)
-  - [IaaS (Infrastructure as a Service)](#iaas-infrastructure-as-a-service)
-    - [What is IaaS?](#what-is-iaas)
-    - [IaaS Examples](#iaas-examples)
-    - [Case Study: AWS](#case-study-aws)
-
-/~
-
 # XaaS
 
 "XaaS" is an acronym for "Anything as a Service". These service based models represent a shift in how software is delivered and consumed.

@@ -3,16 +3,6 @@ title: Databases
 course: DBMS110
 ---
 
-~.toc
-
-- [Databases](#databases)
-  - [Database Management Systems (DBMS)](#database-management-systems-dbms)
-  - [Interfacing with a DBMS](#interfacing-with-a-dbms)
-    - [CLI (Command Line Interface)](#cli-command-line-interface)
-    - [GUI (Graphical User Interface)](#gui-graphical-user-interface)
-
-/~
-
 # Databases
 
 Databases are the main type of data store we will be working with in this course.

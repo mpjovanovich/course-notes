@@ -3,35 +3,6 @@ title: UML
 course: SDEV120
 ---
 
-~.toc
-
-- [Unified Modeling Language (UML)](#unified-modeling-language-uml)
-  - [Background](#background)
-  - [What is UML?](#what-is-uml)
-    - [Do We Really Need to Know All This?](#do-we-really-need-to-know-all-this)
-    - [When to Use UML](#when-to-use-uml)
-  - [Diagram Types](#diagram-types)
-    - [Use Case Diagram](#use-case-diagram)
-      - [Description](#description)
-      - [Key components](#key-components)
-    - [Class Diagram](#class-diagram)
-      - [Description](#description-1)
-      - [Key components](#key-components-1)
-    - [Sequence Diagram](#sequence-diagram)
-      - [Description](#description-2)
-      - [Key components](#key-components-2)
-    - [State Diagram](#state-diagram)
-      - [Description](#description-3)
-      - [Key components](#key-components-3)
-    - [Activity Diagram](#activity-diagram)
-      - [Description](#description-4)
-      - [Key components](#key-components-4)
-    - [Hybrids](#hybrids)
-      - [Swimlane Diagram](#swimlane-diagram)
-      - [Custom](#custom)
-
-/~
-
 # Unified Modeling Language (UML)
 
 Reference: [UML Diagrams](https://drawio-app.com/blog/uml-diagrams)

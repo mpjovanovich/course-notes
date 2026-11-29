@@ -3,20 +3,6 @@ title: Flowcharts
 course: SDEV120
 ---
 
-~.toc
-
-- [Flowcharts](#flowcharts)
-  - [Flowchart Symbols](#flowchart-symbols)
-    - [Terminator](#terminator)
-    - [Flow Arrow](#flow-arrow)
-    - [Process](#process)
-    - [Decision](#decision)
-    - [Input / Output](#input--output)
-    - [Data Store](#data-store)
-  - [Examples and Exercises](#examples-and-exercises)
-
-/~
-
 # Flowcharts
 
 <figure>

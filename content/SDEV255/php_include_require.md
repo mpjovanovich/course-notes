@@ -3,27 +3,6 @@ title: PHP - Include and Require
 course: SDEV255
 ---
 
-- [Include and Require Statements](#include-and-require-statements)
-  - [Include](#include)
-    - [Example](#example)
-  - [Require](#require)
-  - [Include vs Require - Which to Use?](#include-vs-require---which-to-use)
-- [Include_once and Require_once Statements](#include_once-and-require_once-statements)
-  - [Example](#example-1)
-  - [Regular vs Once - Which to Use?](#regular-vs-once---which-to-use)
-- [Absolute, Relative, and Root-Relative Paths](#absolute-relative-and-root-relative-paths)
-  - [Relative Path](#relative-path)
-  - [Absolute Path](#absolute-path)
-  - [Root-Relative Path](#root-relative-path)
-- [Typical Uses](#typical-uses)
-  - [Repeated Front End HTML Components](#repeated-front-end-html-components)
-  - [Repeated Back End Components](#repeated-back-end-components)
-    - [Configuring Global Constants](#configuring-global-constants)
-    - [Functions](#functions)
-    - [Classes](#classes)
-- [PHP Project Structure](#php-project-structure)
-- [Friendly Output for Debugging](#friendly-output-for-debugging)
-
 # Include and Require Statements
 
 Used to drop in the contents of another file exactly where the include/require statement is.

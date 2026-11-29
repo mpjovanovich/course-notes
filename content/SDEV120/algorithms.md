@@ -3,30 +3,6 @@ title: Algorithms
 course: SDEV120
 ---
 
-~.toc
-
-- [Algorithms](#algorithms)
-  - [What is an Algorithm?](#what-is-an-algorithm)
-    - [Examples](#examples)
-  - [Structured Programming](#structured-programming)
-    - [Sequence](#sequence)
-    - [Selection](#selection)
-    - [Iteration](#iteration)
-  - [Applications and Domains](#applications-and-domains)
-    - [Sorting](#sorting)
-    - [Searching](#searching)
-    - [Encryption](#encryption)
-    - [Compression](#compression)
-    - [Pathfinding](#pathfinding)
-    - [Flocking](#flocking)
-    - [Network Analysis / Search Ranking](#network-analysis--search-ranking)
-    - [Classification](#classification)
-    - [Prediction](#prediction)
-    - [Reinforcement Learning](#reinforcement-learning)
-  - [Critical Thinking Exercise](#critical-thinking-exercise)
-
-/~
-
 # Algorithms
 
 <figure>

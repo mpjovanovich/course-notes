@@ -3,20 +3,6 @@ title: Numeric Data Types
 course: SDEV120
 ---
 
-~.toc
-
-- [Numeric Data Types](#numeric-data-types)
-  - [Integer](#integer)
-    - [Example Usage](#example-usage)
-    - [Size and Range](#size-and-range)
-    - [Unsigned Integers](#unsigned-integers)
-    - [Signed Integers](#signed-integers)
-  - [Floating Point](#floating-point)
-    - [Example Usage](#example-usage-1)
-    - [Size and Range](#size-and-range-1)
-
-/~
-
 # Numeric Data Types
 
 <figure>

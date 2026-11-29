@@ -3,15 +3,6 @@ title: PHP - Exception Handling
 course: SDEV255
 ---
 
-- [Exception Handling](#exception-handling)
-  - [Why Use Exception Handling?](#why-use-exception-handling)
-  - [How it Works](#how-it-works)
-  - [The Exception Object](#the-exception-object)
-    - [Properties and Methods](#properties-and-methods)
-    - [Exception Types](#exception-types)
-  - [Exception Bubbling](#exception-bubbling)
-  - [Validation vs Exception Handling](#validation-vs-exception-handling)
-
 # Exception Handling
 
 Used to handle errors that occur during execution of a script.

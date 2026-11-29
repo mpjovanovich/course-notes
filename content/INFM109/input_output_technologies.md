@@ -3,27 +3,6 @@ title: Input & Output Technologies
 course: INFM109
 ---
 
-~.toc
-
-- [Input \& Output Technologies](#input--output-technologies)
-  - [Input](#input)
-    - [Keyboards](#keyboards)
-    - [The Mouse](#the-mouse)
-    - [Touch Technologies](#touch-technologies)
-    - [Pen Input](#pen-input)
-    - [Voice and Audio Input](#voice-and-audio-input)
-    - [Video and Imaging Input](#video-and-imaging-input)
-    - [Motion Input Systems](#motion-input-systems)
-    - [Locational Technologies](#locational-technologies)
-  - [Output](#output)
-    - [Print Technologies and Materials](#print-technologies-and-materials)
-    - [Display Technologies](#display-technologies)
-    - [Audio Output](#audio-output)
-  - [Future Trends and Technologies](#future-trends-and-technologies)
-    - [Emerging Input Methods](#emerging-input-methods)
-
-/~
-
 # Input & Output Technologies
 
 IO devices go beyond the keyboard, mouse, and screens. Almost all modern technology has some kind of embedded computer system, which relies on input, and responds with output.

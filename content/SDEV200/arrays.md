@@ -3,19 +3,6 @@ title: Arrays
 course: SDEV200
 ---
 
-~.toc
-
-- [Arrays](#arrays)
-  - [Creating Arrays](#creating-arrays)
-    - [Initializing Empty Arrays](#initializing-empty-arrays)
-    - [Initializing with Values](#initializing-with-values)
-  - [Indexing](#indexing)
-  - [Accepting Arrays as Parameters](#accepting-arrays-as-parameters)
-  - [Two-Dimensional Arrays](#two-dimensional-arrays)
-  - [Dynamic Sizing with ArrayList](#dynamic-sizing-with-arraylist)
-
-/~
-
 # Arrays
 
 An array is a collection of elements of the same type. These elements are stored in contiguous memory locations. This means that the elements are stored next to each other in memory.

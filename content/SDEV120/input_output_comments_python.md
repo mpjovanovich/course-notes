@@ -3,14 +3,6 @@ title: Input, Output, and Comments in Python
 course: SDEV120
 ---
 
-~.toc
-
-- [Code Comments](#code-comments)
-- [Output in Python](#output-in-python)
-- [Input in Python](#input-in-python)
-
-/~
-
 # Code Comments
 
 <figure>

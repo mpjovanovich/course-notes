@@ -3,17 +3,6 @@ title: Bitwise Operations
 course: SDEV120
 ---
 
-~.toc
-
-- [Bitwise Operations](#bitwise-operations)
-  - [Operator Symbols](#operator-symbols)
-  - [Bitmasking](#bitmasking)
-    - [Graphics Applications](#graphics-applications)
-    - [Networking Applications](#networking-applications)
-  - [Boolean Flags](#boolean-flags)
-
-/~
-
 # Bitwise Operations
 
 Many times in computing, we need to manipulate individual bits of data. We can use **bitwise operations** to do this.

@@ -3,22 +3,6 @@ title: Von Neumann Architecture
 course: SDEV120
 ---
 
-~.toc
-
-- [Von Neumann Architecture](#von-neumann-architecture)
-  - [Prior to von Neumann](#prior-to-von-neumann)
-  - [John von Neumann](#john-von-neumann)
-  - [Components of the von Neumann Architecture](#components-of-the-von-neumann-architecture)
-    - [Input/Output (I/O)](#inputoutput-io)
-    - [Memory](#memory)
-    - [Central Processing Unit (CPU)](#central-processing-unit-cpu)
-      - [Registers](#registers)
-      - [Control Unit](#control-unit)
-      - [Arithmetic Logic Unit (ALU)](#arithmetic-logic-unit-alu)
-  - [Fetch Decode Execute Cycle](#fetch-decode-execute-cycle)
-
-/~
-
 # Von Neumann Architecture
 
 <figure>

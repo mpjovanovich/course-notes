@@ -3,17 +3,6 @@ title: Definite Loops
 course: SDEV140
 ---
 
-~.toc
-
-- [Definite Loops](#definite-loops)
-  - [Advantages of `for` Loops over `while` Loops](#advantages-of-for-loops-over-while-loops)
-  - [`for` Loops Syntax](#for-loops-syntax)
-  - [Alternate Step Values](#alternate-step-values)
-  - [Default Values](#default-values)
-  - [Signalling Unused Index Variable](#signalling-unused-index-variable)
-
-/~
-
 # Definite Loops
 
 Used when we know ahead of time how many times the loop should run.

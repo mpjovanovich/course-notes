@@ -3,15 +3,6 @@ title: Humans and Applications
 course: INFM109
 ---
 
-~.toc
-
-- [Humans and Applications](#humans-and-applications)
-  - [Usability](#usability)
-  - [Accessibility](#accessibility)
-  - [Why Good Software Gets Rejected](#why-good-software-gets-rejected)
-
-/~
-
 # Humans and Applications
 
 ## Usability

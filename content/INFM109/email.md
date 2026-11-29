@@ -3,19 +3,6 @@ title: Email
 course: INFM109
 ---
 
-~.toc
-
-- [Email](#email)
-  - [Why Email?](#why-email)
-  - [Composing an Email](#composing-an-email)
-    - [Subject Line](#subject-line)
-    - [Body](#body)
-    - [Attachments](#attachments)
-  - [To, CC, and BCC](#to-cc-and-bcc)
-  - [Reply, Reply All, and Forward](#reply-reply-all-and-forward)
-
-/~
-
 # Email
 
 <div style="display: flex; justify-content: flex-start; align-items: center; gap: 32px; padding: 16px 0;">

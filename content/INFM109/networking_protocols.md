@@ -3,20 +3,6 @@ title: Networking Protocols
 course: INFM109
 ---
 
-~.toc
-
-- [Networking Protocols](#networking-protocols)
-  - [What is a Protocol?](#what-is-a-protocol)
-  - [The OSI Model](#the-osi-model)
-    - [Encapsulation](#encapsulation)
-  - [Protocols by Layer](#protocols-by-layer)
-    - [Application Layer](#application-layer)
-    - [Transport Layer: TCP vs UDP](#transport-layer-tcp-vs-udp)
-    - [Network Layer: IPv4 vs IPv6](#network-layer-ipv4-vs-ipv6)
-    - [Data Link and Physical Layers](#data-link-and-physical-layers)
-
-/~
-
 # Networking Protocols
 
 ## What is a Protocol?

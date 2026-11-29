@@ -2,17 +2,6 @@
 title: GitHub
 ---
 
-~.toc
-
-- [GitHub](#github)
-- [Repositories](#repositories)
-  - [Adding Files via the User Interface (UI)](#adding-files-via-the-user-interface-ui)
-- [Visibility](#visibility)
-  - [Public](#public)
-  - [Private](#private)
-
-/~
-
 # GitHub
 
 <figure style="text-align: center;">

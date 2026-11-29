@@ -3,19 +3,6 @@ title: What is Normalization?
 course: DBMS110
 ---
 
-~.toc
-
-- [What is Normalization?](#what-is-normalization)
-  - [Motivation](#motivation)
-    - [The Problem with Raw Data](#the-problem-with-raw-data)
-    - [The Benefits of Normalization](#the-benefits-of-normalization)
-  - [Analyzing Requirements Documents](#analyzing-requirements-documents)
-    - [Example1: Data Dump](#example1-data-dump)
-- [Employee Data Export - Messy Data Dump Example](#employee-data-export---messy-data-dump-example)
-    - [Example2: Invoice](#example2-invoice)
-
-/~
-
 # What is Normalization?
 
 **Normalization** is the process of organizing data in a database to reduce redundancy and improve data integrity.

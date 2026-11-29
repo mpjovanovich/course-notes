@@ -3,16 +3,6 @@ title: Basic Styling
 course: SDEV264
 ---
 
-- [Device Specific Rendering](#device-specific-rendering)
-- [Basic Styling](#basic-styling)
-  - [Inline Styles](#inline-styles)
-  - [Stylesheet Object](#stylesheet-object)
-  - [Inheritance](#inheritance)
-  - [Finding List of Supported Styles](#finding-list-of-supported-styles)
-- [The Box Model](#the-box-model)
-  - [Relevant Styles](#relevant-styles)
-  - [Rounded Corners](#rounded-corners)
-
 # Device Specific Rendering
 
 You cannot know what the app will actually look like on a device until you run it on that device.

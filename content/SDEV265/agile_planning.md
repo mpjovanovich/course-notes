@@ -3,21 +3,6 @@ title: Agile Planning
 course: SDEV265
 ---
 
-~.toc
-
-- [Agile Planning](#agile-planning)
-  - [User Stories](#user-stories)
-    - [Roles](#roles)
-    - [Actions / Outcomes](#actions--outcomes)
-    - [Examples](#examples)
-  - [Tasks](#tasks)
-    - [Examples](#examples-1)
-    - [Common Initial Development Tasks](#common-initial-development-tasks)
-  - [User Story vs Use Case](#user-story-vs-use-case)
-  - [Final Notes](#final-notes)
-
-/~
-
 # Agile Planning
 
 ## User Stories

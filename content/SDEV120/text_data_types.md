@@ -3,18 +3,6 @@ title: Text Data Types
 course: SDEV120
 ---
 
-~.toc
-
-- [Text Data Types](#text-data-types)
-  - [Characters](#characters)
-  - [ASCII](#ascii)
-  - [Unicode](#unicode)
-    - [Applications](#applications)
-  - [Text vs Binary Files](#text-vs-binary-files)
-  - [Checksums, Digests, and Hashes](#checksums-digests-and-hashes)
-
-/~
-
 # Text Data Types
 
 Since computers only have binary to work with, we **encode** text by assigning characters to numbers in a lookup table. This is called a **character set**.

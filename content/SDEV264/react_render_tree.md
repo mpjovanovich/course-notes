@@ -5,11 +5,6 @@ course: SDEV264
 
 # The Render Tree
 
-- [The Render Tree](#the-render-tree)
-  - [Updating the Render Tree](#updating-the-render-tree)
-  - [Optimized Rendering](#optimized-rendering)
-  - [State Hoisting](#state-hoisting)
-
 Recall that in HTML we have a Document Object Model (DOM) tree.
 
 - Hierarchical structure of elements

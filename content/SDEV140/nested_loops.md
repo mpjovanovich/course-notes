@@ -3,19 +3,6 @@ title: Nested Loops
 course: SDEV140
 ---
 
-~.toc
-
-- [Nested Loops](#nested-loops)
-  - [Basic Syntax](#basic-syntax)
-  - [Loop Variable Names](#loop-variable-names)
-  - [Example: Multiplication Table](#example-multiplication-table)
-    - [Version 1:](#version-1)
-    - [Version 2](#version-2)
-    - [Version 3](#version-3)
-  - [Example: Pattern Printing](#example-pattern-printing)
-
-/~
-
 # Nested Loops
 
 A **nested loop** is a loop inside another loop. We refer to the two loops as the **outer loop** and the **inner loop**.

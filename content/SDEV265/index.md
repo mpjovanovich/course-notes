@@ -4,26 +4,6 @@ course: SDEV265
 showBreadcrumb: false
 ---
 
-~.toc
-
-- [SDEV 265](#sdev-265)
-  - [Announcements](#announcements)
-  - [M01: SDLC; Source Control](#m01-sdlc-source-control)
-    - [Day 1](#day-1)
-    - [Day 2](#day-2)
-    - [Day 3](#day-3)
-  - [M02: Software Evolution; Project Management; Project Planning](#m02-software-evolution-project-management-project-planning)
-    - [Day 1](#day-1-1)
-  - [M03: Requirements Engineering; Agile Development](#m03-requirements-engineering-agile-development)
-    - [Day 1](#day-1-2)
-    - [Day 2](#day-2-1)
-  - [M04: Software Testing; Reliability](#m04-software-testing-reliability)
-    - [Day 1](#day-1-3)
-    - [Day 2](#day-2-2)
-  - [Module 0X: Project Code and Architectural Review](#module-0x-project-code-and-architectural-review)
-
-/~
-
 # SDEV 265
 
 ---

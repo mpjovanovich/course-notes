@@ -3,13 +3,6 @@ title: AsyncStorage
 course: SDEV264
 ---
 
-- [AsyncStorage](#asyncstorage)
-  - [Features](#features)
-  - [Common Use Cases](#common-use-cases)
-  - [Installing the package](#installing-the-package)
-  - [Functions](#functions)
-  - [Demo](#demo)
-
 # AsyncStorage
 
 Documentation: [AsyncStorage](https://reactnative.dev/docs/asyncstorage)

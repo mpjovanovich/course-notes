@@ -3,25 +3,6 @@ title: Hardware Fundamentals
 course: INFM109
 ---
 
-~.toc
-
-- [Computer Hardware: How It Works](#computer-hardware-how-it-works)
-  - [Introduction: Understanding the Basics](#introduction-understanding-the-basics)
-    - [Bits and Bytes: The Foundation of Computing](#bits-and-bytes-the-foundation-of-computing)
-  - [Computer System Components](#computer-system-components)
-    - [Form Factors](#form-factors)
-    - [Chassis](#chassis)
-    - [Motherboard](#motherboard)
-    - [System Bus](#system-bus)
-    - [CPU (Central Processing Unit)](#cpu-central-processing-unit)
-  - [Memory](#memory)
-    - [Registers](#registers)
-    - [Cache](#cache)
-    - [Random Access Memory (RAM)](#random-access-memory-ram)
-    - [Storage Devices](#storage-devices)
-
-/~
-
 # Computer Hardware: How It Works
 
 ## Introduction: Understanding the Basics

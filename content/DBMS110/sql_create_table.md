@@ -3,15 +3,6 @@ title: SQL Create Table
 course: DBMS110
 ---
 
-~.toc
-
-- [SQL Create Table](#sql-create-table)
-  - [Create Table Syntax](#create-table-syntax)
-  - [SQL Table Constraints](#sql-table-constraints)
-  - [SQL Drop Table](#sql-drop-table)
-
-/~
-
 # SQL Create Table
 
 ## Create Table Syntax

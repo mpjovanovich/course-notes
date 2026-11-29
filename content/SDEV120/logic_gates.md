@@ -3,24 +3,6 @@ title: Logic Gates
 course: SDEV120
 ---
 
-~.toc
-
-- [Logic Gates](#logic-gates)
-  - [Foundations](#foundations)
-  - [Basic Gates](#basic-gates)
-  - [Circuits](#circuits)
-    - [Comparing Values](#comparing-values)
-      - [One bit magnitude comparator:](#one-bit-magnitude-comparator)
-    - [Keeping Values in Memory](#keeping-values-in-memory)
-      - [SR (Set-Reset) Latch](#sr-set-reset-latch)
-      - [Demo: Building an Arm and Click Camera](#demo-building-an-arm-and-click-camera)
-    - [Synchronizing Information](#synchronizing-information)
-      - [The Clock](#the-clock)
-      - [SR Flip-Flop](#sr-flip-flop)
-      - [Demo: Building a Hold Activated Button](#demo-building-a-hold-activated-button)
-
-/~
-
 # Logic Gates
 
 For an online logic gate sandbox, see: [Logic.ly](https://logic.ly/demo).

@@ -3,20 +3,6 @@ title: SQL Data Types
 course: DBMS110
 ---
 
-~.toc
-
-- [SQL Data Types](#sql-data-types)
-  - [SQLite Data Types](#sqlite-data-types)
-    - [INTEGER](#integer)
-    - [REAL](#real)
-    - [TEXT](#text)
-    - [BLOB](#blob)
-    - [NULL](#null)
-    - [Important SQLite Note on Booleans](#important-sqlite-note-on-booleans)
-  - [Why do Data Types Matter?](#why-do-data-types-matter)
-
-/~
-
 # SQL Data Types
 
 ANSI SQL does not specify data types. Each dialect of SQL has its own data types.

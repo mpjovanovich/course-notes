@@ -3,19 +3,6 @@ title: Software Evolution
 course: SDEV265
 ---
 
-~.toc
-
-- [Software Evolution](#software-evolution)
-  - [Legacy Systems](#legacy-systems)
-    - [Challenges of Legacy Systems](#challenges-of-legacy-systems)
-    - [How does a System Become a Legacy System?](#how-does-a-system-become-a-legacy-system)
-  - [Refactoring](#refactoring)
-  - [Technical Debt](#technical-debt)
-    - [Causes of Technical Debt](#causes-of-technical-debt)
-    - [Is Quality Worth the Cost?](#is-quality-worth-the-cost)
-
-/~
-
 # Software Evolution
 
 **Software evolution** is the process of developing software systems over time. This includes the maintenance and enhancement of software systems.

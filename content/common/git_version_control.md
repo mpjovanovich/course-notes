@@ -2,26 +2,6 @@
 title: Version Control via Git
 ---
 
-~.toc
-
-- [Source Control / Version Control](#source-control--version-control)
-  - [Distributed Version Control](#distributed-version-control)
-    - [Solo Projects](#solo-projects)
-    - [Collaborative Projects](#collaborative-projects)
-- [Synchronizing Changes via Git](#synchronizing-changes-via-git)
-  - [Remote to Local Synchronization](#remote-to-local-synchronization)
-    - [Creating a New Repository](#creating-a-new-repository)
-    - [Cloning a Repository](#cloning-a-repository)
-    - [Pulling Changes](#pulling-changes)
-  - [Local to Remote Synchronization](#local-to-remote-synchronization)
-    - [Working Directory](#working-directory)
-    - [Staging Area](#staging-area)
-    - [Local Repository](#local-repository)
-    - [Remote Repository](#remote-repository)
-    - [File States](#file-states)
-
-/~
-
 # Source Control / Version Control
 
 In these notes we will introduce Git as a version control system.

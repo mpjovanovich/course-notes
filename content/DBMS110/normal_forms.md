@@ -3,21 +3,6 @@ title: Normal Forms
 course: DBMS110
 ---
 
-~.toc
-
-- [Normal Forms](#normal-forms)
-  - [First Normal Form (1NF)](#first-normal-form-1nf)
-  - [Second Normal Form (2NF)](#second-normal-form-2nf)
-  - [Third Normal Form (3NF)](#third-normal-form-3nf)
-- [Summary: Characteristics of Normalized Data](#summary-characteristics-of-normalized-data)
-  - [Each Relation Represents a Single Subject or Concept](#each-relation-represents-a-single-subject-or-concept)
-  - [Each Attribute is Atomic](#each-attribute-is-atomic)
-  - [Each Attribute is Related Only to the Primary Key](#each-attribute-is-related-only-to-the-primary-key)
-  - [Each Attribute Exists in Only One Relation](#each-attribute-exists-in-only-one-relation)
-  - [Each Relation has no Anomalies that Would Violate its Integrity or Consistency](#each-relation-has-no-anomalies-that-would-violate-its-integrity-or-consistency)
-
-/~
-
 # Normal Forms
 
 Normal forms are a way of categorizing the degree of normalization in a system.

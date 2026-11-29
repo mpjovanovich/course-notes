@@ -3,16 +3,6 @@ title: GitHub Tracking Units
 course: SDEV265
 ---
 
-~.toc
-
-- [GitHub Tracking Units](#github-tracking-units)
-  - [User Stories](#user-stories)
-    - [Attributes](#attributes)
-  - [Tasks](#tasks)
-    - [Attributes](#attributes-1)
-
-/~
-
 # GitHub Tracking Units
 
 ## User Stories

@@ -3,13 +3,6 @@ title: Using dbdiagram.io
 course: DBMS110
 ---
 
-~.toc
-
-- [Using dbdiagram.io](#using-dbdiagramio)
-  - [Understanding the Markup Syntax](#understanding-the-markup-syntax)
-
-/~
-
 # Using dbdiagram.io
 
 We will use [dbdiagram.io](https://dbdiagram.io/) to create ERDs.

@@ -3,19 +3,6 @@ title: Solving Problems with Truth Tables
 course: SDEV120
 ---
 
-~.toc
-
-- [Solving Problems with Truth Tables](#solving-problems-with-truth-tables)
-  - [The General Process](#the-general-process)
-    - [Set Up the Table](#set-up-the-table)
-    - [Solve for the Given Expression](#solve-for-the-given-expression)
-  - [Examples](#examples)
-    - [Basic Example](#basic-example)
-    - [De Morgan's Laws](#de-morgans-laws)
-    - [Exclusive Or](#exclusive-or)
-
-/~
-
 # Solving Problems with Truth Tables
 
 ## The General Process

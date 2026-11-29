@@ -3,21 +3,6 @@ title: SQL Basics
 course: SDEV200
 ---
 
-~.toc
-
-- [SQL Basics](#sql-basics)
-  - [SQLite Database Browser](#sqlite-database-browser)
-  - [Creating a Database](#creating-a-database)
-  - [Basic SQL](#basic-sql)
-    - [Comments](#comments)
-    - [Creating and Dropping a Table](#creating-and-dropping-a-table)
-    - [Data Types](#data-types)
-    - [Inserting Data](#inserting-data)
-    - [Selecting Data](#selecting-data)
-  - [Initialization Script](#initialization-script)
-
-/~
-
 # SQL Basics
 
 For our next section of the course, we will introduce database programming. There are many different database engines to choose from. For this course we will use SQLite.

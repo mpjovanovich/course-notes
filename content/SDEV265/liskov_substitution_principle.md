@@ -3,10 +3,6 @@ title: Listov Substitution Principle
 course: SDEV265
 ---
 
-- [Liskov Substitution Principle](#liskov-substitution-principle)
-  - [Example 1](#example-1)
-  - [Example 2](#example-2)
-
 # Liskov Substitution Principle
 
 "Functions that use pointers or references to base classes must be able to use objects of derived classes without knowing it."

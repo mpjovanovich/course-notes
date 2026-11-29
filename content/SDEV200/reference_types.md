@@ -3,19 +3,6 @@ title: Reference Types
 course: SDEV200
 ---
 
-~.toc
-
-- [Reference Types](#reference-types)
-  - [Copying Objects](#copying-objects)
-    - [Shallow Copy](#shallow-copy)
-    - [Deep Copy](#deep-copy)
-  - [Passing Data to Methods](#passing-data-to-methods)
-    - [Primitive Types](#primitive-types)
-    - [Reference Types](#reference-types-1)
-  - [String](#string)
-
-/~
-
 # Reference Types
 
 A **reference type** is a type whose variable holds a reference to an object.

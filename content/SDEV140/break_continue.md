@@ -3,15 +3,6 @@ title: Break and Continue
 course: SDEV140
 ---
 
-~.toc
-
-- [Controlled Loops with "break" and "continue"](#controlled-loops-with-break-and-continue)
-  - [Break](#break)
-  - [Continue](#continue)
-
-/~
-
-
 # Controlled Loops with "break" and "continue"
 
 ## Break

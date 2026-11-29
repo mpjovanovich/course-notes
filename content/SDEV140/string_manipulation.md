@@ -3,19 +3,6 @@ title: String Manipulation
 course: SDEV140
 ---
 
-~.toc
-
-- [String Manipulation](#string-manipulation)
-  - [Concatenation](#concatenation)
-    - [The `+` Operator](#the--operator)
-    - [Concantenation with Other Data Types](#concantenation-with-other-data-types)
-  - [String Interpolation](#string-interpolation)
-  - [Formatting Output](#formatting-output)
-    - [Number Formatting](#number-formatting)
-    - [Width and Padding](#width-and-padding)
-
-/~
-
 # String Manipulation
 
 ## Concatenation

@@ -3,15 +3,6 @@ title: Working with Unstructured Data
 course: DBMS110
 ---
 
-~.toc
-
-- [Structured vs Unstructured Data](#structured-vs-unstructured-data)
-  - [Structured Data](#structured-data)
-  - [Unstructured Data](#unstructured-data)
-  - [Semi-Structured Data](#semi-structured-data)
-
-/~
-
 # Structured vs Unstructured Data
 
 ## Structured Data

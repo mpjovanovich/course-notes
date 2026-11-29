@@ -3,22 +3,6 @@ title: Development Testing
 course: SDEV265
 ---
 
-~.toc
-
-- [Development Testing](#development-testing)
-  - [Unit Testing](#unit-testing)
-    - [Parts of a Unit Test](#parts-of-a-unit-test)
-    - [Configuring Initial State](#configuring-initial-state)
-    - [Choosing Test Cases](#choosing-test-cases)
-    - [Partition Testing](#partition-testing)
-    - [Path Testing](#path-testing)
-  - [Component Testing](#component-testing)
-    - [Interface Errors](#interface-errors)
-    - [Timing Errors](#timing-errors)
-  - [You Can't Catch Em All](#you-cant-catch-em-all)
-
-/~
-
 # Development Testing
 
 - Done as the program is built.

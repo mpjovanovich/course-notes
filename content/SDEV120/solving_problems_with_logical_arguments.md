@@ -5,19 +5,6 @@ course: SDEV120
 
 DEPRECATED: NO LONGER USED IN THE COURSE
 
-~.toc
-
-- [Implication Truth Table (reminder):](#implication-truth-table-reminder)
-- [Contrapositive](#contrapositive)
-- [Inverse](#inverse)
-  - [Fallacy](#fallacy)
-- [Converse](#converse)
-  - [Fallacy](#fallacy-1)
-- [Translating Verbal Statements](#translating-verbal-statements)
-- [Group Exercise](#group-exercise)
-
-/~
-
 > Bertrand Russell, in a lecture on logic, mentioned that in the sense of material implication, a false proposition implies any proposition.
 >
 > A student raised his hand and said "In that case, given that 1 = 0, prove that you are the Pope."

@@ -3,24 +3,6 @@ title: Propositional Logic - Intro and Connectives
 course: SDEV120
 ---
 
-~.toc
-
-- [Propositional Logic](#propositional-logic)
-  - [Propositions](#propositions)
-  - [Logical Connectives](#logical-connectives)
-    - [Negation (NOT)](#negation-not)
-      - [Example](#example)
-    - [Conjunction (AND)](#conjunction-and)
-      - [Example](#example-1)
-      - [Example](#example-2)
-    - [Disjunction (OR)](#disjunction-or)
-      - [Example](#example-3)
-      - [Example](#example-4)
-    - [Exclusive OR (XOR)](#exclusive-or-xor)
-      - [Example](#example-5)
-
-/~
-
 # Propositional Logic
 
 <figure>

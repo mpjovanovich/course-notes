@@ -3,22 +3,6 @@ title: Information and Data
 course: INFM109
 ---
 
-~.toc
-
-- [Information and Data](#information-and-data)
-  - [Data Classifications](#data-classifications)
-    - [Qualitative vs Quantitative](#qualitative-vs-quantitative)
-      - [Qualitative Data](#qualitative-data)
-      - [Quantitative Data](#quantitative-data)
-    - [Types of Data](#types-of-data)
-      - [Continuous Data](#continuous-data)
-      - [Discrete Data](#discrete-data)
-    - [Categorical (Nominal) Data](#categorical-nominal-data)
-    - [Ordinal Data](#ordinal-data)
-    - [Daily (Self) Quiz](#daily-self-quiz)
-
-/~
-
 # Information and Data
 
 **Data** is the raw facts and figures that are collected and stored in a database.

@@ -2,17 +2,6 @@
 title: Debugging in VS Code
 ---
 
-~.toc
-
-- [Debugging in VS Code](#debugging-in-vs-code)
-  - [Switch to the Directory Containing the Code File](#switch-to-the-directory-containing-the-code-file)
-  - [Begin Debugging](#begin-debugging)
-  - [Breakpoints](#breakpoints)
-  - [Stepping Through Code](#stepping-through-code)
-  - [Watching Variables](#watching-variables)
-
-/~
-
 # Debugging in VS Code
 
 We will assume that we're using Python for these examples.
