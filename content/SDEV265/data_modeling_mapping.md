@@ -83,7 +83,7 @@ Use Crow's Foot Notation to model some of the above relationships.
 ### Class Diagram
 
 <figure>
- <img src="https://www.drawio.com/assets/img/blog/class-diagram-example.png" alt="" style="width: 100%;height: auto;">
+ <img src="images/uml-class-diagram.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 Shows:

@@ -26,7 +26,7 @@ Best used when:
 #### Three-tier Architecture Example
 
 <figure>
- <img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*4jyJN40XarxOInJvA9zEVw.jpeg" alt="" style="width: 100%;height: auto;">
+ <img src="images/three-tier-architecture.webp" alt="" style="width: 100%;height: auto;">
 </figure>
 
 - Presentation layer

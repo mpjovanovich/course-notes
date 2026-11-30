@@ -28,7 +28,7 @@ course: SDEV265
 ## The Balancing Act
 
 <figure>
- <img src="https://imgs.xkcd.com/comics/focus_knob_2x.png" alt="" style="width: 40%;height: auto;">
+ <img src="images/xkcd-focus-knob.png" alt="" style="width: 40%;height: auto;">
 </figure>
 
 - Overengineering= bad
@@ -89,7 +89,7 @@ Be aware of the differences and similarities when looking for jobs.
 ### Dillemas
 
 <figure>
- <img src="https://imgs.xkcd.com/comics/settling_2x.png" alt="" style="width: 50%;height: auto;">
+ <img src="images/xkcd-settling.png" alt="" style="width: 50%;height: auto;">
 </figure>
 
 #### Case 1: The Abusive Boss

@@ -98,7 +98,7 @@ The debt compounds over time, because the longer it goes unaddressed, the more f
 ### Is Quality Worth the Cost?
 
 <figure>
- <img src="https://martinfowler.com/articles/is-quality-worth-cost/both.png" alt="" style="width: 80%;height: auto;">
+ <img src="images/internal-quality-cumulative-functionality.png" alt="" style="width: 80%;height: auto;">
 </figure>
 
 Some folk wisdom that applies here is "an ounce of prevention is worth a pound of cure." Bugs and structural issues are much less expensive to resolve early in the development process than they are later on.

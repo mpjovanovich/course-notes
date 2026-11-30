@@ -138,13 +138,13 @@ These subproblems can inform the design of modules and components.
 **Draw a House**
 
 <figure>
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVobh4pk3683ngLad6LwokRt7rOCFVO96phfT6GfbDvjq8DR6ncdroBkbUYWEMrCibIoY&usqp=CAU" alt="" style="width: 100%;height: auto;">
+ <img src="images/house-drawing.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 Reference:
 
 <figure>
- <img src="https://cis.temple.edu/~wangp/1057-PC/Figure/03-10.png" alt="" style="width: 80%;height: auto;">
+ <img src="images/top-down-design-decomposition.png" alt="" style="width: 80%;height: auto;">
 </figure>
 
 Our problem:

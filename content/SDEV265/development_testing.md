@@ -15,7 +15,7 @@ course: SDEV265
 ## Unit Testing
 
 <figure>
- <img src="https://i.stack.imgur.com/XrF5e.png" alt="" style="width: 100%;height: auto;">
+ <img src="images/failing-unit-tests.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 - Tests individual components of the software (e.g. functions, classes).

@@ -24,20 +24,20 @@ Find release notes for any software product.
 ### Eisenhower Matrix
 
 <figure>
- <img src="https://assets.asana.biz/transform/30c95d26-15e1-4df1-9655-27b28186f0f2/inline-leadership-eisenhower-matrix-2-2x" alt="" style="width: 80%;height: auto;">
+ <img src="../images/eisenhower-matrix.jpg" alt="" style="width: 80%;height: auto;">
 </figure>
 
 ### Impact / Effort Matrix
 
 <figure>
- <img src="https://cdn-images-1.medium.com/v2/resize:fit:800/0*fAxZVRNG9st6Aiji." alt="" style="width: 80%;height: auto;">
+ <img src="../images/impact-effort-matrix.png" alt="" style="width: 80%;height: auto;">
 </figure>
 
 ### MoSCoW Analysis
 
 <figure>
     <span>
-        <img src="https://www.productplan.com/uploads/MoSCoW-01.png" style="">
+        <img src="../images/moscow-technique.png" style="">
     </span>
 </figure>
 
@@ -45,7 +45,7 @@ Find release notes for any software product.
 
 <figure>
     <span>
-        <img src="https://www.prodpad.com/wp-content/uploads/2023/06/RICE-Scoring-model.png.webp" style="">
+        <img src="../images/rice-scoring-model.webp" style="">
     </span>
 </figure>
 
@@ -61,7 +61,7 @@ Find release notes for any software product.
 
 <figure>
     <span>
-        <img src="https://s3.amazonaws.com/thumbnails.venngage.com/template/4fb2c996-1145-418c-8058-5b462776d700.png" style="">
+        <img src="../images/engineering-decision-matrix.png" style="">
     </span>
 </figure>
 

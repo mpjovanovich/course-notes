@@ -7,7 +7,7 @@ course: SDEV265
 
 <figure>
     <span>
-        <img src="https://miro.medium.com/v2/resize:fit:1400/1*dmf_61WDjpNFKL3G2NLQwQ.png" style="width: 100%;height: auto;">
+        <img src="images/software-testing-pyramid.png" style="width: 100%;height: auto;">
     </span>
 </figure>
 
