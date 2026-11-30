@@ -18,7 +18,7 @@ Instead of tables, columns, and foreign keys, graph databases have:
 **Edges**: Represent relationships between nodes (knows, purchased, located_in)
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/1*C-wxpmuzTOTXRJ9QlaCx5g.png" style="width: 100%;height: auto;">
+  <img src="images/social-network-graph-database.png" style="width: 100%;height: auto;">
 </figure>
 
 Relationships are first class citizens in a graph database. They can be queried independently of the nodes they connect. Some example queries might be: "Find all friends of friends". This would be very hard to do in a relational database.

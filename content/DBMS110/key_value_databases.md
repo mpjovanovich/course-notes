@@ -17,7 +17,7 @@ The values can be any data type that is supported by the database.
 
 <figure>
     <span>
-        <img src="https://media.daily.dev/image/upload/s--hr1KV229--/f_auto/v1729434313/logos/redis.png" style="width: 40%;height: auto;">
+        <img src="images/redis-icon.png" style="width: 40%;height: auto;">
     </span>
 </figure>
 

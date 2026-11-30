@@ -15,7 +15,7 @@ End users will typically use software written by a software developer to add or 
 
 <figure>
     <span>
-        <img src="https://imgs.xkcd.com/comics/data_trap_2x.png" style="width: 80%;height: auto;">
+        <img src="images/xkcd-data-trap.png" style="width: 80%;height: auto;">
     </span>
 </figure>
 
@@ -31,7 +31,7 @@ The term **analyst** is used broadly in the world of IT and business, and it is 
 
 <figure>
     <span>
-        <img src="https://www.idera.com/wp-content/uploads/2024/10/blog-sql-script.jpg" style="width: 80%;height: auto;">
+        <img src="images/sql-script.jpg" style="width: 80%;height: auto;">
     </span>
 </figure>
 
@@ -46,7 +46,7 @@ A **software developer** will almost certainly need to know how to work with dat
 
 <figure>
     <span>
-        <img src="https://www.globalts.com/images/easyblog_shared/August_2021/8-9-21/b2ap3_large_162947308_server_room_400.jpg" style="width: 80%;height: auto;">
+        <img src="images/server-room.jpg" style="width: 80%;height: auto;">
     </span>
 </figure>
 

@@ -77,7 +77,7 @@ _In OLAP the schema is designed to answer a specific business question (or set o
 ## Data Lake
 
 <figure>
-  <img src="https://media.striim.com/wp-content/uploads/2021/11/12093415/Data-Lake-pattern.webp" style="width:100%;height:auto;">
+  <img src="images/data-lake-pattern.webp" style="width:100%;height:auto;">
 </figure>
 
 A **data lake** is a cheap scalable place for raw or lightly processed copies from many systems.
@@ -111,7 +111,7 @@ The end goal of ETL is to make the data specific, useful, and accessible to the 
 ## Data Mart
 
 <figure>
-  <img src="https://www.altexsoft.com/static/blog-post/2023/11/78d17009-7146-4138-90b0-e86c59666804.jpg" style="width:80%;height:auto;">
+  <img src="images/data-mart-warehouse-lake-architectures.jpg" style="width:80%;height:auto;">
   <figcaption>
     Note: I have skipped the explanation of "data warehouse", which is just another intermediate aggregation point in the data pipeline.
   </figcaption>

@@ -14,7 +14,7 @@ Rather than having many tables that are related by foreign keys, wide-column dat
 Unlike relational databases, each row can have completely different columns. There is no rigid schema requiring all rows to have the same structure.
 
 <figure>
-  <img src="https://dandkim.com/static/4d3e0d0726e36706abab2a069036c6c4/2e694/multipleRows.png" style="width: 100%;height: auto;">
+  <img src="images/wide-column-multiple-rows.png" style="width: 100%;height: auto;">
 </figure>
 
 Wide-column databases extend the key-value model by using multiple keys (coordinates) to locate data. For example, a piece of data may be located at:

@@ -15,7 +15,7 @@ In contrast to relational databases, which store data in highly structured table
 
 <figure>
     <span>
-        <img src="https://api.civo.com/k3s-marketplace/mongodb.png" style="width: 40%;height: auto;">
+        <img src="images/mongodb-logo-document-databases.png" style="width: 40%;height: auto;">
     </span>
 </figure>
 

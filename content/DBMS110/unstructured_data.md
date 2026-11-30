@@ -62,7 +62,7 @@ A report may provide many data points, but they're not organized in a way that a
 
 <figure>
     <span>
-        <img src="https://www.portland.gov/sites/default/files/styles/max_768w/public/2023/gbr_hes_profile-link.png?itok=uKj7VJcD" style="width: 80%;height: auto;">
+        <img src="images/profile-link-record.png" style="width: 80%;height: auto;">
     </span>
 </figure>
 
