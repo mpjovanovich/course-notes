@@ -84,13 +84,13 @@ Schedule a Vet Follow-up - v1
 
 ```plaintext
 BEGIN
-    Set days until follow-up to 365
+    SET follow_up_days to 365
 
-    IF temperature is above 102.5:
-        Set days until follow-up to 2
+    IF temperature > 102.5:
+        Set follow_up_days to 2
     END IF
 
-    Print the days until follow-up
+    PRINT follow_up_days
 END
 ```
 
@@ -127,22 +127,22 @@ Schedule a Vet Follow-up - v2
 
 ```plaintext
 BEGIN
-    Set needs phone check-in to false
+    SET needs_phone_check to false
 
     IF temperature is above 102.5:
-        Set days until follow-up to 2
+        SET follow_up_days to 2
     ELSE
-        Set days until follow-up to 365
+        SET follow_up_days to 365
     END IF
 
     IF pet was prescribed a new medication:
-        Set needs phone check-in to true
+        SET needs_phone_check to true
     END IF
 
-    Print the days until follow-up
+    PRINT "Follow up in: " + follow_up_days
 
-    IF needs phone check-in:
-        Print "Schedule a phone check-in"
+    IF needs_phone_check:
+        PRINT "Schedule a phone check-in"
     END IF
 END
 ```
@@ -197,30 +197,30 @@ Schedule a Vet Follow-up - v3
 
 ```plaintext
 BEGIN
-    Set needs phone check-in to false
+    Set needs_phone_check to false
 
     IF pet had surgery:
         IF incision is swollen:
-            Set days until follow-up to 1
+            SET follow_up_days to 1
         ELSE
-            Set days until follow-up to 10
+            SET follow_up_days to 10
         END IF
     ELSE
         IF temperature is above 102.5:
-            Set days until follow-up to 2
+            SET follow_up_days to 2
         ELSE
-            Set days until follow-up to 365
+            SET follow_up_days to 365
         END IF
     END IF
 
     IF pet was prescribed a new medication:
-        Set needs phone check-in to true
+        SET needs_phone_check to true
     END IF
 
-    Print the days until follow-up
+    PRINT "Follow up in: " + follow_up_days
 
-    IF needs phone check-in:
-        Print "Schedule a phone check-in"
+    IF needs_phone_check:
+        PRINT "Schedule a phone check-in"
     END IF
 END
 ```
@@ -264,15 +264,15 @@ Dose a Vet Medication
 ```plaintext
 BEGIN
     IF weight in pounds is 10 or less:
-        Set tablets per day to 1
+        SET tablets_per_day to 1
     ELSE IF weight is 25 or less:
-        Set tablets per day to 2
+        SET tablets_per_day to 2
     ELSE IF weight is 50 or less:
-        Set tablets per day to 3
+        SET tablets_per_day to 3
     ELSE
-        Set tablets per day to 4
+        SET tablets_per_day to 4
     END IF
 
-    Print the tablets per day
+    PRINT "Tablets per day: " + tablets_per_day
 END
 ```
