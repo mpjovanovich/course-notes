@@ -131,9 +131,9 @@ h1 {
 h2 {
   margin-top: $spacer * 2.5;
   margin-bottom: $spacer * 2;
-  // A full-width fill marks where a section starts; 12% teal.
-  background-color: tint-color($primary, 88%);
-  font-size: $font-size-base * 1.5;
+  // A full-width fill marks where a section starts.
+  background-color: $secondary;
+  font-size: $font-size-base * 1.3;
   font-weight: $font-weight-normal;
 }
 

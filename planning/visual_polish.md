@@ -58,8 +58,8 @@ of space above it.
 
 - Show rank mainly through size and weight.
 - H1: keep the solid teal bar (decided).
-- H2: regular weight on a full-width pale teal band (12% teal), so section
-  starts stand out while scrolling. The left accent bar is reserved for callouts.
+- H2: regular weight, 1.3 times body size, on a full-width grey band, so section
+  starts stand out while scrolling.
 - H3: bold, 1.2 times body size, with no rule.
 - H4–H6: bold at body size.
 - Space above: `2.5rem` for H2 and `1.5rem` for H3 and below.
@@ -91,7 +91,10 @@ side padding, and many tables spilled past their container.
 **Done when:** typical tables fit the column without crowding, and no caption or
 cell is larger than body text.
 
-## 4. Restyle focus boxes as callouts
+## 4. Restyle focus boxes as callouts (skipped)
+
+**Skipped:** the callout style was tried and discarded, so focus boxes stay as
+they are. The details below are kept for reference.
 
 **Now:** all five types share a `3px` teal border and a filled title bar. Only the
 icon and title tell them apart.
@@ -138,7 +141,7 @@ by color. It turns solid and thicker on hover and keyboard focus.
 | 2     | Headings      | Most visible                             |
 | 3     | Column width  | Skipped                                  |
 | 4     | Tables        | Uses the current column width            |
-| 5     | Focus boxes   | Largest design choice                    |
+| 5     | Focus boxes   | Skipped                                  |
 
 Each is a separate change, checked and committed before the next.
 
