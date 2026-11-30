@@ -12,7 +12,7 @@ A decision tree is a flowchart-like structure in which...
 - Each leaf node represents a class label (result)
 
 <figure>
-  <img src="https://miro.medium.com/v2/1*kwCh2-U02xf-EWaTt3Xr4w.png" alt="" style="width: 100%;height: auto;">
+  <img src="images/heart-attack-risk-decision-tree.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 ## Walkthrough
@@ -20,7 +20,7 @@ A decision tree is a flowchart-like structure in which...
 ~.focusContent.exercise
 
 <figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Decision_Tree.jpg" alt="" style="width: 100%;height: auto;">
+  <img src="images/titanic-survival-decision-tree.jpg" alt="" style="width: 100%;height: auto;">
 </figure>
 
 https://en.wikipedia.org/wiki/Decision_tree_learning#/media/File:Decision_Tree.jpg

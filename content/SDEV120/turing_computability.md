@@ -7,7 +7,7 @@ course: SDEV120
 
 <figure>
     <span>
-        <img src="https://miro.medium.com/v2/resize:fit:786/format:webp/1*RPY5-Z5it6LFo4E48x_40w.png" style="width: 100%;">
+        <img src="images/alan-turing-tape.webp" style="width: 100%;">
     </span>
 </figure>
 

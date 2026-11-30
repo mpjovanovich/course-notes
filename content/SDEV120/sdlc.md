@@ -30,7 +30,7 @@ _Caution advised - good stats are hard to come by._
 Focuses on planning and documentation.
 
 <figure>
-  <img src="https://symphony-software.com/wp-content/uploads/2022/02/SDLC-waterfall-model-1.png" alt="" style="width: 100%;height: auto;">
+  <img src="images/waterfall-model.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 #### Summary
@@ -76,7 +76,7 @@ Focuses on planning and documentation.
 Focuses on development in short cycles and flexibility.
 
 <figure>
-  <img src="https://bitbytesoft.com/wp-content/uploads/2022/01/Agile-software-Development-Life-Cycle-1-1024x356.jpg" alt="" style="width: 100%;height: auto;">
+  <img src="images/iterative-development.webp" alt="depiction of agile development" style="width: 100%;height: auto;">
 </figure>
 
 #### Summary
@@ -125,7 +125,7 @@ Others:
 Extends on iterative development by focusing on rapid feedback loops and continuous integration and deployment.
 
 <figure>
-  <img src="https://browserstack.wpenginepowered.com/wp-content/uploads/2023/02/DevOps-Lifecycle.jpg" alt="" style="width: 100%;height: auto;">
+  <img src="images/devops-lifecycle.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 #### Summary

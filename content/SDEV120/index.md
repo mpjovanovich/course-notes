@@ -7,7 +7,7 @@ showBreadcrumb: false
 # SDEV120
 
 <figure>
- <img src="https://uploads0.wikiart.org/images/rene-magritte/the-fair-captive-1947(1).jpg" alt="" style="width: 80%;height: auto;">
+ <img src="images/magritte-the-fair-captive.jpg" alt="" style="width: 80%;height: auto;">
  <figcaption>
   <span class="attr">--Magritte, The Fair Captive (1947)</span>
  </figcaption>

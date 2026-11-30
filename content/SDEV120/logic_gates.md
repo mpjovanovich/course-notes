@@ -10,7 +10,7 @@ For an online logic gate sandbox, see: [Logic.ly](https://logic.ly/demo).
 ## Foundations
 
 <figure>
- <img src="https://www.electronicshub.org/wp-content/uploads/2019/03/Analog-Circuits-and-Digital-Circuits-Digital-Signals.jpg" alt="" style="width: 30%;height: auto;">
+ <img src="images/analog-vs-digital-signals.jpg" alt="" style="width: 30%;height: auto;">
 </figure>
 
 - Computers recognize only two states, based on the presence or absence of an electrical signal.
@@ -159,7 +159,7 @@ In digital circuits, we need to be precise about when information is updated.
 #### The Clock
 
 <figure>
-  <img src="https://www.cyberphysics.co.uk/graphics/diagrams/electronics/clockPulse.png" alt="" style="width: 100%;height: auto;">
+  <img src="images/clock-pulse.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 The **clock** is a special signal that is used to synchronize the operations of a computer. For now, we just need to know:

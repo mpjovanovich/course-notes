@@ -6,7 +6,7 @@ course: SDEV120
 # Encoding Text for Computing
 
 <figure>
- <img src="https://www.unicode.org/announcements/annc-iuc45-life-before-after.png" alt="" style="width: 40%;height: auto;">
+ <img src="images/life-before-and-after-unicode.png" alt="" style="width: 40%;height: auto;">
 </figure>
 
 A computer can only store numbers, so we need a way to represent text as numbers.

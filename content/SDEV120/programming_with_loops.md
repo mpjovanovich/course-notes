@@ -6,7 +6,7 @@ course: SDEV120
 # Programming with Loops
 
 <figure>
- <img src="https://timmousk.com/wp-content/uploads/2022/03/2-6.jpg" alt="" style="width: 70%;height: auto;">
+ <img src="images/loop-copy-paste-meme.jpg" alt="" style="width: 70%;height: auto;">
 </figure>
 
 When we need to repeat some action within an algorithm, we use a loop.

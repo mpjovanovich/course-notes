@@ -5,7 +5,7 @@ title: Overview of AI
 # Artificial Intelligence
 
 <figure>
- <img src="https://upload.wikimedia.org/wikipedia/en/b/b9/MagrittePipe.jpg" alt="" style="">
+ <img src="images/magritte-treachery-of-images.jpg" alt="" style="">
  <figcaption>
   <span class="attr">--Magritte, The Treachery of Images ("This is not a pipe")</span>
  </figcaption>
@@ -43,7 +43,7 @@ Even though neural networks are most discussed today, there are many types of ma
 ### Artificial Neural Networks
 
 <figure>
- <img src="https://www.cusabio.com/statics/images/Structure-Neuron.jpg" alt="" style="">
+ <img src="images/neuron-structure.jpg" alt="" style="">
 </figure>
 
 - Inputs are called "features" or "parameters"
@@ -53,7 +53,7 @@ Even though neural networks are most discussed today, there are many types of ma
 #### Single layer perceptron
 
 <figure>
- <img src="https://schwalbe10.github.io/thinkage/images/posts/perceptron.png" alt="" style="width: 80%;height: auto;">
+ <img src="images/single-layer-perceptron.png" alt="" style="width: 80%;height: auto;">
 </figure>
 
 - Simplest form of neural network.
@@ -62,7 +62,7 @@ Even though neural networks are most discussed today, there are many types of ma
   - E.g. AND - yes; XOR - no
 
 <figure>
- <img src="https://static.packt-cdn.com/products/9781788299879/graphics/2271a103-bcc0-4ea0-acca-0eb3e3c99fbd.png" alt="" style="width: 90%;height: auto;">
+ <img src="images/linear-separability-logic-gates.png" alt="" style="width: 90%;height: auto;">
 </figure>
 
 **Demo:** NN Perceptron in Python
@@ -70,11 +70,11 @@ Even though neural networks are most discussed today, there are many types of ma
 #### Layered Neural Networks (Deep Learning)
 
 <figure>
- <img src="https://miro.medium.com/v2/resize:fit:2000/1*ui3IvoiVYBFtaU0auj63ew.gif" alt="" style="width: 80%;height: auto;">
+ <img src="images/layered-neural-network-animation.gif" alt="" style="width: 80%;height: auto;">
 </figure>
 
 <figure>
- <img src="https://www.quantib.com/hs-fs/hubfs/assets/pillar%20pages/The%20ultimate%20guide%20to%20AI%20in%20radiology/images/Pillar%20page%20-%20figure%2010-2.png?width=1022&name=Pillar%20page%20-%20figure%2010-2.png" alt="" style="width: 80%;height: auto;">
+ <img src="images/deep-neural-network-radiology.png" alt="" style="width: 80%;height: auto;">
 </figure>
 
 - Add more layers to the network.

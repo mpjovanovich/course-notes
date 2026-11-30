@@ -6,7 +6,7 @@ course: SDEV120
 # Numeric Data Types
 
 <figure>
-  <img src="https://imgs.xkcd.com/comics/large_number_formats.png" alt="" style="width: 100%;height: auto;">
+  <img src="images/xkcd-large-number-formats.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 When a program runs, it needs memory to store its data. Different types of data (like numbers or text) need different amounts of memory. We call these different types "data types".
@@ -105,14 +105,14 @@ As with integers, the number of bits used to represent a floating point number d
 ## Implementation Details
 
 <figure>
-  <img src="https://www.baseclass.io/newsletter/floating-point-numbers/layout.png" alt="" style="width: 100%;height: auto;">
+  <img src="images/ieee-754-single-precision-layout.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 Floating point numbers are represented in computer memory using three parts, with a fixed number of bits for each part:
 
 - **Sign Bit**: 0 for positive, 1 for negative
-- **Mantissa**: the base value
 - **Exponent**: we will multiply the mantissa by 2 raised to the power of this exponent
+- **Mantissa**: the base value
 
 ~.focusContent.example
 
@@ -124,22 +124,22 @@ Deconstruct the following 16-bit floating point number, assuming a sign bit, 5 b
 
 | Sign | Exponent | Mantissa   |
 | ---- | -------- | ---------- |
-| 0    | 00010    | 0101100000 |
+| 0    | 00100    | 1011000000 |
 
 Picking apart the pieces:
 
 - Sign: 0 (positive)
-- Exponent: 00010<sub>(2)</sub> = 2
-- Mantissa: 1.1011000000<sub>(2)</sub>. _\*We implicitly add a 1 to the front of the mantissa._
+- Exponent: 00100<sub>2</sub> = 4
+- Mantissa: 1.1011000000<sub>2</sub>. _\*We implicitly add a 1 to the front of the mantissa._
 
 So we now have:
 
-- 1.1011000000<sub>(2)</sub> x 2<sup> 2</sup>
+- 1.1011000000<sub>2</sub> x 2<sup>4</sup>
 
-Because we're in base 2 we can simply move the decimal point 2 places to the right:
+Because we're in base 2 we can simply move the decimal point 4 places to the right:
 
-- 110.11000000<sub>(2)</sub>
-- Our starting number was the floating point representation of the decimal number 6.75
+- 11011.000000<sub>2</sub>
+- Our starting number was the floating point representation of the decimal number 27
 
 /_Note: this is not the actual IEEE standard for floating point numbers; we did some simplification._/
 

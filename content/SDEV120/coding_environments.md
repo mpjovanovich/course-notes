@@ -6,7 +6,7 @@ course: SDEV120
 # Coding Environments
 
 <figure>
-  <img src="https://imgs.xkcd.com/comics/code_quality.png" alt="" style="width: 100%;height: auto;">
+  <img src="images/xkcd-code-quality.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 A **text editor** is a type of program used for editing plain text files.
@@ -70,7 +70,7 @@ Makes the code much easier to read.
 
 <figure>
     <span>
-        <img src="https://images.nationalgeographic.org/image/upload/t_edhub_resource_key_image/v1638888858/EducationHub/photos/computer-bug.jpg" style="">
+        <img src="images/first-computer-bug-moth.jpg" style="">
     </span>
     <figcaption>
         The first computer bug, a moth, was found inside a Harvard Mark II computer in 1947.

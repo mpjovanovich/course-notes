@@ -7,7 +7,7 @@ course: SDEV120
 
 <figure>
     <span>
-        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv48OWeQlyXjKhtwyeGEBddBGa6RX6XzKjHqRv8NmuAyd2zKmymHyaOhKlR47yoSf55vnmoeos-_RJ9kl0fCOSbUZKC7eSAsbfmo37chyxo8ok_i1NG-6lfJ8HUMULUzo1C5Sglg/s640/500004275-03-01.jpg" style="">
+        <img src="images/john-von-neumann.jpg" style="">
     </span>
 </figure>
 
@@ -33,7 +33,7 @@ course: SDEV120
 
 <figure>
     <span>
-        <img src="https://circuitglobe.com/wp-content/uploads/2021/06/Von-Neumann-Architecture.jpg" style="">
+        <img src="images/von-neumann-architecture.jpg" style="">
     </span>
 </figure>
 
@@ -49,7 +49,7 @@ course: SDEV120
 
 <figure>
     <span>
-        <img src="https://m.media-amazon.com/images/I/61XmhmEup8L._AC_UF894,1000_QL80_.jpg" style="width: 40%;">
+        <img src="images/memory-module.jpg" style="width: 40%;">
     </span>
 </figure>
 
@@ -91,7 +91,7 @@ course: SDEV120
 
 <figure>
     <span>
-        <img src="https://learnlearn.uk/gcsecs/wp-content/uploads/sites/8/2018/01/fetch-decode-execute-oct-gcse.png" style="">
+        <img src="images/fetch-decode-execute-cycle.png" style="">
     </span>
 </figure>
 

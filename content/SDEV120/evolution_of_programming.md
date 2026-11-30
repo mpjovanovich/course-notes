@@ -106,7 +106,7 @@ Python, Ruby, JavaScript, PHP, Perl, ...
 
 <figure>
     <span>
-        <img src="https://i0.wp.com/javaconceptoftheday.com/wp-content/uploads/2019/07/TimelineOfProgrammingLanguages.png?ssl=1" style="">
+        <img src="images/programming-language-timeline.png" style="">
     </span>
 </figure>
 

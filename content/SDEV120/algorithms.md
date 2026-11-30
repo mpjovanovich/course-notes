@@ -6,7 +6,7 @@ course: SDEV120
 # Algorithms
 
 <figure>
- <img src="https://imgs.xkcd.com/comics/linear_regression_2x.png" alt="" style="width: 60%;height: auto;">
+ <img src="images/xkcd-linear-regression.png" alt="" style="width: 60%;height: auto;">
 </figure>
 
 ## What is an Algorithm?
@@ -74,7 +74,7 @@ As we move through the applications below, let's think about the "humanlike" and
 ### Sorting
 
 <figure>
-  <img src="https://miro.medium.com/v2/1*-qR66X2iwdcjhaqq10y9JQ.gif" alt="" style="width: 100%;height: auto;">
+  <img src="images/bubble-sort-animation.gif" alt="" style="width: 100%;height: auto;">
 </figure>
 
 "How do we arrange a set of items in a specific order?"
@@ -87,7 +87,7 @@ As we move through the applications below, let's think about the "humanlike" and
 ### Searching
 
 <figure>
- <img src="https://miro.medium.com/v2/resize:fit:786/format:webp/1*GT9oSo0agIeIj6nTg3jFEA.gif" alt="" style="width: 60%;height: auto;">
+ <img src="images/depth-first-vs-breadth-first-search.gif" alt="" style="width: 60%;height: auto;">
 </figure>
 
 "How do we find a specific piece of information?"
@@ -116,7 +116,7 @@ As we move through the applications below, let's think about the "humanlike" and
 ### Pathfinding
 
 <figure>
- <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Dijkstra_Animation.gif" alt="" style="width: 60%;height: auto;">
+ <img src="images/dijkstra-pathfinding-animation.gif" alt="" style="width: 60%;height: auto;">
 </figure>
 
 "How do we find the optimal path between two points?"
@@ -126,7 +126,7 @@ As we move through the applications below, let's think about the "humanlike" and
 ### Flocking
 
 <figure>
-  <img src="https://repository-images.githubusercontent.com/258305543/28971980-92d2-11ea-8a66-4d0d91c0e790" alt="" style="width: 100%;height: auto;">
+  <img src="images/flocking-simulation.gif" alt="" style="width: 100%;height: auto;">
 </figure>
 
 "How do we simulate flock behavior?"
@@ -136,11 +136,11 @@ As we move through the applications below, let's think about the "humanlike" and
 ### Network Analysis / Search Ranking
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*311Gn2vCqFYpPfi0" alt="" style="width: 100%;height: auto;">
+  <img src="images/eurovision-voting-network.webp" alt="" style="width: 100%;height: auto;">
 </figure>
 
 <figure>
-  <img src="https://miro.medium.com/v2/1*j-WoG309GW2UHI9gN3uJeg.gif" alt="" style="width: 100%;height: auto;">
+  <img src="images/game-of-thrones-network.gif" alt="" style="width: 100%;height: auto;">
 </figure>
 
 - "How do we model the spread of a virus?"
@@ -150,7 +150,7 @@ As we move through the applications below, let's think about the "humanlike" and
 ### Classification
 
 <figure>
- <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*bhFifratH9DjKqMBTeQG5A.gif" alt="" style="width: 60%;height: auto;">
+ <img src="images/neural-network-classification-animation.gif" alt="" style="width: 60%;height: auto;">
 </figure>
 
 "How do we categorize items from a set of data?"

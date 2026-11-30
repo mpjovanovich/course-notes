@@ -236,7 +236,7 @@ These are the "blocks" in our stack analogy.
 
 <figure>
     <span>
-        <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*3mlXuUDqSmA3tciwlaxUUg.gif" style="">
+        <img src="images/call-stack-animation.gif" style="">
     </span>
 </figure>
 

@@ -285,7 +285,7 @@ Modern processors are in the gigahertz range (e.g. 3 GHz).
 ### Extreme Scales
 
 <figure>
-  <img src="https://www.researchgate.net/profile/Tales-Pimenta/publication/221913555/figure/fig1/AS:671528278581250@1537116226210/Physical-structure-of-an-nMOS-transistor.png" alt="" style="width: 100%;height: auto;">
+  <img src="images/nmos-transistor.webp" alt="nMOS transistor structure" style="width: 100%;height: auto;">
 </figure>
 
 Processor architectures are often discussed at the nanoscale, because we are manipulating atoms and subatomic particles (electrons).

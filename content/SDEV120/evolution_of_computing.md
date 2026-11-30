@@ -15,7 +15,7 @@ Later, vacuum tubes were used to build electronic computers. These were large, s
 
 <figure>
     <span>
-        <img src="https://www.watelectronics.com/wp-content/uploads/NOT-Gate-Using-Transistor.png" style="">
+        <img src="images/not-gate-using-transistor.png" style="">
     </span>
     <figcaption>NOT Gate Using Transistor</figcaption>
 </figure>
@@ -30,7 +30,7 @@ An **integrated circuit**, or is a collection of transistors and other component
 
 <figure>
     <span>
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Moore%27s_Law_Transistor_Count_1970-2020.png/1024px-Moore%27s_Law_Transistor_Count_1970-2020.png" style="">
+        <img src="images/moores-law-transistor-count.png" style="">
     </span>
 </figure>
 
@@ -51,7 +51,7 @@ Note the specifics - it's all about how many transistors can be packed onto a ch
 
 <figure>
     <span>
-        <img src="https://till.com/articles/MooresLaw/images/kurzweil_120years.png" style="">
+        <img src="images/120-years-of-moores-law.png" style="">
     </span>
 </figure>
 

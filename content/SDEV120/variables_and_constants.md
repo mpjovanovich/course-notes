@@ -6,7 +6,7 @@ course: SDEV120
 # Variables
 
 <figure>
-  <img src="https://imgs.xkcd.com/comics/code_quality_3.png" alt="" style="width: 100%;height: auto;">
+  <img src="images/xkcd-code-quality-3.png" alt="" style="width: 100%;height: auto;">
 </figure>
 
 - A **variable** is a named storage location in a computer's memory.

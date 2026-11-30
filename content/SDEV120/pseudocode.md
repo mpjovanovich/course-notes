@@ -6,7 +6,7 @@ course: SDEV120
 # PseudoCode
 
 <figure>
- <img src="https://imgs.xkcd.com/comics/settling_2x.png" alt="" style="width: 60%;height: auto;">
+ <img src="images/xkcd-settling.png" alt="" style="width: 60%;height: auto;">
 </figure>
 
 ## What is PseudoCode?
