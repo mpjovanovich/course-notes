@@ -3,7 +3,13 @@ title: Data Hierarchy
 course: INFM109
 ---
 
-# The Data Hierarchy
+# Data Modeling
+
+When building software or information systems, we need to think about how to represent all of the data that we need to store.
+
+This is called **data modeling**.
+
+## The Data Hierarchy
 
 Data that has inherent structure is often stored in a **database** in the following way:
 
@@ -13,12 +19,6 @@ Data that has inherent structure is often stored in a **database** in the follow
 | Record   | A collection of related fields  |
 | Table    | A collection of related records |
 | Database | A collection of related tables  |
-
-# Data Modeling
-
-When building software or information systems, we need to think about how to represent all of the data that we need to store.
-
-This is called **data modeling**.
 
 ## Entities and Relationships
 

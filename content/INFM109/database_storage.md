@@ -23,9 +23,9 @@ You will find the instructions on the course website, and your instructor will w
 
 /~
 
-## TODO: more to come...
-
 <!-- ---
+
+## TODO: more to come if needed?
 
 TODO: will move to another file
 

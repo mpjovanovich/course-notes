@@ -68,7 +68,7 @@ Convert the binary number to hexadecimal: (11011100)<sub>2</sub>
 
 For hex to binary, we simply go the other direction - take each hex digit and convert it its binary equivalent.
 
-### Example 1
+_**Example 1:**_
 
 Convert the hexadecimal number to binary: 0x24
 
@@ -92,7 +92,7 @@ Then plug in the result:
 
 Final result = 00100100
 
-### Example 2
+_**Example 2:**_
 
 Convert the hexadecimal number to binary: 0xA1
 

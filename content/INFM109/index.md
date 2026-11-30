@@ -75,9 +75,13 @@ Part I:
 
 - [Application Software](application_software.html)
 - [Data in Applications](application_data.html)
+
 <!-- - [Humans and Applications](humans_and_applications.html) -->
+
 - [Selecting and Adopting Software](selecting_adopting_software.html)
+
 <!-- - [Critical Perspectives on Software](software_critical_perspectives.html) -->
+
 - [Graphics Technologies](graphics_technologies.html)
 - Intro assignments
 
@@ -105,7 +109,10 @@ TODO: What exactly is the browser?
 - [Types of Data](types_of_data.html)
 - [Data Hierarchy and Modeling](data_hierarchy_modeling.html)
 - [Database Storage](database_storage.html)
-- TODO (update!): Guided Assignment: [Student Study App Software](https://github.com/mpjovanovich-IvyTechDemos/student-study-app)
+
+<!-- - TODO (update!) -->
+
+- Guided Assignment: [Student Study App Software](https://github.com/mpjovanovich-IvyTechDemos/student-study-app)
 - Intro assignments
 
 ## Module 06: Networking and Storage

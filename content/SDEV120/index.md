@@ -74,7 +74,7 @@ After class: Review Truth Tables solution for those that want to see it
 
 ## M06: Intro to Programming
 
-[Coding Punctuation](../common/coding_punctuation.html?course=SDEV120)
+[Coding Punctuation](coding_punctuation.html)
 
 [Coding Environments](coding_environments.html)
 
