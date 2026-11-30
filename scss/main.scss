@@ -37,10 +37,16 @@ pre {
 // Base styles
 a {
   color: $primary;
-  text-decoration: none;
+  text-decoration-line: underline;
+  text-decoration-color: rgba($primary, 0.35);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 
-  &:hover {
-    font-weight: bold;
+  // Only the underline changes, so text never reflows under the pointer.
+  &:hover,
+  &:focus-visible {
+    text-decoration-color: currentColor;
+    text-decoration-thickness: 2px;
   }
 }
 

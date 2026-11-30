@@ -19,7 +19,6 @@ Known coupling:
   paths, including page depth.
 - `deploy.sh` finds changed files with `git diff` on `content/`, and publishes
   from the `site` branch of this repository.
-- `assets/scripts/table_of_contents.js` hardcodes the published site URL.
 - `.claude/` holds content-oriented tools (notes analyst, image insert).
 
 ## Automatic table of contents
