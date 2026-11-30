@@ -78,19 +78,19 @@ Write a program given the following logic:
 
 ### Example Walkthrough Program
 
-Price a Pool Day Pass - v1
+Schedule a Vet Follow-up - v1
 
 #### Pseudocode
 
 ```plaintext
 BEGIN
-    Start with the adult day rate
+    Set days until follow-up to 365
 
-    IF visitor has a season pass:
-        Waive the day rate
+    IF temperature is above 102.5:
+        Set days until follow-up to 2
     END IF
 
-    Print the amount due
+    Print the days until follow-up
 END
 ```
 
@@ -121,25 +121,29 @@ Check if a number is even/odd.
 
 ### Example Walkthrough Program
 
-Price a Pool Day Pass - v2
+Schedule a Vet Follow-up - v2
 
 #### Pseudocode
 
 ```plaintext
 BEGIN
-    Start with the adult day rate
+    Set needs phone check-in to false
 
-    IF session is open swim:
-        Charge the day rate
+    IF temperature is above 102.5:
+        Set days until follow-up to 2
     ELSE
-        Charge the day rate plus a lane fee
+        Set days until follow-up to 365
     END IF
 
-    IF visitor has a season pass:
-        Waive the day rate
+    IF pet was prescribed a new medication:
+        Set needs phone check-in to true
     END IF
 
-    Print the amount due
+    Print the days until follow-up
+
+    IF needs phone check-in:
+        Print "Schedule a phone check-in"
+    END IF
 END
 ```
 
@@ -187,32 +191,37 @@ END
 
 ### Example Walkthrough Program
 
-Price a Pool Day Pass - v3
+Schedule a Vet Follow-up - v3
 
 #### Pseudocode
 
 ```plaintext
 BEGIN
-    IF session is open swim:
-        IF visitor is a child:
-            Set the day rate to the child rate
+    Set needs phone check-in to false
+
+    IF pet had surgery:
+        IF incision is swollen:
+            Set days until follow-up to 1
         ELSE
-            Set the day rate to the adult rate
+            Set days until follow-up to 10
         END IF
     ELSE
-        Set the day rate to the adult rate
-        Add a lane fee
-
-        IF lane is reserved for the full hour:
-            Add a reservation fee
+        IF temperature is above 102.5:
+            Set days until follow-up to 2
+        ELSE
+            Set days until follow-up to 365
         END IF
     END IF
 
-    IF visitor has a season pass:
-        Waive the day rate
+    IF pet was prescribed a new medication:
+        Set needs phone check-in to true
     END IF
 
-    Print the amount due
+    Print the days until follow-up
+
+    IF needs phone check-in:
+        Print "Schedule a phone check-in"
+    END IF
 END
 ```
 
@@ -248,24 +257,22 @@ else:
 
 ### Example Walkthrough Program
 
-Price a Pool Day Pass - v4
+Dose a Vet Medication
 
 #### Pseudocode
 
 ```plaintext
 BEGIN
-    IF session is open swim:
-        Charge the day rate
-    ELSE IF session is a lap lane:
-        Charge the day rate plus a lane fee
+    IF weight in pounds is 10 or less:
+        Set tablets per day to 1
+    ELSE IF weight is 25 or less:
+        Set tablets per day to 2
+    ELSE IF weight is 50 or less:
+        Set tablets per day to 3
     ELSE
-        Do not admit the visitor
+        Set tablets per day to 4
     END IF
 
-    IF visitor has a season pass:
-        Waive the day rate
-    END IF
-
-    Print the amount due
+    Print the tablets per day
 END
 ```
