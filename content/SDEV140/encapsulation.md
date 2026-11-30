@@ -58,7 +58,7 @@ class Person
 ## Pythonic Guidelines - Controlling Access
 
 <figure>
- <img src="https://miro.medium.com/v2/1*ls5qApmZPtUIV3Z_wll7Fw.png" alt="" style="width: 25%;height: auto;">
+ <img src="images/pep-8-logo.png" alt="" style="width: 25%;height: auto;">
 </figure>
 
 ~.focusContent.lookout

@@ -17,7 +17,7 @@ A **stack** is a LIFO (last in, first out) data structure.
 
 <figure>
     <span>
-        <img src="https://miro.medium.com/v2/resize:fit:640/1*lb-0r80YYhcnoVcQ3HY-1g.gif" style="">
+        <img src="images/stack-push-pop-animation.gif" style="">
     </span>
     <figcaption>
         <a href="https://medium.com/@todoroski97/data-structure-stack-17b80ed3bfa9">The Stack Data Structure</a>

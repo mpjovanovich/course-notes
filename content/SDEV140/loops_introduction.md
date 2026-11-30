@@ -6,7 +6,7 @@ course: SDEV140
 # Loops Introduction
 
 <figure>
- <img src="https://timmousk.com/wp-content/uploads/2022/03/2-6.jpg" alt="" style="width: 70%;height: auto;">
+ <img src="images/loop-copy-paste-meme.jpg" alt="" style="width: 70%;height: auto;">
 </figure>
 
 Loops are commonly used to:

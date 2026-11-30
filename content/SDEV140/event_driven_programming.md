@@ -12,7 +12,7 @@ The **producer-consumer pattern** is used when two parts of a system need to com
 They communicate via a **queue** or **buffer**:
 
 <figure>
- <img src="https://iximiuz.com/nodejs-writable-streams-distilled/kdpv.gif" alt="" style="width: 80%;height: auto;">
+ <img src="images/event-stream-animation.gif" alt="" style="width: 80%;height: auto;">
 </figure>
 
 - **Producer**: Generates data

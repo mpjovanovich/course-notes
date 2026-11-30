@@ -42,7 +42,7 @@ class Person:
 ### Pythonic Guidelines - Class Names
 
 <figure>
- <img src="https://miro.medium.com/v2/1*ls5qApmZPtUIV3Z_wll7Fw.png" alt="" style="width: 25%;height: auto;">
+ <img src="images/pep-8-logo.png" alt="" style="width: 25%;height: auto;">
 </figure>
 
 - Per [PEP 8 - Class Names](https://www.python.org/dev/peps/pep-0008/#class-names).
