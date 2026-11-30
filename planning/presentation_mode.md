@@ -21,8 +21,9 @@ Non-goals: slides, handouts, and new dependencies.
 ## Shared behavior
 
 - The default view is the normal scrolling page.
-- An icon button with hover text ("Present") enters presentation mode. It is
-  hidden on phone-sized screens. A keyboard shortcut for activation is TBD.
+- An icon button with hover text ("Present") enters presentation mode. It sits
+  in the bottom-right corner, styled like the control bar, and is hidden on
+  phone-sized screens. A keyboard shortcut for activation is TBD.
 - While presenting, a small, faded bar in the bottom-right corner replaces that
   button. It shows the presentation icon (hover text "Presentation mode"),
   previous and next buttons, a screen counter, and an exit button. It turns solid

@@ -54,7 +54,8 @@ a {
 body {
   @extend .bg-light;
   line-height: $line-height-base;
-  padding: 0 8px 40px 8px;
+  // The bottom space keeps the "Present" button off the last line.
+  padding: 0 8px $spacer * 3 8px;
 }
 
 .content-wrapper {
@@ -303,16 +304,36 @@ pre {
   margin-top: 0 !important;
 }
 
-.presentationButton {
+// Shared by the "Present" button and the control bar that replaces it.
+%presentationPill {
   position: fixed;
-  top: $spacer * 0.5;
+  bottom: $spacer * 0.5;
   right: $spacer * 0.5;
   z-index: 998;
-  padding: $spacer * 0.25 $spacer * 0.5;
-  opacity: 0.7;
+  font-size: $font-size-base * 0.6;
+  opacity: 0.5;
+  background: $white;
   border: 1px solid $gray-300;
+  border-radius: 2rem;
+  box-shadow: $box-shadow-sm;
 
-  &:hover,
+  &:hover {
+    opacity: 1;
+  }
+}
+
+.presentationButton {
+  @extend %presentationPill;
+  // Equals the bar's padding plus that of its buttons, so the heights match.
+  padding: $spacer * 0.25 $spacer * 0.625;
+  font-size: $font-size-base * 0.6;
+  border-radius: 2rem;
+
+  &:hover {
+    background: $white;
+    border-color: $gray-300;
+  }
+
   &:focus-visible {
     opacity: 1;
   }
@@ -326,24 +347,14 @@ pre {
 }
 
 .presentationBar {
-  position: fixed;
-  bottom: $spacer * 0.5;
-  right: $spacer * 0.5;
-  z-index: 998;
+  @extend %presentationPill;
   display: flex;
   align-items: center;
   gap: $spacer * 0.25;
   padding: $spacer * 0.125 $spacer * 0.25 $spacer * 0.125 $spacer * 0.5;
-  font-size: $font-size-base * 0.6;
-  opacity: 0.5;
   white-space: nowrap;
-  background: $white;
-  border: 1px solid $gray-300;
-  border-radius: 2rem;
-  box-shadow: $box-shadow-sm;
 
   // Not :focus-within, which would keep the bar solid after a mouse click.
-  &:hover,
   &:has(:focus-visible) {
     opacity: 1;
   }
