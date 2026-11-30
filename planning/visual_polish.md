@@ -57,10 +57,12 @@ of space above it.
 **Change:**
 
 - Show rank mainly through size and weight.
+- Headings use Arimo; body text and tables stay in Roboto.
 - H1: keep the solid teal bar (decided).
 - H2: regular weight, 1.3 times body size, on a full-width grey band, so section
   starts stand out while scrolling.
-- H3: bold, 1.2 times body size, with no rule.
+- H3: bold, 1.2 times body size, with a `3px` light grey rule above, except
+  directly after an H2.
 - H4–H6: bold at body size.
 - Space above: `2.5rem` for H2 and `1.5rem` for H3 and below.
 - Space below H2: `2rem`.
