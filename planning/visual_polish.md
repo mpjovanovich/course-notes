@@ -46,20 +46,22 @@ smaller text for studying, is a possible separate change.
 **Done when:** text lines stay within the limit on wide screens, wide content
 isn't squeezed, and headings, text, and blocks share a consistent left edge.
 
-## 2. Simplify heading styles
+## 2. Simplify heading styles (done)
 
-**Now:** H1 is a solid teal bar, H2 a grey band, and H3 has a thick top rule.
-Each has `5rem` of space above it (120px on wide screens), except where another
-rule removes it.
+**Before:** H2 had a grey band, H3 a thick top rule, and every heading had `5rem`
+of space above it.
 
 **Change:**
 
 - Show rank mainly through size and weight.
 - H1: keep the solid teal bar (decided).
-- H2: dark text with a thin rule underneath.
-- H3: dark text with no rule.
-- Reduce the space above headings to about `2.5rem` for H2 and `1.5rem` for H3.
-- Check H4 and H5, which only get the shared spacing.
+- H2: regular weight on a full-width pale teal band (12% teal), so section
+  starts stand out while scrolling. The left accent bar is reserved for callouts.
+- H3: bold, 1.2 times body size, with no rule.
+- H4–H6: bold at body size.
+- Space above: `2.5rem` for H2 and `1.5rem` for H3 and below.
+- Space below H2: `2rem`.
+- H2–H6 text lines up with the left edge of body paragraphs.
 
 **Done when:** the three levels are distinct at a glance, including in
 presentation mode where an H2 and H3 share a screen.
