@@ -59,7 +59,7 @@
       <h1 id="numeric-data-types">Numeric Data Types</h1>
       <figure>
         <img
-          src="https://imgs.xkcd.com/comics/large_number_formats.png"
+          src="images/xkcd-large-number-formats.png"
           alt=""
           style="width: 100%; height: auto"
         />
@@ -283,7 +283,7 @@
       <h2 id="implementation-details">Implementation Details</h2>
       <figure>
         <img
-          src="https://www.baseclass.io/newsletter/floating-point-numbers/layout.png"
+          src="images/ieee-754-single-precision-layout.png"
           alt=""
           style="width: 100%; height: auto"
         />
@@ -294,11 +294,11 @@
       </p>
       <ul>
         <li><strong>Sign Bit</strong>: 0 for positive, 1 for negative</li>
-        <li><strong>Mantissa</strong>: the base value</li>
         <li>
           <strong>Exponent</strong>: we will multiply the mantissa by 2 raised
           to the power of this exponent
         </li>
+        <li><strong>Mantissa</strong>: the base value</li>
       </ul>
       <div class="focusContent example">
         <p>
@@ -326,33 +326,33 @@
           <tbody>
             <tr>
               <td>0</td>
-              <td>00010</td>
-              <td>0101100000</td>
+              <td>00100</td>
+              <td>1011000000</td>
             </tr>
           </tbody>
         </table>
         <p>Picking apart the pieces:</p>
         <ul>
           <li>Sign: 0 (positive)</li>
-          <li>Exponent: 00010<sub>(2)</sub> = 2</li>
+          <li>Exponent: 00100<sub>2</sub> = 4</li>
           <li>
-            Mantissa: 1.1011000000<sub>(2)</sub>.
+            Mantissa: 1.1011000000<sub>2</sub>.
             <em>*We implicitly add a 1 to the front of the mantissa.</em>
           </li>
         </ul>
         <p>So we now have:</p>
         <ul>
-          <li>1.1011000000<sub>(2)</sub> x 2<sup> 2</sup></li>
+          <li>1.1011000000<sub>2</sub> x 2<sup>4</sup></li>
         </ul>
         <p>
-          Because we&#39;re in base 2 we can simply move the decimal point 2
+          Because we&#39;re in base 2 we can simply move the decimal point 4
           places to the right:
         </p>
         <ul>
-          <li>110.11000000<sub>(2)</sub></li>
+          <li>11011.000000<sub>2</sub></li>
           <li>
             Our starting number was the floating point representation of the
-            decimal number 6.75
+            decimal number 27
           </li>
         </ul>
         <p>
