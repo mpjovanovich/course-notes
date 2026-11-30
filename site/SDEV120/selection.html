@@ -231,7 +231,7 @@
         </ul>
       </div>
       <h3 id="example-walkthrough-program">Example Walkthrough Program</h3>
-      <p>Price a Pool Day Pass - v1</p>
+      <p>Schedule a Vet Follow-up - v1</p>
       <h4 id="pseudocode">Pseudocode</h4>
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
@@ -243,13 +243,13 @@
         "
         tabindex="0"
       ><code><span class="line"><span>BEGIN</span></span>
-<span class="line"><span>    Start with the adult day rate</span></span>
+<span class="line"><span>    Set days until follow-up to 365</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    IF visitor has a season pass:</span></span>
-<span class="line"><span>        Waive the day rate</span></span>
+<span class="line"><span>    IF temperature is above 102.5:</span></span>
+<span class="line"><span>        Set days until follow-up to 2</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    Print the amount due</span></span>
+<span class="line"><span>    Print the days until follow-up</span></span>
 <span class="line"><span>END</span></span></code></pre>
       <h2 id="dual-alternative">Dual Alternative</h2>
       <p>
@@ -285,7 +285,7 @@
         <p>Check if a number is even/odd.</p>
       </div>
       <h3 id="example-walkthrough-program-1">Example Walkthrough Program</h3>
-      <p>Price a Pool Day Pass - v2</p>
+      <p>Schedule a Vet Follow-up - v2</p>
       <h4 id="pseudocode-1">Pseudocode</h4>
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
@@ -297,19 +297,23 @@
         "
         tabindex="0"
       ><code><span class="line"><span>BEGIN</span></span>
-<span class="line"><span>    Start with the adult day rate</span></span>
+<span class="line"><span>    Set needs phone check-in to false</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    IF session is open swim:</span></span>
-<span class="line"><span>        Charge the day rate</span></span>
+<span class="line"><span>    IF temperature is above 102.5:</span></span>
+<span class="line"><span>        Set days until follow-up to 2</span></span>
 <span class="line"><span>    ELSE</span></span>
-<span class="line"><span>        Charge the day rate plus a lane fee</span></span>
+<span class="line"><span>        Set days until follow-up to 365</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    IF visitor has a season pass:</span></span>
-<span class="line"><span>        Waive the day rate</span></span>
+<span class="line"><span>    IF pet was prescribed a new medication:</span></span>
+<span class="line"><span>        Set needs phone check-in to true</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    Print the amount due</span></span>
+<span class="line"><span>    Print the days until follow-up</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    IF needs phone check-in:</span></span>
+<span class="line"><span>        Print "Schedule a phone check-in"</span></span>
+<span class="line"><span>    END IF</span></span>
 <span class="line"><span>END</span></span></code></pre>
       <h2 id="nested-decision-structures">Nested Decision Structures</h2>
       <p>
@@ -369,7 +373,7 @@
 <span class="line"><span>END</span></span></code></pre>
       </div>
       <h3 id="example-walkthrough-program-2">Example Walkthrough Program</h3>
-      <p>Price a Pool Day Pass - v3</p>
+      <p>Schedule a Vet Follow-up - v3</p>
       <h4 id="pseudocode-2">Pseudocode</h4>
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
@@ -381,26 +385,31 @@
         "
         tabindex="0"
       ><code><span class="line"><span>BEGIN</span></span>
-<span class="line"><span>    IF session is open swim:</span></span>
-<span class="line"><span>        IF visitor is a child:</span></span>
-<span class="line"><span>            Set the day rate to the child rate</span></span>
+<span class="line"><span>    Set needs phone check-in to false</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    IF pet had surgery:</span></span>
+<span class="line"><span>        IF incision is swollen:</span></span>
+<span class="line"><span>            Set days until follow-up to 1</span></span>
 <span class="line"><span>        ELSE</span></span>
-<span class="line"><span>            Set the day rate to the adult rate</span></span>
+<span class="line"><span>            Set days until follow-up to 10</span></span>
 <span class="line"><span>        END IF</span></span>
 <span class="line"><span>    ELSE</span></span>
-<span class="line"><span>        Set the day rate to the adult rate</span></span>
-<span class="line"><span>        Add a lane fee</span></span>
-<span class="line"><span></span></span>
-<span class="line"><span>        IF lane is reserved for the full hour:</span></span>
-<span class="line"><span>            Add a reservation fee</span></span>
+<span class="line"><span>        IF temperature is above 102.5:</span></span>
+<span class="line"><span>            Set days until follow-up to 2</span></span>
+<span class="line"><span>        ELSE</span></span>
+<span class="line"><span>            Set days until follow-up to 365</span></span>
 <span class="line"><span>        END IF</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    IF visitor has a season pass:</span></span>
-<span class="line"><span>        Waive the day rate</span></span>
+<span class="line"><span>    IF pet was prescribed a new medication:</span></span>
+<span class="line"><span>        Set needs phone check-in to true</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    Print the amount due</span></span>
+<span class="line"><span>    Print the days until follow-up</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    IF needs phone check-in:</span></span>
+<span class="line"><span>        Print "Schedule a phone check-in"</span></span>
+<span class="line"><span>    END IF</span></span>
 <span class="line"><span>END</span></span></code></pre>
       <h2 id="fallthrough-decisions">Fallthrough Decisions</h2>
       <p>
@@ -448,7 +457,7 @@
         <li>Simple calculator</li>
       </ul>
       <h3 id="example-walkthrough-program-3">Example Walkthrough Program</h3>
-      <p>Price a Pool Day Pass - v4</p>
+      <p>Dose a Vet Medication</p>
       <h4 id="pseudocode-3">Pseudocode</h4>
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
@@ -460,19 +469,17 @@
         "
         tabindex="0"
       ><code><span class="line"><span>BEGIN</span></span>
-<span class="line"><span>    IF session is open swim:</span></span>
-<span class="line"><span>        Charge the day rate</span></span>
-<span class="line"><span>    ELSE IF session is a lap lane:</span></span>
-<span class="line"><span>        Charge the day rate plus a lane fee</span></span>
+<span class="line"><span>    IF weight in pounds is 10 or less:</span></span>
+<span class="line"><span>        Set tablets per day to 1</span></span>
+<span class="line"><span>    ELSE IF weight is 25 or less:</span></span>
+<span class="line"><span>        Set tablets per day to 2</span></span>
+<span class="line"><span>    ELSE IF weight is 50 or less:</span></span>
+<span class="line"><span>        Set tablets per day to 3</span></span>
 <span class="line"><span>    ELSE</span></span>
-<span class="line"><span>        Do not admit the visitor</span></span>
+<span class="line"><span>        Set tablets per day to 4</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    IF visitor has a season pass:</span></span>
-<span class="line"><span>        Waive the day rate</span></span>
-<span class="line"><span>    END IF</span></span>
-<span class="line"><span></span></span>
-<span class="line"><span>    Print the amount due</span></span>
+<span class="line"><span>    Print the tablets per day</span></span>
 <span class="line"><span>END</span></span></code></pre>
     </div>
   </body>
