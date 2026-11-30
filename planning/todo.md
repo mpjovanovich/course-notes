@@ -43,5 +43,5 @@ Rationale: the site works well but looks unfinished.
 ## Smaller items
 
 - Add test coverage, including presentation mode.
-- `prettier` is imported by `src/parseUtility.ts` but not listed in
-  `package.json`.
+- `prettier` is imported by `src/parseUtility.ts` but not listed in `package.json`.
+- Explore the possibility of extracting the notes presentation compiler application to its own npm application. This would allow better isolation of functionality and test coverage, and keep this repo focused on notes.

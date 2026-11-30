@@ -1,6 +1,6 @@
 # Visual Polish
 
-Status: draft. Values below are starting points to try, not decisions.
+Status: Done
 
 ## Goal
 
@@ -104,13 +104,13 @@ icon and title tell them apart.
 **Change:** a light tinted background, a left accent bar, and a colored title
 with the existing icon.
 
-| Type      | Class      | Color (decided) |
-| --------- | ---------- | --------------- |
-| Demo      | `.demo`    | Purple          |
-| Example   | `.example` | Teal            |
-| Exercise  | `.exercise`| Green           |
-| Look Out! | `.lookout` | Amber           |
-| Side Note | `.note`    | Grey            |
+| Type      | Class       | Color (decided) |
+| --------- | ----------- | --------------- |
+| Demo      | `.demo`     | Purple          |
+| Example   | `.example`  | Teal            |
+| Exercise  | `.exercise` | Green           |
+| Look Out! | `.lookout`  | Amber           |
+| Side Note | `.note`     | Grey            |
 
 - Keep the icon and title, so type never depends on color alone.
 - Text and titles need a contrast ratio of at least 4.5:1.
@@ -137,13 +137,13 @@ by color. It turns solid and thicker on hover and keyboard focus.
 
 ## Suggested order
 
-| Order | Item          | Why                                      |
-| ----- | ------------- | ---------------------------------------- |
-| 1     | Links         | Smallest change                          |
-| 2     | Headings      | Most visible                             |
-| 3     | Column width  | Skipped                                  |
-| 4     | Tables        | Uses the current column width            |
-| 5     | Focus boxes   | Skipped                                  |
+| Order | Item         | Why                           |
+| ----- | ------------ | ----------------------------- |
+| 1     | Links        | Smallest change               |
+| 2     | Headings     | Most visible                  |
+| 3     | Column width | Skipped                       |
+| 4     | Tables       | Uses the current column width |
+| 5     | Focus boxes  | Skipped                       |
 
 Each is a separate change, checked and committed before the next.
 
