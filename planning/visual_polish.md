@@ -28,7 +28,10 @@ it.
 
 The comment on `$font-size-base` says 18px, which is out of date.
 
-## 1. Narrow the reading column
+## 1. Narrow the reading column (skipped)
+
+**Skipped:** a narrower column conflicts with the presentational nature of the
+notes. The details below are kept for reference.
 
 **Now:** the column grows to 1320px. On wide screens a line of body text holds
 roughly 85–90 characters. Common guidance is about 45–80.
@@ -66,20 +69,21 @@ of space above it.
 **Done when:** the three levels are distinct at a glance, including in
 presentation mode where an H2 and H3 share a screen.
 
-## 3. Tighten table and caption sizing
+## 3. Tighten table and caption sizing (done)
 
-**Now:** table cells and captions are larger than body text. Cells have `3rem`
-side padding (72px on wide screens), and tables have `2.5rem` margins.
+**Before:** table cells and captions were larger than body text, cells had `3rem`
+side padding, and many tables spilled past their container.
 
 **Change:**
 
-- Table cells and headers: body size or slightly smaller.
-- Cell padding: about `0.5rem` by `1rem`.
-- Table margins: about `1.5rem`, aligned with the text.
+- Table cells and headers: body size, with tighter line spacing.
+- Cell padding: `0.5rem` by `1rem`. `mathTable` keeps its own padding, with a
+  smaller minimum column width.
+- Table margins: `1.5rem`, with the left edge aligned with the text. Inside focus
+  boxes there is no side margin.
+- A table that can't fit even after wrapping scrolls sideways, at any width.
 - Captions: slightly smaller than body text.
-- Let wide tables scroll sideways on narrow screens instead of stretching the
-  page.
-- Remove the duplicated `img` rule while editing nearby styles.
+- Removed the duplicated `img` rule.
 
 **Check:** the table variations (`hideHeaderRow`, `firstColLabels`,
 `lastColResult`, `lastRowResult`, `mathTable`) still look right.
@@ -132,8 +136,8 @@ by color. It turns solid and thicker on hover and keyboard focus.
 | ----- | ------------- | ---------------------------------------- |
 | 1     | Links         | Smallest change                          |
 | 2     | Headings      | Most visible                             |
-| 3     | Column width  | Sets the space everything else fits into |
-| 4     | Tables        | Depends on the column width              |
+| 3     | Column width  | Skipped                                  |
+| 4     | Tables        | Uses the current column width            |
 | 5     | Focus boxes   | Largest design choice                    |
 
 Each is a separate change, checked and committed before the next.

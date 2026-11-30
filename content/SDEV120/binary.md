@@ -87,7 +87,7 @@ To convert a decimal number to binary, we follow an algorithm:
 
 **Example 1**
 
-Convert the decimal number to binary: 12<sub>(10)</sub>
+Convert the decimal number to binary: 12<sub>10</sub>
 
 | Division | Quotient | Remainder | Binary Digit |
 | :------: | :------: | :-------: | :----------: |
@@ -114,7 +114,7 @@ Convert the decimal number to binary: 21<sub>10</sub>
 |  2 / 2   |    1     |     0     |      0       |
 |  1 / 2   |    0     |     1     |      1       |
 
-Answer: **_10101<sub>2</sub>_**)
+Answer: **_10101<sub>2</sub>_**
 
 /~
 

@@ -17,10 +17,11 @@ $code-font-size: $font-size-base;
 $code-font-family: Consolas, "Liberation Mono", "Courier New", monospace;
 
 // Tables
-$table-cell-padding-y: 1rem;
-$table-cell-padding-x: 3rem;
-$table-margin-y: 2.5rem;
-$table-margin-x: 2.5rem;
+$table-cell-padding-y: 0.5rem;
+$table-cell-padding-x: 1rem;
+$table-margin-y: 1.5rem;
+// Matches the body text margin, so left edges line up.
+$table-margin-x: 1.25rem;
 
 // Custom variables
 $header-height: 3.5rem;
@@ -77,13 +78,7 @@ figure {
 
 figcaption {
   font-style: italic;
-  font-size: $font-size-base * 1.2;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
+  font-size: $font-size-base * 0.9;
 }
 
 li {
@@ -173,9 +168,15 @@ p {
 table {
   @extend .table;
   font-size: $font-size-base;
-  line-height: $line-height-base;
+  // Tighter than body text, so wrapped cells stay compact.
+  line-height: 1.4;
   margin: $table-margin-y $table-margin-x;
-  width: auto;
+  // Columns wrap to fit; a table that still can't fit scrolls sideways instead
+  // of spilling out of its container. Scrolling requires a block box.
+  display: block;
+  width: fit-content;
+  max-width: calc(100% - #{$table-margin-x * 2});
+  overflow-x: auto;
 
   th,
   td {
@@ -184,13 +185,11 @@ table {
   }
 
   th {
-    font-size: $font-size-base * 1.1;
     font-weight: $font-weight-bold;
     background-color: $secondary;
   }
 
   td {
-    font-size: $font-size-base * 1.2;
     background-color: $gray-100;
     min-width: $spacer * 5;
   }
@@ -222,6 +221,13 @@ pre {
   margin: 0 -20px;
 }
 
+// Focus boxes already pad their contents.
+.focusContent > table {
+  margin-left: 0;
+  margin-right: 0;
+  max-width: 100%;
+}
+
 // Custom table variations
 .hideHeaderRow thead {
   display: none;
@@ -250,6 +256,11 @@ pre {
     letter-spacing: 0.05em;
     padding: 0.5em;
     white-space: nowrap;
+  }
+
+  // Many narrow columns, such as one per bit, need to fit side by side.
+  td {
+    min-width: $spacer * 3;
   }
 }
 
