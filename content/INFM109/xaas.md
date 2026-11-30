@@ -15,7 +15,7 @@ The cloud is a model for delivering computing services over the Internet.
 
 <figure>
     <span>
-        <img src="https://www.hpe.com/content/dam/hpe/shared-publishing/images-norend/screenshots/Cloud-computing-infographic-4-3.jpg" style="width: 100%;height: auto;">
+        <img src="images/cloud-computing-infographic.avif" style="width: 100%;height: auto;">
     </span>
 </figure>
 
@@ -70,7 +70,7 @@ Who uses SaaS?
 
 <figure>
     <span>
-        <img src="https://valto.co.uk/wp-content/uploads/2022/10/office-365-apps.jpg" style="width: 80%;height: auto;">
+        <img src="images/office-365-apps.png" style="width: 80%;height: auto;">
     </span>
 </figure>
 

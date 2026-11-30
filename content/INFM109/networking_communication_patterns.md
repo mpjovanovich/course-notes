@@ -41,7 +41,7 @@ course: INFM109
 
 <figure>
     <span>
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/1200px-Client-server-model.svg.png" style="width: 80%;height: auto;">
+        <img src="images/client-server-model.png" style="width: 80%;height: auto;">
     </span>
 </figure>
 
@@ -83,7 +83,7 @@ Assuming the server has some data that the client needs, there are four main pat
 
 <figure>
     <span>
-        <img src="https://www.wikihow.com/images/thumb/6/61/Refresh-a-Page-Step-2-Version-2.jpg/v4-460px-Refresh-a-Page-Step-2-Version-2.jpg" style="width: 100%;height: auto;">
+        <img src="images/browser-refresh-button.jpg" style="width: 100%;height: auto;">
     </span>
 </figure>
 

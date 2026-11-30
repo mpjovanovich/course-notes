@@ -75,7 +75,7 @@ Cloud computing can take many forms.
 <div style="display: flex; align-items: center; gap: 20px; flex-wrap: nowrap; width: 80%;">
     <img src="images/icloud-logo.png" alt="iCloud logo" style="flex: 1; height: auto; max-height: 80px; object-fit: contain;">
     <img src="images/onedrive-logo.png" alt="OneDrive logo" style="flex: 1; height: auto; max-height: 80px; object-fit: contain;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Google_Drive_icon_%282020%29.svg/1200px-Google_Drive_icon_%282020%29.svg.png" style="flex: 1; height: auto; max-height: 80px; object-fit: contain;">
+    <img src="images/google-drive-icon.png" style="flex: 1; height: auto; max-height: 80px; object-fit: contain;">
 </div>
 
 You've probably used cloud computing in your daily life:

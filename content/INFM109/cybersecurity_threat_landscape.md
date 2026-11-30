@@ -33,7 +33,7 @@ Key characteristics:
 
 <figure>
     <span>
-        <img src="https://www.sangfor.com/sites/default/files/inline-images/colonial-restart-supply-updated-diagram_0.jpg" style="width: 100%;height: auto;">
+        <img src="images/colonial-pipeline-restart-map.avif" style="width: 100%;height: auto;">
     </span>
 </figure>
 

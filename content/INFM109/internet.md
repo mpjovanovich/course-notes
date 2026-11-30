@@ -39,7 +39,7 @@ We will use the URL diagram below as a reference point for the rest of this sect
 
 <figure>
     <span>
-        <img src="https://strategylab.ca/wp-content/uploads/2023/06/Parts-of-a-URL.jpg" style="width: 100%;height: auto;">
+        <img src="images/parts-of-a-URL.jpg" style="width: 100%;height: auto;">
     </span>
 </figure>
 

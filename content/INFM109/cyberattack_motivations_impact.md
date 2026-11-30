@@ -11,7 +11,7 @@ course: I   NFM109
 
 <figure>
     <span>
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Anonymous_emblem.svg/1200px-Anonymous_emblem.svg.png" style="width: 80%;height: auto;">
+        <img src="images/anonymous-emblem.png" style="width: 80%;height: auto;">
     </span>
 </figure>
 
