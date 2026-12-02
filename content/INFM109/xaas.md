@@ -9,6 +9,14 @@ course: INFM109
 
 We will look at a few examples of XaaS in this module.
 
+<figure>
+  <img
+    src="images/on-premises-vs-iaas-paas-saas-responsibilities.jpg"
+    alt="Comparison of On-Premises, IaaS, PaaS, and SaaS showing which layers (applications, data, runtime, middleware, O/S, virtualization, servers, storage, networking) you manage versus the provider manages"
+    style="width: 100%;height: auto;"
+  />
+</figure>
+
 ## The Cloud
 
 The cloud is a model for delivering computing services over the Internet.
