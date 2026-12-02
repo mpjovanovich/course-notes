@@ -49,9 +49,7 @@
                 <a href="#single-alternative">Single Alternative</a>
                 <ul>
                   <li>
-                    <a href="#python-if-statement"
-                      >Python <code>if</code> Statement</a
-                    >
+                    <a href="#python-if-statement">Python `if` Statement</a>
                   </li>
                   <li>
                     <a href="#example-walkthrough-program"
@@ -65,7 +63,7 @@
                 <ul>
                   <li>
                     <a href="#python-if-else-statement"
-                      >Python <code>if, else</code> Statement</a
+                      >Python `if, else` Statement</a
                     >
                   </li>
                   <li>
@@ -82,7 +80,7 @@
                 <ul>
                   <li>
                     <a href="#python-nested-if-statement"
-                      >Python Nested <code>if</code> Statement</a
+                      >Python Nested `if` Statement</a
                     >
                   </li>
                 </ul>
@@ -102,7 +100,7 @@
                 <ul>
                   <li>
                     <a href="#python-if-elif-else-statement"
-                      >Python <code>if, elif, else</code> Statement</a
+                      >Python `if, elif, else` Statement</a
                     >
                   </li>
                   <li>
@@ -181,6 +179,7 @@
         </p>
         <p>Be careful to use <code>==</code> when comparing!</p>
       </div>
+
       <h2 id="single-alternative">Single Alternative</h2>
       <p>
         A <strong>single alternative decision structure</strong> yields control
@@ -192,7 +191,7 @@
           alt="Single Alternative Decision"
         />
       </p>
-      <h3 id="python-if-statement">Python <code>if</code> Statement</h3>
+      <h3 id="python-if-statement">Python `if` Statement</h3>
       <p>
         Anything inside the code block (indented at the if’s level) will be
         evaluated only if the “if” expression evaluates to true.
@@ -220,6 +219,7 @@
           shortly.)
         </p>
       </div>
+
       <div class="focusContent demo">
         <p><strong>Order processing logic</strong></p>
         <p>Write a program given the following logic:</p>
@@ -230,6 +230,7 @@
           <li>If rush order, ship date = 1 days from order date</li>
         </ul>
       </div>
+
       <h3 id="example-walkthrough-program">Example Walkthrough Program</h3>
       <p>Schedule a Vet Follow-up - v1</p>
       <h4 id="pseudocode">Pseudocode</h4>
@@ -243,13 +244,13 @@
         "
         tabindex="0"
       ><code><span class="line"><span>BEGIN</span></span>
-<span class="line"><span>    Set days until follow-up to 365</span></span>
+<span class="line"><span>    SET follow_up_days to 365</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    IF temperature is above 102.5:</span></span>
-<span class="line"><span>        Set days until follow-up to 2</span></span>
+<span class="line"><span>    IF temperature > 102.5:</span></span>
+<span class="line"><span>        Set follow_up_days to 2</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    Print the days until follow-up</span></span>
+<span class="line"><span>    PRINT follow_up_days</span></span>
 <span class="line"><span>END</span></span></code></pre>
       <h2 id="dual-alternative">Dual Alternative</h2>
       <p>
@@ -263,9 +264,7 @@
           alt="Dual Alternative Decision"
         />
       </p>
-      <h3 id="python-if-else-statement">
-        Python <code>if, else</code> Statement
-      </h3>
+      <h3 id="python-if-else-statement">Python `if, else` Statement</h3>
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
         style="
@@ -284,6 +283,7 @@
         <p><strong>Check if even or odd</strong></p>
         <p>Check if a number is even/odd.</p>
       </div>
+
       <h3 id="example-walkthrough-program-1">Example Walkthrough Program</h3>
       <p>Schedule a Vet Follow-up - v2</p>
       <h4 id="pseudocode-1">Pseudocode</h4>
@@ -297,22 +297,22 @@
         "
         tabindex="0"
       ><code><span class="line"><span>BEGIN</span></span>
-<span class="line"><span>    Set needs phone check-in to false</span></span>
+<span class="line"><span>    SET needs_phone_check to false</span></span>
 <span class="line"><span></span></span>
 <span class="line"><span>    IF temperature is above 102.5:</span></span>
-<span class="line"><span>        Set days until follow-up to 2</span></span>
+<span class="line"><span>        SET follow_up_days to 2</span></span>
 <span class="line"><span>    ELSE</span></span>
-<span class="line"><span>        Set days until follow-up to 365</span></span>
+<span class="line"><span>        SET follow_up_days to 365</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
 <span class="line"><span>    IF pet was prescribed a new medication:</span></span>
-<span class="line"><span>        Set needs phone check-in to true</span></span>
+<span class="line"><span>        SET needs_phone_check to true</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    Print the days until follow-up</span></span>
+<span class="line"><span>    PRINT "Follow up in: " + follow_up_days</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    IF needs phone check-in:</span></span>
-<span class="line"><span>        Print "Schedule a phone check-in"</span></span>
+<span class="line"><span>    IF needs_phone_check:</span></span>
+<span class="line"><span>        PRINT "Schedule a phone check-in"</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span>END</span></span></code></pre>
       <h2 id="nested-decision-structures">Nested Decision Structures</h2>
@@ -320,9 +320,7 @@
         We can put decision structures into the flow of execution from another
         decision. These are called nested decisions.
       </p>
-      <h3 id="python-nested-if-statement">
-        Python Nested <code>if</code> Statement
-      </h3>
+      <h3 id="python-nested-if-statement">Python Nested `if` Statement</h3>
       <p>
         We can nest <code>if</code> statements inside other
         <code>if</code> statements.
@@ -372,6 +370,7 @@
 <span class="line"><span>        Wear sandals</span></span>
 <span class="line"><span>END</span></span></code></pre>
       </div>
+
       <h3 id="example-walkthrough-program-2">Example Walkthrough Program</h3>
       <p>Schedule a Vet Follow-up - v3</p>
       <h4 id="pseudocode-2">Pseudocode</h4>
@@ -385,30 +384,30 @@
         "
         tabindex="0"
       ><code><span class="line"><span>BEGIN</span></span>
-<span class="line"><span>    Set needs phone check-in to false</span></span>
+<span class="line"><span>    Set needs_phone_check to false</span></span>
 <span class="line"><span></span></span>
 <span class="line"><span>    IF pet had surgery:</span></span>
 <span class="line"><span>        IF incision is swollen:</span></span>
-<span class="line"><span>            Set days until follow-up to 1</span></span>
+<span class="line"><span>            SET follow_up_days to 1</span></span>
 <span class="line"><span>        ELSE</span></span>
-<span class="line"><span>            Set days until follow-up to 10</span></span>
+<span class="line"><span>            SET follow_up_days to 10</span></span>
 <span class="line"><span>        END IF</span></span>
 <span class="line"><span>    ELSE</span></span>
 <span class="line"><span>        IF temperature is above 102.5:</span></span>
-<span class="line"><span>            Set days until follow-up to 2</span></span>
+<span class="line"><span>            SET follow_up_days to 2</span></span>
 <span class="line"><span>        ELSE</span></span>
-<span class="line"><span>            Set days until follow-up to 365</span></span>
+<span class="line"><span>            SET follow_up_days to 365</span></span>
 <span class="line"><span>        END IF</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
 <span class="line"><span>    IF pet was prescribed a new medication:</span></span>
-<span class="line"><span>        Set needs phone check-in to true</span></span>
+<span class="line"><span>        SET needs_phone_check to true</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    Print the days until follow-up</span></span>
+<span class="line"><span>    PRINT "Follow up in: " + follow_up_days</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    IF needs phone check-in:</span></span>
-<span class="line"><span>        Print "Schedule a phone check-in"</span></span>
+<span class="line"><span>    IF needs_phone_check:</span></span>
+<span class="line"><span>        PRINT "Schedule a phone check-in"</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span>END</span></span></code></pre>
       <h2 id="fallthrough-decisions">Fallthrough Decisions</h2>
@@ -428,8 +427,9 @@
           <code>if</code> statements?
         </p>
       </div>
+
       <h3 id="python-if-elif-else-statement">
-        Python <code>if, elif, else</code> Statement
+        Python `if, elif, else` Statement
       </h3>
       <pre
         class="shiki shiki-themes one-light one-dark-pro"
@@ -470,16 +470,16 @@
         tabindex="0"
       ><code><span class="line"><span>BEGIN</span></span>
 <span class="line"><span>    IF weight in pounds is 10 or less:</span></span>
-<span class="line"><span>        Set tablets per day to 1</span></span>
+<span class="line"><span>        SET tablets_per_day to 1</span></span>
 <span class="line"><span>    ELSE IF weight is 25 or less:</span></span>
-<span class="line"><span>        Set tablets per day to 2</span></span>
+<span class="line"><span>        SET tablets_per_day to 2</span></span>
 <span class="line"><span>    ELSE IF weight is 50 or less:</span></span>
-<span class="line"><span>        Set tablets per day to 3</span></span>
+<span class="line"><span>        SET tablets_per_day to 3</span></span>
 <span class="line"><span>    ELSE</span></span>
-<span class="line"><span>        Set tablets per day to 4</span></span>
+<span class="line"><span>        SET tablets_per_day to 4</span></span>
 <span class="line"><span>    END IF</span></span>
 <span class="line"><span></span></span>
-<span class="line"><span>    Print the tablets per day</span></span>
+<span class="line"><span>    PRINT "Tablets per day: " + tablets_per_day</span></span>
 <span class="line"><span>END</span></span></code></pre>
     </div>
   </body>
