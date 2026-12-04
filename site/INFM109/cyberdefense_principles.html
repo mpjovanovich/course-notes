@@ -145,6 +145,21 @@
       <h3 id="what-does-shift-left-look-like-for-different-it-professions">
         What does &quot;shift left&quot; look like for different IT professions?
       </h3>
+      <p><strong>System administrators</strong>:</p>
+      <ul>
+        <li>Design security into system architecture</li>
+        <li>Implement security controls during initial setup</li>
+        <li>Plan for security monitoring from day one</li>
+      </ul>
+      <p><strong>Business analysts</strong>:</p>
+      <ul>
+        <li>
+          Communicate with the teams building software to ensure that security
+          best practices are understood.
+        </li>
+        <li>Include security requirements in initial project specifications</li>
+        <li>Consider security implications during business process design</li>
+      </ul>
       <p><strong>Software developers</strong>:</p>
       <ul>
         <li>
@@ -177,39 +192,12 @@
         </p>
         <p>*Note: Only instructor can see this - has to be logged in.</p>
       </div>
-      <p><strong>System administrators</strong>:</p>
-      <ul>
-        <li>Design security into system architecture</li>
-        <li>Implement security controls during initial setup</li>
-        <li>Plan for security monitoring from day one</li>
-      </ul>
-      <p><strong>Business analysts</strong>:</p>
-      <ul>
-        <li>
-          Communicate with the teams building software to ensure that security
-          best practices are understood.
-        </li>
-        <li>Include security requirements in initial project specifications</li>
-        <li>Consider security implications during business process design</li>
-      </ul>
       <h2 id="secure-by-default">Secure by Default</h2>
       <p>
         <strong>Secure by default</strong> = A system should be safe in its
         starting configuration. Extra access is turned on deliberately, not
         turned off as an afterthought.
       </p>
-      <ul>
-        <li>
-          e.g. A router with a unique printed password vs.
-          &quot;admin/admin&quot; on every device
-        </li>
-      </ul>
-      <p>Three principles, in priority order:</p>
-      <ol>
-        <li>Least privilege</li>
-        <li>Minimize the attack surface</li>
-        <li>Limit the blast radius</li>
-      </ol>
       <h3 id="1-principle-of-least-privilege">
         1. Principle of Least Privilege
       </h3>
@@ -218,21 +206,48 @@
         be given only the minimum levels of access needed to perform their job
         functions.
       </p>
-      <p>Examples:</p>
       <ul>
         <li>
-          <em>Role Based Access Control (RBAC)</em>: e.g. student, instructor,
-          admin roles
+          <em>Use Role Based Access Control (RBAC)</em>:
+          <ul>
+            <li>
+              Grant access and permissions to groups of users based on their
+              role.
+            </li>
+          </ul>
         </li>
         <li>
-          UI should not make visible functionality that users of a particular
-          role don&#39;t need to see.
+          <em>Hide protected content</em>:
+          <ul>
+            <li>
+              Don&#39;t show buttons or links to inaccessible functionality in
+              UI
+            </li>
+            <li>
+              URLs should show as &quot;not found&quot; to unauthenticated
+              users, or reroute to login page.
+            </li>
+          </ul>
         </li>
         <li>
-          <em>Protected pages</em> should show as &quot;not found&quot; to
-          unauthenticated users, or reroute to login page.
+          <em>Restrict data access and modification</em>:
+          <ul>
+            <li>
+              Applications themselves have permissions on them, just like users.
+              <ul>
+                <li>
+                  Don&#39;t give an application elevated permissions to modify
+                  data in a file or database (never give &quot;admin&quot;
+                  permissions!)
+                </li>
+                <li>
+                  Don&#39;t let &quot;Application A&quot; modify data in
+                  &quot;Application B&#39;s&quot; file or database.
+                </li>
+              </ul>
+            </li>
+          </ul>
         </li>
-        <li>Database admin vs read/write vs readonly user</li>
       </ul>
       <h3 id="least-privilege-in-practice-file-permissions">
         Least Privilege in Practice: File Permissions

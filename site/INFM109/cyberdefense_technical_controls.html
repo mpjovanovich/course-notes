@@ -45,7 +45,6 @@
               </li>
               <li><a href="#hashing">Hashing</a></li>
               <li><a href="#encryption">Encryption</a></li>
-              <li><a href="#signed-tokens">Signed Tokens</a></li>
               <li>
                 <a href="#authentication">Authentication</a>
                 <ul>
@@ -110,13 +109,6 @@
         <li>Digital signatures</li>
         <li>Detecting unauthorized changes to data</li>
       </ul>
-      <div class="focusContent note">
-        <p>
-          Recall the Have I Been Pwned password checker. It never sends your
-          password over the Internet - only the first few characters of its
-          hash.
-        </p>
-      </div>
       <div class="focusContent demo">
         <p><strong>Hashing Demonstration</strong></p>
         <pre
@@ -140,9 +132,13 @@
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">cp</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1.txt</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1_copy.txt</span></span>
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">md5sum</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1.txt</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1_copy.txt</span></span></code></pre>
         <p>
-          <strong>Key takeaway</strong>: Even tiny changes in data produce
+          <strong>Key takeaways</strong>: Even tiny changes in data produce
           completely different hashes, making it easy to detect if data has been
           modified.
+        </p>
+        <p>
+          Hashing is a one-way function: you can&#39;t get the original data
+          back from the hash.
         </p>
         <p>
           *MD5 is fine for a demo, but too weak for storing passwords. Real
@@ -201,116 +197,79 @@
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">gpg</span><span style="color:#986801;--shiki-dark:#D19A66"> -o</span><span style="color:#50A14F;--shiki-dark:#98C379"> confidential.txt</span><span style="color:#986801;--shiki-dark:#D19A66"> -d</span><span style="color:#50A14F;--shiki-dark:#98C379"> confidential.txt.gpg</span></span>
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">cat</span><span style="color:#50A14F;--shiki-dark:#98C379"> confidential.txt</span></span></code></pre>
         <p>
-          <strong>Key takeaway</strong>: Encryption makes data unreadable
-          without the proper key, but it&#39;s reversible.
+          <strong>Key takeaway</strong>: Encryption is reversible to those who
+          know the secret key for the encryption algorithm.
         </p>
-      </div>
-      <h2 id="signed-tokens">Signed Tokens</h2>
-      <p>
-        A <strong>signed token</strong> is a small piece of data the server
-        gives the browser after login (e.g.
-        <code>&quot;admin&quot;: false</code>). It is
-        <strong>not hidden</strong> - anyone can read it. It is
-        <strong>tamper-evident</strong> - nobody can change it without getting
-        caught.
-      </p>
-      <p>How? It&#39;s just hashing with a secret ingredient:</p>
-      <ol>
-        <li>
-          The server hashes the token
-          <strong>plus a secret only it knows</strong>. The result is the
-          <strong>signature</strong>.
-        </li>
-        <li>
-          The browser sends the token and signature back with every request.
-        </li>
-        <li>
-          The server re-does the hash. If it doesn&#39;t match the signature,
-          the token was changed and is rejected.
-        </li>
-      </ol>
-      <div class="focusContent demo">
-        <figure>
-          <img src="images/jwt_verified.png" alt="JWT with a valid signature" />
-          <figcaption>The original token: "Signature Verified"</figcaption>
-        </figure>
-        <figure>
-          <img
-            src="images/jwt_tampered.png"
-            alt="JWT with an invalid signature"
-          />
-          <figcaption>
-            The same token with "admin" changed to true: "Invalid Signature"
-          </figcaption>
-        </figure>
-        <!--
-
-Optional live demo on jwt.io:
-1. Encoder tab: payload {"id": "123", "name": "Awesome User", "admin": false}
-2. Decoder tab: paste the generated token -> "Signature Verified"
-3. Decoder tab: paste the tampered token below (admin = true) -> "Invalid Signature"
-
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEyMyIsIm5hbWUiOiJBd2Vzb21lIFVzZXIiLCJhZG1pbiI6dHJ1ZX0._tStqR0CWzn2KzGKA-NGyJGIN92dasCzQoarfR4mEnE
-
--->
-        <p><strong>Key takeaway</strong>:</p>
+        <h2 id="authentication">Authentication</h2>
+        <h3 id="multi-factor-authentication-mfa">
+          Multi-Factor Authentication (MFA)
+        </h3>
         <p>
-          Think of a tamper-evident seal on a medicine bottle. You can read the
-          label, but if anyone opens the bottle, the broken seal shows it. An
-          attacker can change <code>&quot;admin&quot;: false</code> to
-          <code>true</code> and even hash it again, but without the server&#39;s
-          secret they can&#39;t produce a signature that matches.
+          <strong>Multi-factor authentication</strong> = Requiring two or more
+          types of proof to log in:
         </p>
+        <ul>
+          <li>Something you know (password)</li>
+          <li>Something you have (phone, security key)</li>
+          <li>Something you are (fingerprint, face)</li>
+        </ul>
+        <p>With MFA, a stolen password alone is no longer enough.</p>
+        <h3 id="password-managers">Password Managers</h3>
+        <p>
+          Available for free from many vendors, and also built into many
+          operating systems.
+        </p>
+        <p>
+          Third party vendors (LastPass, Dashlane, 1Password, etc.) have the
+          advantage of being available on many devices via apps and browser
+          extensions.
+        </p>
+        <ul>
+          <li>Only one master password to remember</li>
+          <li>
+            Provide easy way to generate and store a unique, strong password for
+            every account
+          </li>
+          <li>
+            One breached site doesn&#39;t unlock your other accounts (<em
+              >credential stuffing</em
+            >)
+          </li>
+        </ul>
+        <h2 id="backups">Backups</h2>
+        <p>
+          Backups are the main defense against ransomware and disaster recovery.
+        </p>
+        <p><strong>3-2-1 rule</strong>:</p>
+        <ul>
+          <li><strong>3</strong> copies of the data</li>
+          <li><strong>2</strong> different types of storage</li>
+          <li>
+            <strong>1</strong> copy offsite or offline - out of reach of
+            ransomware on the network
+          </li>
+        </ul>
+        <div class="focusContent lookout">
+          <p><strong>Time to Recover</strong>:</p>
+          <p>
+            Regularly ask yourself: &quot;If my computer crashed right
+            now:&quot;
+          </p>
+          <ul>
+            <li>How long would it take to get back up and running?</li>
+            <li>How much data would I lose?</li>
+          </ul>
+          <p>
+            You should be able to bring up a new computer and have it
+            functioning the same as your old one within an afternoon.
+          </p>
+          <p>
+            This same principle applies to your company&#39;s IT system, and the
+            technology that you&#39;ll be working with.
+          </p>
+          <p>~/</p>
+        </div>
       </div>
-      <h2 id="authentication">Authentication</h2>
-      <h3 id="multi-factor-authentication-mfa">
-        Multi-Factor Authentication (MFA)
-      </h3>
-      <p>
-        <strong>Multi-factor authentication</strong> = Requiring two or more
-        types of proof to log in:
-      </p>
-      <ul>
-        <li>Something you know (password)</li>
-        <li>Something you have (phone, security key)</li>
-        <li>Something you are (fingerprint, face)</li>
-      </ul>
-      <p>A stolen password alone is no longer enough.</p>
-      <ul>
-        <li>
-          Authenticator apps and security keys are stronger than SMS codes,
-          which can be stolen by <em>SIM swapping</em> (tricking a phone carrier
-          into moving your number to the attacker&#39;s phone).
-        </li>
-      </ul>
-      <h3 id="password-managers">Password Managers</h3>
-      <ul>
-        <li>Generate and store a unique, strong password for every account</li>
-        <li>
-          One breached site doesn&#39;t unlock your other accounts (<em
-            >credential stuffing</em
-          >)
-        </li>
-        <li>Only one master password to remember</li>
-      </ul>
-      <h2 id="backups">Backups</h2>
-      <p>
-        Backups are the main defense against ransomware: if data can be
-        restored, there&#39;s no reason to pay the ransom.
-      </p>
-      <p><strong>3-2-1 rule</strong>:</p>
-      <ul>
-        <li><strong>3</strong> copies of the data</li>
-        <li><strong>2</strong> different types of storage</li>
-        <li>
-          <strong>1</strong> copy offsite or offline - out of reach of
-          ransomware on the network
-        </li>
-      </ul>
-      <p>
-        Backups are only useful if restoring them works. Test restores
-        regularly.
-      </p>
     </div>
   </body>
 </html>
