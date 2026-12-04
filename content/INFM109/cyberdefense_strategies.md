@@ -390,6 +390,8 @@ The [**Cybersecurity and Infrastructure Security Agency (CISA)**](https://www.ci
 
 ~.focusContent.exercise
 
+_This exercise is due in class. We will do it together._
+
 **Check-in: CISA Analysis**
 
 <figure>
@@ -458,6 +460,58 @@ Answer key
 3. **Contain**: Stop the spread - e.g. disconnect infected machines, disable compromised accounts
 4. **Recover**: Remove the threat, restore from backups, return to normal operations
 5. **Learn**: Review what happened and fix the gap that allowed it
+
+## Matching Attacks to Defenses
+
+~.focusContent.exercise
+
+**Check-in: Attacks and Defenses**
+
+_This exercise is due in class, prior to leaving._ You will do this on your own, but feel free to ask questions - if you don't know then other probably have questions as well.
+
+Match each attack to the defense that best stops it. Each letter is used once.
+
+**Attacks**
+
+1. Ransomware encrypts every file on a company's file server.
+2. An attacker on public coffee shop Wi-Fi reads the traffic between users and the websites they visit.
+3. An employee enters their password on a fake login page, and the attacker now has the correct password.
+4. A password leaked in one site's data breach is tried on the same user's email, bank, and work accounts.
+5. The "CEO" appears on a video call and urgently asks the finance team to wire money to a new account.
+6. A customer support employee downloads the entire customer database before quitting.
+7. A user edits their login token to change `"admin": false` to `"admin": true`.
+8. An attacker breaks in through an old file-sharing service that nobody at the company uses anymore.
+9. An attacker types `1' OR 1=1-- -` into a search box and gets back every user in the database.
+
+**Defenses**
+
+- A. Least privilege
+- B. Backups following the 3-2-1 rule
+- C. Signed tokens
+- D. HTTPS (encryption in transit)
+- E. Password manager
+- F. Minimize the attack surface
+- G. Multi-factor authentication
+- H. Input validation
+- I. Verify through a separate, known channel
+
+<!--
+
+Answer key
+
+1. B - Restore from backups; an offline copy is out of the ransomware's reach.
+2. D - HTTPS encrypts the traffic, so the attacker in the middle can't read it.
+3. G - The password alone isn't enough without the second factor.
+4. E - A unique password for every account means one breach doesn't unlock the others.
+5. I - Call the CEO back at a known number before sending money.
+6. A - A support role shouldn't have access to export the whole database.
+7. C - The server's signature check fails, so the tampered token is rejected.
+8. F - A service that isn't running can't be attacked.
+9. H - Validating input (and using parameterized queries) stops the injected SQL from running.
+
+-->
+
+/~
 
 ## Key Takeaways
 
