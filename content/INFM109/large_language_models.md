@@ -145,6 +145,12 @@ This is the same training/inference cycle covered earlier for neural networks in
 
 ### Pre-training
 
+<figure>
+    <span>
+        <img src="images/microwave-subreddit.png" style="height: auto;">
+    </span>
+</figure>
+
 **Goal**: Teach the model to predict the next word
 
 **Process**:
