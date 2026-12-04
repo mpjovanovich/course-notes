@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title></title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./../../../assets/images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./../../../assets/images/favicon-16x16.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="./../../../assets/scripts/code_snippets.js" defer></script>
+    <script src="./../../../assets/scripts/focus_content.js" defer></script>
+    <script src="./../../../assets/scripts/table_of_contents.js" defer></script>
+    <script src="./../../../assets/scripts/presentation_mode.js" defer></script>
+
+    <!-- Bootstrap / Sass -->
+    <link rel="stylesheet" href="./../../../assets/css/styles.css" />
+    <link rel="stylesheet" href="./../../../assets/css/bootstrap-icons.css" />
+    <script
+      src="./../../../assets/scripts/bootstrap.bundle.min.js"
+      defer
+    ></script>
+  </head>
+  <body class="bg-light">
+    <div class="content-wrapper">
+      <div class="toc">
+        <ul>
+          <li>
+            <a class="toc-home" href="./../../index.html">presentations Home</a>
+          </li>
+          <li>
+            <a href="#talk-planning-notes">Talk Planning Notes</a>
+            <ul>
+              <li>
+                <a href="#session-overview">Session Overview</a>
+                <ul>
+                  <li><a href="#success-criteria">Success Criteria</a></li>
+                  <li><a href="#audience">Audience</a></li>
+                </ul>
+              </li>
+              <li><a href="#outline">Outline</a></li>
+              <li>
+                <a href="#content-notes-by-section">Content Notes by Section</a>
+                <ul>
+                  <li>
+                    <a href="#1-how-llms-generate-text-vs-looking-up-facts"
+                      >1. How LLMs Generate Text (vs. Looking Up Facts)</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#2-prompting-techniques"
+                      >2. Prompting Techniques</a
+                    >
+                  </li>
+                  <li><a href="#3-practical-demos">3. Practical Demos</a></li>
+                  <li>
+                    <a href="#4-landscape-and-trends"
+                      >4. Landscape and Trends</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li><a href="#open-items">Open Items</a></li>
+              <li><a href="#prompts">Prompts</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <h1 id="talk-planning-notes">Talk Planning Notes</h1>
+      <h2 id="session-overview">Session Overview</h2>
+      <p>
+        <strong>Title:</strong> Meeting an AI-Integrated World Through Informed
+        Use of Language Models
+      </p>
+      <p><strong>Blurb:</strong></p>
+      <blockquote>
+        <p>
+          AI language models may seem like a black box, but their behavior
+          follows patterns that anyone can learn to anticipate. This session
+          explains how language models generate text, why that differs from
+          looking up facts, and how prompt structure and supplemental context
+          shape what they produce. We will then demonstrate practical uses for
+          teaching, learning, and professional work.
+        </p>
+      </blockquote>
+      <p><strong>Goals:</strong> <em>TODO: locate these (check email).</em></p>
+      <h3 id="success-criteria">Success Criteria</h3>
+      <ul>
+        <li>
+          The audience walks away feeling like LLMs are no longer a black box.
+        </li>
+        <li>
+          The audience feels empowered to use AI in their professional and
+          teaching work.
+        </li>
+      </ul>
+      <h3 id="audience">Audience</h3>
+      <ul>
+        <li>Higher education faculty, plus some administrators.</li>
+        <li>
+          Broad mix: nurses, administrators, English teachers, etc., with some
+          engineers.
+        </li>
+        <li>
+          Some sentiment that the audience has heard enough &quot;shallow&quot;
+          tips on interacting with chatbots.
+        </li>
+        <li>
+          Approach: treat them as capable adults who can handle the technical
+          aspects. If first-year students can follow this material,
+          non-technical instructors can too.
+        </li>
+      </ul>
+      <hr />
+      <h2 id="outline">Outline</h2>
+      <ol>
+        <li>
+          Explain how LLMs predict words, and how this differs from looking up
+          facts.
+        </li>
+        <li>
+          Show why certain prompting techniques produce certain types of
+          results.
+        </li>
+        <li>Demo practical use cases for professionals and learners.</li>
+        <li>
+          Close with the broader AI landscape and trends, including how it is
+          changing industry practices.
+        </li>
+      </ol>
+      <hr />
+      <h2 id="content-notes-by-section">Content Notes by Section</h2>
+      <h3 id="1-how-llms-generate-text-vs-looking-up-facts">
+        1. How LLMs Generate Text (vs. Looking Up Facts)
+      </h3>
+      <p>
+        <strong>Scope note:</strong> Not covering attention mechanisms. The talk
+        assumes a simple, naive prediction mechanism; state explicitly that real
+        models are more sophisticated than this.
+      </p>
+      <p><strong>Not a database</strong></p>
+      <ul>
+        <li>
+          Models were not programmed; this is machine learning, not an expert
+          system.
+        </li>
+        <li>Training data example: Reddit toaster forum.</li>
+      </ul>
+      <p><strong>Prediction mechanics</strong></p>
+      <ul>
+        <li>Temperature and determinism.</li>
+        <li>
+          Semantic vector encoding:
+          <code
+            >V(&quot;king&quot;) - V(&quot;man&quot;) + V(&quot;woman&quot;) ≈
+            V(&quot;queen&quot;)</code
+          >
+        </li>
+      </ul>
+      <p>
+        <strong>What influences a response</strong> — create an Excalidraw
+        diagram framed as the model&#39;s &quot;thought&quot;:
+      </p>
+      <blockquote>
+        <p>
+          &quot;Based on what I&#39;ve seen in the training text (pre-training),
+          social manners I&#39;ve been taught (post-training), provided context,
+          my system prompt, custom prompt, the existing conversation, and
+          temperature... pick the next word.&quot;
+        </p>
+      </blockquote>
+      <p>
+        /*Show my actual system prompt - put it as copy/paste text if they&#39;d
+        like to use it
+      </p>
+      <blockquote>
+        <p>
+          You are assisting an experienced software developer who both practices
+          and works to develop courses and curriculum for higher education. Do
+          not self-anthropomorphize, except in cases where language would be
+          awkward without it. Limit speculation to those cases where you are
+          instructed to do so. Avoid the following phrases: &quot;red
+          herring&quot;, &quot;worth noting&quot;, &quot;fair...&quot; as an
+          opener.
+        </p>
+      </blockquote>
+      <p><strong>Reasoning models</strong></p>
+      <ul>
+        <li>
+          &quot;Reasoning&quot; uses a predictive scratchpad to produce
+          intermediate results not shown to the user.
+        </li>
+        <li>The underlying predictive nature is unchanged.</li>
+      </ul>
+      <h4 id="interpretability-compressed-representations">
+        Interpretability: Compressed Representations
+      </h4>
+      <ul>
+        <li>
+          Models cannot fit all of their training data, so concepts must
+          overlap.
+        </li>
+        <li>
+          Analogy: JPEG compression leaving blurry artifacts. Show pixelation as
+          a visual reference.
+        </li>
+        <li>
+          Result: encoded concepts are not orthogonal; in a reduced-dimension
+          space the model has to treat some input as &quot;both this and
+          that.&quot;
+        </li>
+        <li>
+          Reference:
+          <a href="https://transformer-circuits.pub/2022/toy_model/index.html"
+            >Toy Models of Superposition</a
+          >
+        </li>
+        <li>
+          Demo idea: devise a prompt that shows this effect using the
+          zero-temperature small model.
+        </li>
+        <li>
+          Point out that the model is still generating tokens, not necessarily
+          recalling text verbatim.
+        </li>
+        <li>
+          Tool use mitigates much of this, but assuming non-cited information is
+          correct remains a pitfall.
+        </li>
+      </ul>
+      <h4 id="limits-and-failure-patterns">Limits and Failure Patterns</h4>
+      <p><strong>&quot;Capabilities gaslighting&quot;</strong></p>
+      <ul>
+        <li>The model does not know how well it is doing.</li>
+        <li>It may perform well on most things, then terribly on one task.</li>
+        <li>
+          Contrast: most humans have consistent error patterns and are not
+          suddenly bad at a task.
+        </li>
+      </ul>
+      <p><strong>Language as proxy</strong></p>
+      <ul>
+        <li>
+          Humans use language to think, but not exclusively; other systems are
+          involved (emotions, spatial sense, etc.).
+        </li>
+        <li>
+          Training on language captures these only as latent (hidden)
+          information. The model does not directly experience the world.
+        </li>
+        <li>
+          Multimodal models using vision are becoming more capable, but using
+          text as a translation layer where possible can improve output.
+          <ul>
+            <li>
+              Example: Markdown captures hierarchy syntactically, where a
+              document would use visual cues (color, size, spacing).
+            </li>
+          </ul>
+        </li>
+        <li>
+          Demo (temperature zero, small model):
+          <em
+            >&quot;What is the fifth letter of the fourth word in this
+            sentence?&quot;</em
+          >
+        </li>
+        <li>
+          How newer models work around this: they write and run a small script
+          when a problem has a deterministic component (math, logical
+          reasoning).
+        </li>
+      </ul>
+      <h3 id="2-prompting-techniques">2. Prompting Techniques</h3>
+      <p>
+        I usually use Claude for this, but everyone at Ivy has access to
+        copilot, so this is the best option:
+        <a href="https://copilot.cloud.microsoft/"
+          >https://copilot.cloud.microsoft/</a
+        >
+      </p>
+      <p>
+        Open with privacy note: &quot;Everything you include in context goes to
+        the provider. Not just the stuff you type in the textbox! Don&#39;t
+        include any information that could violate privacy policies!!!&quot;
+      </p>
+      <p>
+        <em>No dedicated notes yet.</em> Related material from other sections:
+      </p>
+      <ul>
+        <li>Response-influences diagram (Section 1)</li>
+        <li>
+          Markdown as a text translation layer (Section 1, Language as proxy)
+        </li>
+        <li>
+          Tool use as mitigation for unreliable recall (Section 1,
+          Interpretability)
+        </li>
+      </ul>
+      <h3 id="3-practical-demos">3. Practical Demos</h3>
+      <p>
+        <strong>Guiding principle:</strong> The goal is not to teach any
+        particular tool, since tools change quickly. The goal is to show
+        strategies for working with agents effectively.
+      </p>
+      <p><strong>Tooling constraint</strong></p>
+      <ul>
+        <li>
+          The presenter&#39;s own stack is developer-oriented (Claude in
+          terminal, Cursor with agent pane, etc.).
+        </li>
+        <li>
+          Engineers in the audience will appreciate this, but most will not be
+          able to follow it. Need friendly equivalents for:
+          <ul>
+            <li>
+              Writing regular or markdown text alongside an agent: building
+              lessons or assignments, converting formats, etc.
+            </li>
+            <li>
+              Giving access to a set of files as a temporary knowledge base
+              (Claude Desktop?)
+            </li>
+          </ul>
+        </li>
+        <li>
+          When introducing the concept of a harness, use Claude Desktop rather
+          than Claude Code (need to download it).
+        </li>
+      </ul>
+      <p>
+        <strong>Permissions and risk</strong> (fits naturally with the harness
+        demo)
+      </p>
+      <ul>
+        <li>
+          What can go wrong: disclosure of secrets or protected information.
+        </li>
+      </ul>
+      <p><strong>Skills</strong> (undecided whether to include)</p>
+      <ul>
+        <li>
+          Example skill: &quot;Put this image into my notes and add alt
+          text.&quot;
+        </li>
+      </ul>
+      <p><strong>Examples of vibe-coded learning tools</strong></p>
+      <ul>
+        <li>
+          King Arthur&#39;s family tree from Tennyson&#39;s
+          <em>Idylls of the King</em> (need to find this)
+        </li>
+        <li>Wi-Fi spectrum visualizer</li>
+        <li>Animated Turing machine</li>
+        <li>Rubrics</li>
+        <li>Case study ideas</li>
+        <li>
+          Adding events to Google Calendar
+          <ul>
+            <li>
+              Currently more of a personal productivity gain, since most Ivy
+              Tech staff lack Copilot integration in Outlook; worth keeping an
+              eye on.
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <h3 id="4-landscape-and-trends">4. Landscape and Trends</h3>
+      <p>
+        <em
+          >Conditional: include if covering &quot;what should I expect in my
+          field?&quot;</em
+        >
+      </p>
+      <ul>
+        <li>
+          Case study: software.
+          <ul>
+            <li>
+              Hosted frontier LLMs are being used by other software (agents) to
+              build software.
+            </li>
+            <li>
+              This positive feedback loop has accelerated the pace of
+              development.
+            </li>
+            <li>In other fields, adoption has been much more linear.</li>
+          </ul>
+        </li>
+        <li>
+          Why it matters to a general audience: everyone depends on software, so
+          technological acceleration affects everyone, even indirectly.
+        </li>
+      </ul>
+      <hr />
+      <h2 id="open-items">Open Items</h2>
+      <p>
+        Where to put note on sensitive information? Should relate to the idea
+        that
+        <em
+          >everything you send to an AI model goes to the cloud provider - it
+          does not run on your machine</em
+        >.
+      </p>
+      <ul>
+        <li>
+          <input disabled="" type="checkbox" /> Decide whether to include the
+          trends section
+          <ul>
+            <li>No; not enough time to justify value</li>
+          </ul>
+        </li>
+        <li>
+          <input disabled="" type="checkbox" /> Decide whether to cover AI
+          skills
+          <ul>
+            <li>Need to look into what this is like for non-tech user tools</li>
+          </ul>
+        </li>
+        <li>
+          <input disabled="" type="checkbox" /> Create Excalidraw diagram of
+          response influences
+        </li>
+        <li>
+          <input disabled="" type="checkbox" /> Develop a concept-overlap
+          prompting example on the zero-temperature model
+        </li>
+        <li>
+          <input disabled="" type="checkbox" /> Prepare JPEG pixelation visual
+        </li>
+        <li>
+          <input disabled="" type="checkbox" /> Find the King Arthur family tree
+          tool
+        </li>
+        <li>
+          <input disabled="" type="checkbox" /> Choose non-technical tool
+          equivalents for demos
+        </li>
+        <li>
+          <input disabled="" type="checkbox" /> Download and set up Claude
+          Desktop
+        </li>
+        <li>
+          <input disabled="" type="checkbox" /> Fill in Section 2 (prompting
+          techniques)
+        </li>
+      </ul>
+      <h2 id="prompts">Prompts</h2>
+      <p>
+        &quot;Show me how to write a basic Hello World program in five different
+        programming languages. This is meant to demonstrate differences in
+        syntax between languages for new college students.&quot;
+      </p>
+      <ul>
+        <li>
+          This demo shows how some models do better than others (Copilot sucks
+          at this task and can&#39;t display code well - Claude does great.)
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>

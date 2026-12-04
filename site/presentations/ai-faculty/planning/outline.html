@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title></title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./../../../assets/images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./../../../assets/images/favicon-16x16.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="./../../../assets/scripts/code_snippets.js" defer></script>
+    <script src="./../../../assets/scripts/focus_content.js" defer></script>
+    <script src="./../../../assets/scripts/table_of_contents.js" defer></script>
+    <script src="./../../../assets/scripts/presentation_mode.js" defer></script>
+
+    <!-- Bootstrap / Sass -->
+    <link rel="stylesheet" href="./../../../assets/css/styles.css" />
+    <link rel="stylesheet" href="./../../../assets/css/bootstrap-icons.css" />
+    <script
+      src="./../../../assets/scripts/bootstrap.bundle.min.js"
+      defer
+    ></script>
+  </head>
+  <body class="bg-light">
+    <div class="content-wrapper">
+      <div class="toc">
+        <ul>
+          <li>
+            <a class="toc-home" href="./../../index.html">presentations Home</a>
+          </li>
+          <li>
+            <a href="#preliminary-outline">Preliminary Outline</a>
+            <ul>
+              <li>
+                <a href="#1-how-llms-generate-text"
+                  >1. How LLMs Generate Text</a
+                >
+                <ul>
+                  <li>
+                    <a href="#prediction-not-lookup">Prediction, not lookup</a>
+                  </li>
+                  <li>
+                    <a href="#what-influences-a-response"
+                      >What influences a response</a
+                    >
+                  </li>
+                  <li><a href="#why-they-fail">Why they fail</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#2-prompting-techniques">2. Prompting Techniques</a>
+              </li>
+              <li>
+                <a href="#3-practical-demos">3. Practical Demos</a>
+                <ul>
+                  <li>
+                    <a href="#working-with-files-and-tools"
+                      >Working with files and tools</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#vibe-coded-learning-tools"
+                      >Vibe-coded learning tools</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#quick-teaching-uses">Quick teaching uses</a>
+                  </li>
+                </ul>
+              </li>
+              <li><a href="#4-close">4. Close</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <h1 id="preliminary-outline">Preliminary Outline</h1>
+      <p>
+        Based on <a href="notes.md">notes.md</a>. <strong>Reuse</strong> points
+        to existing INFM109 content; <strong>New</strong> still needs to be
+        made.
+      </p>
+      <p>
+        Practical note: I&#39;ll be using presentation mode, which treats every
+        h1 or h2, along with its children, as a &quot;slide&quot;. Slides can be
+        as long as they need to, but it&#39;s useful to keep most of them
+        fitting on screen.
+      </p>
+      <p>
+        Present from my teaching VM - this will be guaranteed to be up in the
+        state that I need it, and I have access to my drawing tools. I&#39;ll
+        need to VPN into it though.
+      </p>
+      <h2 id="1-how-llms-generate-text">1. How LLMs Generate Text</h2>
+      <h3 id="prediction-not-lookup">Prediction, not lookup</h3>
+      <ul>
+        <li>
+          Models learn patterns from data; nobody programs in the answers.
+          <ul>
+            <li>
+              <strong>Reuse:</strong>
+              <a
+                href="../../../INFM109/what_is_ai.md#classical-vs-modern-ai-a-paradigm-shift"
+                >What is AI? &gt; Classical vs Modern AI</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li>
+          An LLM predicts the next word. It does not retrieve stored facts.
+          <ul>
+            <li>
+              <strong>Reuse:</strong>
+              <a
+                href="../../../INFM109/large_language_models.md#llms-are-not-databases"
+                >Large Language Models &gt; LLMs Are Not Databases</a
+              >
+            </li>
+            <li>
+              <strong>New:</strong> Reddit microwave forum example (see image)
+            </li>
+          </ul>
+        </li>
+        <li>
+          The same prompt can produce different responses.
+          <ul>
+            <li><strong>New:</strong> temperature and determinism</li>
+          </ul>
+        </li>
+        <li>
+          Words are represented by meaning.
+          <ul>
+            <li><strong>New:</strong> king/queen vector example</li>
+          </ul>
+        </li>
+      </ul>
+      <h3 id="what-influences-a-response">What influences a response</h3>
+      <ul>
+        <li>
+          Model selection (straighforward note showing that in some interfaces
+          like Claude you can select the model that you want)
+        </li>
+        <li>
+          Training:
+          <a href="../../../INFM109/large_language_models.md#pre-training"
+            >Pre-training</a
+          >
+          and
+          <a
+            href="../../../INFM109/large_language_models.md#post-training-fine-tuning"
+            >Post-training</a
+          >
+        </li>
+        <li>
+          Instructions and conversation:
+          <a href="../../../INFM109/large_language_models.md#the-system-prompt"
+            >The System Prompt</a
+          >
+          and
+          <a href="../../../INFM109/large_language_models.md#context-window"
+            >Context Window</a
+          >
+          (skip the model size table)
+        </li>
+        <li>
+          <strong>New:</strong> Excalidraw diagram that ties these together
+        </li>
+        <li>
+          <strong>New:</strong> reasoning models use a scratchpad, but are still
+          predicting
+        </li>
+      </ul>
+      <h3 id="why-they-fail">Why they fail</h3>
+      <ul>
+        <li>
+          <strong>New:</strong> compressed concepts overlap (JPEG visual,
+          small-model demo)
+        </li>
+        <li>
+          <strong>New:</strong> uneven capabilities; the model does not know how
+          well it is doing
+        </li>
+        <li>
+          <strong>New:</strong> language as a proxy for experience (fifth-letter
+          demo)
+        </li>
+        <li>
+          <strong>New:</strong> how tool use and scripts work around some of
+          these limits
+        </li>
+      </ul>
+      <h2 id="2-prompting-techniques">2. Prompting Techniques</h2>
+      <p>
+        Demo in <a href="https://copilot.cloud.microsoft/">Copilot</a>, since
+        everyone at Ivy Tech has access.
+      </p>
+      <p>Maybe... Copilot kind of sucks for most of these.</p>
+      <ul>
+        <li>
+          Open with the privacy note: everything in context goes to the
+          provider.
+          <ul>
+            <li>
+              <strong>Reuse:</strong>
+              <a
+                href="../../../INFM109/embedded_ai.md#best-practices-for-tool-use"
+                >Embedded AI &gt; Best Practices for Tool Use</a
+              >
+              (Privacy Protection)
+            </li>
+          </ul>
+        </li>
+        <li>
+          The model only has its training and what you give it.
+          <ul>
+            <li>
+              <strong>Reuse:</strong>
+              <a
+                href="../../../INFM109/prompting_and_context.md#context-what-the-model-can-and-cant-know"
+                >Prompting and Context &gt; Context</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li>Techniques, each explained by how prediction works:</li>
+      </ul>
+      <table>
+        <thead>
+          <tr>
+            <th>Technique</th>
+            <th>Why it works</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <a
+                href="../../../INFM109/prompting_and_context.md#start-a-new-chat-for-new-tasks"
+                >Start a new chat</a
+              >
+            </td>
+            <td>Removes unrelated text that would influence the next word</td>
+          </tr>
+          <tr>
+            <td>
+              <a
+                href="../../../INFM109/prompting_and_context.md#set-the-role-or-context"
+                >Set the role or context</a
+              >
+            </td>
+            <td>
+              Moves the response away from the &quot;average user&quot; default
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <a
+                href="../../../INFM109/prompting_and_context.md#specify-the-output-format"
+                >Specify the output format</a
+              >
+            </td>
+            <td>Narrows what a likely response looks like</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="../../../INFM109/prompting_and_context.md#use-examples"
+                >Use examples</a
+              >
+            </td>
+            <td>Gives the model a pattern to continue</td>
+          </tr>
+          <tr>
+            <td>
+              <a
+                href="../../../INFM109/prompting_and_context.md#request-step-by-step-reasoning"
+                >Request step-by-step reasoning</a
+              >
+            </td>
+            <td>Intermediate results become context for the answer</td>
+          </tr>
+          <tr>
+            <td>
+              <a
+                href="../../../INFM109/prompting_and_context.md#break-large-tasks-into-pieces"
+                >Break large tasks into pieces</a
+              >
+            </td>
+            <td>Catches a wrong assumption before the model builds on it</td>
+          </tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>
+          <strong>New:</strong> Markdown as a way to give the model structure it
+          can read as text
+        </li>
+      </ul>
+      <h2 id="3-practical-demos">3. Practical Demos</h2>
+      <p>
+        Note that the purpose of this is not to provide recipes; the
+        technologies are changing so rapidly that things might look completely
+        different in a year. Providers will often provide templates like
+        &quot;lesson planning&quot; (which is available in Copilot). I&#39;d
+        advise not being reliant on any of the provider&#39;s templates. Once
+        you understand the fundamentals there&#39;s much more speed and
+        flexibility if you develop your own workflow.
+      </p>
+      <p>
+        The purpose is to provide inspiration and show what&#39;s currently
+        possible.
+      </p>
+      <h3 id="working-with-files-and-tools">Working with files and tools</h3>
+      <ul>
+        <li>
+          <strong>New:</strong> use a set of files as a temporary knowledge base
+          for planning and iteration
+          <ul>
+            <li>Claude project - prefer Copilot equivalent if possible</li>
+            <li>Have the files ready, have the prompts ready</li>
+          </ul>
+        </li>
+        <li>
+          <strong>New:</strong> build a lesson or assignment alongside an agent
+          <ul>
+            <li>Building a syllabus based on an assignment</li>
+          </ul>
+        </li>
+        <li>
+          A harness lets the model act on files, with permission.
+          <ul>
+            <li>
+              <strong>Reuse:</strong>
+              <a
+                href="../../../INFM109/embedded_ai.md#computer-access-and-tool-integration"
+                >Embedded AI &gt; Computer Access and Tool Integration</a
+              >
+              (folder-creation demo)
+            </li>
+            <li>
+              <strong>New:</strong> redo the demo in Claude Desktop instead of
+              Claude Code
+            </li>
+            <li>
+              Note that this functionality is already present or is coming to
+              most office productivity software
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <h3 id="vibe-coded-learning-tools">Vibe-coded learning tools</h3>
+      <ul>
+        <li>
+          &quot;Rich Interactive Learning Devices&quot;
+          <ul>
+            <li>
+              <input checked="" disabled="" type="checkbox" /> King Arthur
+              family tree (images folder)
+              <ul>
+                <li>
+                  Exact prompt: &quot;Please determine an appropriate way, based
+                  on your capabilities, to show the family tree showing King
+                  Arthur&#39;s purported lineage as it is described by
+                  Tennyson.&quot;
+                </li>
+              </ul>
+            </li>
+            <li>
+              It&#39;s now feasible to create content that would have previously
+              taken a designer or a software team. I use this to create
+              self-contained html applications.
+            </li>
+            <li>
+              <input checked="" disabled="" type="checkbox" />
+              <a href="../demos/wifi-interference.html"
+                >Wi-Fi spectrum visualizer</a
+              >
+            </li>
+            <li>
+              <input checked="" disabled="" type="checkbox" />
+              <a href="../demos/turing-machine.html">Animated Turing machine</a>
+              <ul>
+                <li>
+                  Include image that I was teaching from prior to this - the
+                  scanned page from the book. This shows the drastic contrast
+                  (&quot;old&quot; vs &quot;new&quot;).
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <h3 id="quick-teaching-uses">Quick teaching uses</h3>
+      <ul>
+        <li><strong>New:</strong> rubrics and case study ideas</li>
+      </ul>
+      <h2 id="4-close">4. Close</h2>
+      <ul>
+        <li>
+          Use AI to support thinking, not replace it.
+          <ul>
+            <li>
+              <strong>Reuse:</strong>
+              <a
+                href="../../../INFM109/professional_impact_of_ai.md#ai-in-a-learning-setting"
+                >Professional Impact of AI &gt; AI in a Learning Setting</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li>
+          Return to the opening idea: knowing how the model predicts helps you
+          decide how to use it and when to check it.
+        </li>
+      </ul>
+      <p>The trends section is left out, per the decision in the notes.</p>
+    </div>
+  </body>
+</html>
