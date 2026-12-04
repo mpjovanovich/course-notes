@@ -386,23 +386,49 @@ Phishing and deepfakes work by creating urgency and trust. The defense is to slo
 
 The [**Cybersecurity and Infrastructure Security Agency (CISA)**](https://www.cisa.gov/news-events/cybersecurity-advisories) provides free threat intelligence and security advisories to help organizations stay informed about current threats.
 
+## Analyzing a CISA Security Advisory
+
 ~.focusContent.exercise
 
-**Daily Quiz 2: CISA Advisory Analysis**
+**Check-in: CISA Analysis**
 
-Do this on your own, then we will discuss the answers together.
+<figure>
+  <img
+    src="images/french-fridge-hack.jpg"
+    alt="French fridge hack"
+    style="width: 100%;height: auto;"
+  />
+</figure>
 
-Analyze the following advisory: [ICS-25-196-03](https://www.cisa.gov/news-events/ics-advisories/icsa-25-196-03)
+Analyze the following advisory: [ICSA-26-328-03](https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03).
 
-1. **Device/System Type**: What kind of device or system is targeted by this vulnerability? (e.g., personal computing devices, corporate computing systems, industrial control systems, etc.)
+1. **Device/System type**: What kind of system is affected (e.g., personal computers, corporate systems, industrial control systems), and what kind of business would use it?
 
-2. **Vulnerability Description**: What is the actual vulnerability (the problem with the software/device)?
+2. **Consequences**: What could an attacker do if they exploit this vulnerability - what might an attack look like for this particular device? (Hint: consider the image above.)
 
-3. **Exploit Difficulty**: Which part(s) of the advisory tell us how difficult it would be for an attacker to exploit this vulnerability?
+3. **Network access**: Why would the affected devices need to be connected to a network at all (what is the benefit)?
 
-4. **Attack Consequences**: What are the potential consequences if this vulnerability is successfully exploited?
+4. **Mitigation**: If units have to be connected, how can it be done more safely?
 
-5. **Mitigation Strategy**: What is one mitigation strategy listed that could defend against this attack?
+5. **CWE**: Which link would I follow to learn more about the general type of weakness behind this vulnerability?
+
+<!--
+
+Answer key
+
+1. Device/System type: An industrial control system: a system manager that controls commercial refrigeration. It's used by businesses like supermarkets and grocery stores. The advisory lists the Commercial Facilities sector.
+2. Consequences: An attacker could make the device run any commands they choose (take control of it). At minimum, they could crash and restart its web server. For this device, that could mean changing refrigeration settings such as temperatures, turning off alarms, or shutting down cooling. The business could then lose stock to spoiled food and face health risks. Accept any reasonable real-world effect on refrigeration.
+3. Network access: The benefit is that a system manager can control the refrigeration units from a central location. Nobody has to go on-site to change settings.
+4. Mitigation: Any one of these:
+
+- Don't connect the device directly to the Internet, so outside attackers can't reach it.
+- Use a VPN for remote access, so only trusted users can connect.
+- Turn on Strict Mode, which adds extra security protections.
+- Update to version 5.5.x once it's released, which fixes the flaw itself.
+
+5. CWE: The CVE link: "View CVE Details" at the bottom of the expanded section, which goes to cve.org.
+
+-->
 
 /~
 
