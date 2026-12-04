@@ -3,7 +3,7 @@ title: Cyber Defense Strategies
 course: INFM109
 ---
 
-# Cyberdefense Strategies
+# Cyber Defense Strategies
 
 ## Security Principles
 
@@ -17,15 +17,6 @@ course: INFM109
 **Basic concept**: Security should not be an afterthought; it should be considered at the very start of all IT-related activities.
 
 The term "shift left" refers to moving security considerations earlier in any process - whether that's software development, system design, or business planning.
-
-### Building a Security Culture
-
-Technology alone cannot provide complete protection. Organizations must also focus on:
-
-**Security awareness training**: Regular education about current threats and best practices
-**Clear policies**: Well-defined security policies that are communicated and enforced
-**Incident reporting**: Encouraging employees to report suspicious activities
-**Continuous improvement**: Regular review and update of security practices
 
 #### What does "shift left" look like for different IT professions?
 
@@ -64,7 +55,7 @@ You may hear the term **application architecture** in the context of a software 
 
 Some examples of incorporating security at the system architecture level include:
 
-- Minimizing the **attack surface** of the applicaition by...
+- Minimizing the **attack surface** of the application by...
   - Only _exposing_ (opening up for public Internet communication) parts of the application that need to be open to the public.
 - Minimizing the **blast radius** by...
   - Using short lived _tokens_ for authentication, so that any attacker who somehow obtains a compromised authentication token only has a short window to launch an attack.
@@ -76,6 +67,15 @@ Some examples of incorporating security at the system architecture level include
 - Communicate with the teams building software to ensure that security best practices are understood.
 - Include security requirements in initial project specifications
 - Consider security implications during business process design
+
+### Building a Security Culture
+
+Technology alone cannot provide complete protection. Organizations must also focus on:
+
+- **Security awareness training**: Regular education about current threats and best practices
+- **Clear policies**: Well-defined security policies that are communicated and enforced
+- **Incident reporting**: Encouraging employees to report suspicious activities
+- **Continuous improvement**: Regular review and update of security practices
 
 ### Principle of Least Privilege
 
@@ -105,7 +105,7 @@ Two fundamental cryptographic technologies that serve different purposes in cybe
 
 **Purpose**: Verify the integrity of data (ensure it hasn't been changed).
 
-**How it works**: Converts data into a fixed-length string (hash) that uniquely represents the original data. The process cannot be reversed.
+**How it works**: Converts data into a fixed-length string (hash) that is effectively unique to the original data. The process cannot be reversed.
 
 **Use cases**:
 
@@ -127,7 +127,7 @@ echo "data to be hashed." > file2.txt
 md5sum file1.txt
 md5sum file2.txt
 
-# Show that even identical files produce identical hashes
+# Show that identical files produce identical hashes
 cp file1.txt file1_copy.txt
 md5sum file1.txt file1_copy.txt
 ```
@@ -175,9 +175,9 @@ cat confidential.txt
 
 /~
 
-#### Digital Signatures
+#### Signed Tokens
 
-**Digital signatures** are a way to verify the authenticity of data - whether the data was created by the person or entity that claims to have created it.
+A **signature** is a way to verify that data came from who it claims to come from, and that it hasn't been changed since.
 
 **Tokens** are a way to pass data between the client (web browser) and server (web application). The token is essentially a message that has a tampering detection mechanism built in.
 
@@ -265,6 +265,10 @@ The Linux permissions model breaks the permission for each file into three parts
 - Group (second number)
 - Other (third number)
 
+Each number is the sum of the permissions it grants: read = 4, write = 2, execute = 1. For example, `6` = read + write and `4` = read only, so `644` means the owner can read and write, and everyone else can only read.
+
+`ls -l` shows the same permissions as letters, e.g. `-rw-r--r--` is `644`.
+
 Windows also has the concept of "read-only" files. We can check if a file is read-only by right clicking on it and selecting "properties".
 
 ```bash
@@ -273,14 +277,14 @@ echo "Sensitive company information" > sensitive.txt
 ls -l sensitive.txt
 
 # Make the file read-only for everyone
-chmod r--r--r-- sensitive.txt
+chmod 444 sensitive.txt
 ls -l sensitive.txt
 
 # Try to modify the file - this should fail
 echo "Additional data" >> sensitive.txt
 
 # Restore write permissions to demonstrate the concept
-chmod rw-r--r-- sensitive.txt
+chmod 644 sensitive.txt
 echo "Additional data" >> sensitive.txt
 cat sensitive.txt
 ```
@@ -325,12 +329,12 @@ Analyze the following advisory: [ICS-25-196-03](https://www.cisa.gov/news-events
 
 Effective cybersecurity requires multiple layers of protection:
 
-**Physical layer**: Secure facilities, locked server rooms, badge access
-**Network layer**: Firewalls, intrusion detection systems, network segmentation
-**System layer**: Antivirus software, system hardening, patch management
-**Application layer**: Secure coding, input validation, application firewalls
-**Data layer**: Encryption, access controls, data classification
-**Human layer**: Security training, awareness programs, clear policies
+- **Physical layer**: Secure facilities, locked server rooms, badge access
+- **Network layer**: Firewalls, intrusion detection systems, network segmentation
+- **System layer**: Antivirus software, system hardening, patch management
+- **Application layer**: Secure coding, input validation, application firewalls
+- **Data layer**: Encryption, access controls, data classification
+- **Human layer**: Security training, awareness programs, clear policies
 
 ### Security Monitoring and Incident Response
 
