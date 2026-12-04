@@ -42,6 +42,10 @@ Let's take a look at the security alerts for this application:
 
 [Game of Life Application](https://mpj-game-of-life.web.app/)
 
+<figure>
+  <img src="images/dependabot-alert.png" alt="Dependabot alert" />
+</figure>
+
 [Related Security Alerts](https://github.com/mpjovanovich/life_react/security/dependabot/16)
 
 \*Note: Only instructor can see this - has to be logged in.
