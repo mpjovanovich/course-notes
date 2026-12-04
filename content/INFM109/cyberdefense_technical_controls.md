@@ -29,12 +29,6 @@ Two fundamental cryptographic technologies that serve different purposes in cybe
 - Digital signatures
 - Detecting unauthorized changes to data
 
-~.focusContent.note
-
-Recall the Have I Been Pwned password checker. It never sends your password over the Internet - only the first few characters of its hash.
-
-/~
-
 ~.focusContent.demo
 
 **Hashing Demonstration**
@@ -53,7 +47,9 @@ cp file1.txt file1_copy.txt
 md5sum file1.txt file1_copy.txt
 ```
 
-**Key takeaway**: Even tiny changes in data produce completely different hashes, making it easy to detect if data has been modified.
+**Key takeaways**: Even tiny changes in data produce completely different hashes, making it easy to detect if data has been modified.
+
+Hashing is a one-way function: you can't get the original data back from the hash.
 
 \*MD5 is fine for a demo, but too weak for storing passwords. Real systems use slow hashing algorithms designed for passwords (e.g. bcrypt).
 
@@ -98,48 +94,7 @@ gpg -o confidential.txt -d confidential.txt.gpg
 cat confidential.txt
 ```
 
-**Key takeaway**: Encryption makes data unreadable without the proper key, but it's reversible.
-
-/~
-
-## Signed Tokens
-
-A **signed token** is a small piece of data the server gives the browser after login (e.g. `"admin": false`). It is **not hidden** - anyone can read it. It is **tamper-evident** - nobody can change it without getting caught.
-
-How? It's just hashing with a secret ingredient:
-
-1. The server hashes the token **plus a secret only it knows**. The result is the **signature**.
-2. The browser sends the token and signature back with every request.
-3. The server re-does the hash. If it doesn't match the signature, the token was changed and is rejected.
-
-~.focusContent.demo
-
-<figure>
-  <img src="images/jwt_verified.png" alt="JWT with a valid signature" />
-  <figcaption>The original token: "Signature Verified"</figcaption>
-</figure>
-
-<figure>
-  <img src="images/jwt_tampered.png" alt="JWT with an invalid signature" />
-  <figcaption>The same token with "admin" changed to true: "Invalid Signature"</figcaption>
-</figure>
-
-<!--
-
-Optional live demo on jwt.io:
-1. Encoder tab: payload {"id": "123", "name": "Awesome User", "admin": false}
-2. Decoder tab: paste the generated token -> "Signature Verified"
-3. Decoder tab: paste the tampered token below (admin = true) -> "Invalid Signature"
-
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEyMyIsIm5hbWUiOiJBd2Vzb21lIFVzZXIiLCJhZG1pbiI6dHJ1ZX0._tStqR0CWzn2KzGKA-NGyJGIN92dasCzQoarfR4mEnE
-
--->
-
-**Key takeaway**:
-
-Think of a tamper-evident seal on a medicine bottle. You can read the label, but if anyone opens the bottle, the broken seal shows it. An attacker can change `"admin": false` to `true` and even hash it again, but without the server's secret they can't produce a signature that matches.
-
-/~
+**Key takeaway**: Encryption is reversible to those who know the secret key for the encryption algorithm.
 
 ## Authentication
 
@@ -151,19 +106,21 @@ Think of a tamper-evident seal on a medicine bottle. You can read the label, but
 - Something you have (phone, security key)
 - Something you are (fingerprint, face)
 
-A stolen password alone is no longer enough.
-
-- Authenticator apps and security keys are stronger than SMS codes, which can be stolen by _SIM swapping_ (tricking a phone carrier into moving your number to the attacker's phone).
+With MFA, a stolen password alone is no longer enough.
 
 ### Password Managers
 
-- Generate and store a unique, strong password for every account
-- One breached site doesn't unlock your other accounts (_credential stuffing_)
+Available for free from many vendors, and also built into many operating systems.
+
+Third party vendors (LastPass, Dashlane, 1Password, etc.) have the advantage of being available on many devices via apps and browser extensions.
+
 - Only one master password to remember
+- Provide easy way to generate and store a unique, strong password for every account
+- One breached site doesn't unlock your other accounts (_credential stuffing_)
 
 ## Backups
 
-Backups are the main defense against ransomware: if data can be restored, there's no reason to pay the ransom.
+Backups are the main defense against ransomware and disaster recovery.
 
 **3-2-1 rule**:
 
@@ -171,4 +128,17 @@ Backups are the main defense against ransomware: if data can be restored, there'
 - **2** different types of storage
 - **1** copy offsite or offline - out of reach of ransomware on the network
 
-Backups are only useful if restoring them works. Test restores regularly.
+~.focusContent.lookout
+
+**Time to Recover**:
+
+Regularly ask yourself: "If my computer crashed right now:"
+
+- How long would it take to get back up and running?
+- How much data would I lose?
+
+You should be able to bring up a new computer and have it functioning the same as your old one within an afternoon.
+
+This same principle applies to your company's IT system, and the technology that you'll be working with.
+
+~/

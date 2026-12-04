@@ -31,6 +31,18 @@ The term "shift left" refers to moving security considerations earlier in any pr
 
 ### What does "shift left" look like for different IT professions?
 
+**System administrators**:
+
+- Design security into system architecture
+- Implement security controls during initial setup
+- Plan for security monitoring from day one
+
+**Business analysts**:
+
+- Communicate with the teams building software to ensure that security best practices are understood.
+- Include security requirements in initial project specifications
+- Consider security implications during business process design
+
 **Software developers**:
 
 - According to NIST: The cost of correcting a software vulnerability during the development phase is approximately 30-60 times less than the cost of fixing the vulnerability after the program has gone to production
@@ -54,40 +66,23 @@ Let's take a look at the security alerts for this application:
 
 /~
 
-**System administrators**:
-
-- Design security into system architecture
-- Implement security controls during initial setup
-- Plan for security monitoring from day one
-
-**Business analysts**:
-
-- Communicate with the teams building software to ensure that security best practices are understood.
-- Include security requirements in initial project specifications
-- Consider security implications during business process design
-
 ## Secure by Default
 
 **Secure by default** = A system should be safe in its starting configuration. Extra access is turned on deliberately, not turned off as an afterthought.
-
-- e.g. A router with a unique printed password vs. "admin/admin" on every device
-
-Three principles, in priority order:
-
-1. Least privilege
-2. Minimize the attack surface
-3. Limit the blast radius
 
 ### 1. Principle of Least Privilege
 
 **Principle of Least Privilege** = Users and systems should be given only the minimum levels of access needed to perform their job functions.
 
-Examples:
-
-- _Role Based Access Control (RBAC)_: e.g. student, instructor, admin roles
-- UI should not make visible functionality that users of a particular role don't need to see.
-- _Protected pages_ should show as "not found" to unauthenticated users, or reroute to login page.
-- Database admin vs read/write vs readonly user
+- _Use Role Based Access Control (RBAC)_:
+  - Grant access and permissions to groups of users based on their role.
+- _Hide protected content_:
+  - Don't show buttons or links to inaccessible functionality in UI
+  - URLs should show as "not found" to unauthenticated users, or reroute to login page.
+- _Restrict data access and modification_:
+  - Applications themselves have permissions on them, just like users.
+    - Don't give an application elevated permissions to modify data in a file or database (never give "admin" permissions!)
+    - Don't let "Application A" modify data in "Application B's" file or database.
 
 ### Least Privilege in Practice: File Permissions
 
