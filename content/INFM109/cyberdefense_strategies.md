@@ -157,15 +157,6 @@ cat sensitive.txt
 - Short-lived authentication _tokens_: a stolen token is only useful for a short window
 - _Network segmentation_: a compromised office laptop can't reach the payroll database
 
-### Building a Security Culture
-
-Technology alone cannot provide complete protection. Organizations must also focus on:
-
-- **Security awareness training**: Regular education about current threats and best practices
-- **Clear policies**: Well-defined security policies that are communicated and enforced
-- **Incident reporting**: Encouraging employees to report suspicious activities
-- **Continuous improvement**: Regular review and update of security practices
-
 ## Technical Controls
 
 ### Hashing and Encryption
@@ -364,6 +355,26 @@ Backups are the main defense against ransomware: if data can be restored, there'
 - **1** copy offsite or offline - out of reach of ransomware on the network
 
 Backups are only useful if restoring them works. Test restores regularly.
+
+## People and Process
+
+### Building a Security Culture
+
+Technology alone cannot provide complete protection. Organizations must also focus on:
+
+- **Security awareness training**: Regular education about current threats and best practices
+- **Clear policies**: Well-defined security policies that are communicated and enforced
+- **Incident reporting**: Encouraging employees to report suspicious activities
+- **Continuous improvement**: Regular review and update of security practices
+
+### Verification Habits
+
+Phishing and deepfakes work by creating urgency and trust. The defense is to slow down and verify.
+
+- Hover over links and sender addresses before clicking
+- Be suspicious of urgency, secrecy, or pressure ("wire this today, don't tell anyone")
+- Verify unusual requests through a _separate, known channel_ - call the number you already have, not the one in the message
+- Report suspicious messages - one report can protect everyone else who received it
 
 ## Active Threat Monitoring
 
