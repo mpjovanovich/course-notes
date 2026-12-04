@@ -244,7 +244,7 @@ This technique is often used in **session hijacking**: stealing the "logged in" 
 
 **Phase 2: Phishing**
 
-In this phase we will execute the attack via phishing.
+We will not do this phase - but this is how the attack would continue.
 
 _Link Obfuscation_
 

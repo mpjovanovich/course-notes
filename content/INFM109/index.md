@@ -135,17 +135,19 @@ Part II:
 
 Part I (attack):
 
-Review not covered from previous: WiFi app and related table
-
-- Intro: Have you been pwned?: [https://haveibeenpwned.com/](https://haveibeenpwned.com/)
+- Intro:
+  - Have you been pwned (email)?: [https://haveibeenpwned.com/](https://haveibeenpwned.com/)
+  - Have you been pwned (pwd)?: [https://haveibeenpwned.com/Passwords](https://haveibeenpwned.com/Passwords)
 - [Cybersecurity Organizational Challenges](cybersecurity_organizational_challenges.html)
 - [Cyberattack Motivations and Impact](cyberattack_motivations_impact.html)
 - [Cybersecurity Threat Landscape](cybersecurity_threat_landscape.html)
 - [Attacking with AI](cybersecurity_attacking_with_ai.html)
+- Intro assignments
 
 Part II (defense):
 
 - [Cyber Defense Strategies](cyberdefense_strategies.html)
+- Intro assignments
 
 ## Module ZZ: Overflow
 
