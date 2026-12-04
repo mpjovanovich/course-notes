@@ -376,13 +376,13 @@ Phishing and deepfakes work by creating urgency and trust. The defense is to slo
 - Verify unusual requests through a _separate, known channel_ - call the number you already have, not the one in the message
 - Report suspicious messages - one report can protect everyone else who received it
 
-## Active Threat Monitoring
+## Monitoring and Response
 
 ### Threat Intelligence
 
 **Threat intelligence** = Evidence-based knowledge about current and emerging security threats, including their context, mechanisms, indicators, implications, and action-oriented advice.
 
-### Using CISA Resources
+#### Using CISA Resources
 
 The [**Cybersecurity and Infrastructure Security Agency (CISA)**](https://www.cisa.gov/news-events/cybersecurity-advisories) provides free threat intelligence and security advisories to help organizations stay informed about current threats.
 
@@ -406,7 +406,7 @@ Analyze the following advisory: [ICS-25-196-03](https://www.cisa.gov/news-events
 
 /~
 
-## Security Monitoring and Incident Response
+### Continuous Monitoring
 
 **Continuous monitoring** is essential because:
 
@@ -415,12 +415,23 @@ Analyze the following advisory: [ICS-25-196-03](https://www.cisa.gov/news-events
 - Systems and configurations change over time
 - Early detection reduces impact
 
-### Key monitoring activities:
+**Key monitoring activities:**
 
 - **Log analysis**: Review system and security logs for suspicious activity
 - **Vulnerability scanning**: Regular checks for known security weaknesses
+- **Patch management**: Apply updates that fix known vulnerabilities
 - **Threat hunting**: Proactive searching for signs of compromise
 - **Security metrics**: Track security performance and improvement over time
+
+### Incident Response
+
+**Incident response** = The planned process for handling a security breach. The plan is written _before_ an attack, not during one.
+
+1. **Prepare**: Write the plan, assign roles, keep backups ready
+2. **Detect**: Confirm something is wrong and how far it has spread
+3. **Contain**: Stop the spread - e.g. disconnect infected machines, disable compromised accounts
+4. **Recover**: Remove the threat, restore from backups, return to normal operations
+5. **Learn**: Review what happened and fix the gap that allowed it
 
 ## Key Takeaways
 
@@ -430,6 +441,7 @@ Effective cybersecurity defense requires:
 - **Appropriate access**: Give users only the access they need (least privilege)
 - **Strong technical controls**: Use hashing, encryption, MFA, and backups appropriately
 - **Active monitoring**: Stay informed about current threats and vulnerabilities
+- **Prepared response**: Have an incident response plan before you need it
 - **Layered approach**: Implement multiple complementary security measures
 - **Organizational commitment**: Build security into company culture and processes
 
