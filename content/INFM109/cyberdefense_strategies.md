@@ -258,69 +258,40 @@ cat confidential.txt
 
 #### Signed Tokens
 
-A **signature** verifies that data came from who it claims and hasn't been changed.
+A **signed token** is a small piece of data the server gives the browser after login (e.g. `"admin": false`). It is **not hidden** - anyone can read it. It is **tamper-evident** - nobody can change it without getting caught.
 
-**Tokens** are a way to pass data between the client (web browser) and server (web application). The token is essentially a message that has a tampering detection mechanism built in.
+How? It's just hashing with a secret ingredient:
 
-Imagine that you have a website that requires a login. Here's how it works:
+1. The server hashes the token **plus a secret only it knows**. The result is the **signature**.
+2. The browser sends the token and signature back with every request.
+3. The server re-does the hash. If it doesn't match the signature, the token was changed and is rejected.
 
-1. User logs in with username and password
-2. Server creates a token with user information (like roles and permissions)
-3. Server **signs** the token (creates a hash using its own secret key)
-4. Client stores the token and sends it back to the server every time that it requests a page from the site
-5. Server verifies the signature to ensure the token hasn't been tampered with
-
-The server might then, as with Role Based Access Control, check the token to see if the user has the appropriate permissions to access the requested page.
-
-**Key point**: Only the server with the secret key can create a valid signature and check whether its original contents have been tampered with.
-
-~.focusContent.exercise
-
-**Daily Quiz 1: JSON Web Tokens**
-
-In this exercise we will visit [jwt.io](https://jwt.io). We will create a JWT token and see how tampering detection works.
-
-1. On the "JWT Encoder" tab, enter the following information into the "Payload" area:
-
-```json
-{
-  "id": "123",
-  "name": "Awesome User",
-  "admin": false
-}
-```
-
-Copy the text from the "JSON WEB TOKEN" area on the right. This is the signed token that was generated with the server's secret key in the "SECRET" area.
-
-2. On the "JWT Decoder" tab, paste the token you copied in the previous step into the text area. You should see the three fields from step 1.
-
-What this is showing is that the client can send this token to the server, and it can both reassemble the original information and tell that nothing has been changed. We see the message "Signature Verified".
+~.focusContent.demo
 
 <figure>
-  <img src="images/jwt_verified.png" alt="JWT Verified" />
+  <img src="images/jwt_verified.png" alt="JWT with a valid signature" />
+  <figcaption>The original token: "Signature Verified"</figcaption>
 </figure>
 
-_Take a screenshot of this section._
+<figure>
+  <img src="images/jwt_tampered.png" alt="JWT with an invalid signature" />
+  <figcaption>The same token with "admin" changed to true: "Invalid Signature"</figcaption>
+</figure>
 
-3. Now let's try to tamper with the token. Even though the text from the original token isn't human readable by default, it's very easy to see the information in plaintext using tools like [this one](https://emn178.github.io/online-tools/base64_decode.html).
+<!--
 
-The snippet below is an altered version of the original token that sets the `admin` field to `true`. This represents a malicious user trying to gain elevated privileges.
+Optional live demo on jwt.io:
+1. Encoder tab: payload {"id": "123", "name": "Awesome User", "admin": false}
+2. Decoder tab: paste the generated token -> "Signature Verified"
+3. Decoder tab: paste the tampered token below (admin = true) -> "Invalid Signature"
 
-Copy and paste this into the "JSON WEB TOKEN" area on the "JWT Decoder" tab.
-
-```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEyMyIsIm5hbWUiOiJBd2Vzb21lIFVzZXIiLCJhZG1pbiI6dHJ1ZX0._tStqR0CWzn2KzGKA-NGyJGIN92dasCzQoarfR4mEnE
-```
 
-Note that the "DECODED PAYLOAD" section shows the tampered information; however the "Signature Verified" message is now "Invalid Signature".
+-->
 
-This is because the web server again uses its secret key to verify the signature. It can tell that the information, when hashed with its secret key, does not match the signature in the token. Even a tiny change to the data creates a completely different hash, just like we saw in our earlier hashing demonstration.
+**Key takeaway**:
 
-<figure>
-  <img src="images/jwt_tampered.png" alt="JWT Tampered" />
-</figure>
-
-_Take a screenshot of this section._
+Think of a tamper-evident seal on a medicine bottle. You can read the label, but if anyone opens the bottle, the broken seal shows it. An attacker can change `"admin": false` to `true` and even hash it again, but without the server's secret they can't produce a signature that matches.
 
 /~
 
