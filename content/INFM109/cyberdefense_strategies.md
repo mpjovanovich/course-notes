@@ -192,6 +192,12 @@ Two fundamental cryptographic technologies that serve different purposes in cybe
 - Digital signatures
 - Detecting unauthorized changes to data
 
+~.focusContent.note
+
+Recall the Have I Been Pwned password checker. It never sends your password over the Internet - only the first few characters of its hash.
+
+/~
+
 ~.focusContent.demo
 
 **Hashing Demonstration**
@@ -212,6 +218,8 @@ md5sum file1.txt file1_copy.txt
 
 **Key takeaway**: Even tiny changes in data produce completely different hashes, making it easy to detect if data has been modified.
 
+\*MD5 is fine for a demo, but too weak for storing passwords. Real systems use slow hashing algorithms designed for passwords (e.g. bcrypt).
+
 /~
 
 #### Encryption
@@ -220,12 +228,16 @@ md5sum file1.txt file1_copy.txt
 
 **How it works**: Converts readable data (plaintext) into unreadable data (ciphertext) using a key. The process can be reversed with the correct key.
 
-**Use cases**:
+**Data at rest** (stored):
 
-- Protecting sensitive files on disk
-- Securing data transmitted over networks
-- Protecting backups and archives
-- Securing communications (email, messaging)
+- Sensitive files on disk
+- Full-device encryption on laptops and phones
+- Backups and archives
+
+**Data in transit** (moving across a network):
+
+- HTTPS (the padlock in the browser) - defends against man-in-the-middle attacks
+- Encrypted email and messaging
 
 ~.focusContent.demo
 
@@ -321,6 +333,38 @@ _Take a screenshot of this section._
 
 /~
 
+### Authentication
+
+#### Multi-Factor Authentication (MFA)
+
+**Multi-factor authentication** = Requiring two or more types of proof to log in:
+
+- Something you know (password)
+- Something you have (phone, security key)
+- Something you are (fingerprint, face)
+
+A stolen password alone is no longer enough.
+
+- Authenticator apps and security keys are stronger than SMS codes, which can be stolen by _SIM swapping_ (tricking a phone carrier into moving your number to the attacker's phone).
+
+#### Password Managers
+
+- Generate and store a unique, strong password for every account
+- One breached site doesn't unlock your other accounts (_credential stuffing_)
+- Only one master password to remember
+
+### Backups
+
+Backups are the main defense against ransomware: if data can be restored, there's no reason to pay the ransom.
+
+**3-2-1 rule**:
+
+- **3** copies of the data
+- **2** different types of storage
+- **1** copy offsite or offline - out of reach of ransomware on the network
+
+Backups are only useful if restoring them works. Test restores regularly.
+
 ## Active Threat Monitoring
 
 ### Threat Intelligence
@@ -373,7 +417,7 @@ Effective cybersecurity defense requires:
 
 - **Early integration**: Implement security from the beginning (shift left)
 - **Appropriate access**: Give users only the access they need (least privilege)
-- **Strong technical controls**: Use encryption, hashing, and permissions appropriately
+- **Strong technical controls**: Use hashing, encryption, MFA, and backups appropriately
 - **Active monitoring**: Stay informed about current threats and vulnerabilities
 - **Layered approach**: Implement multiple complementary security measures
 - **Organizational commitment**: Build security into company culture and processes
