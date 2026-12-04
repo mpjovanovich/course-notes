@@ -146,8 +146,12 @@ Part I (attack):
 
 Part II (defense):
 
-- [Cyber Defense Strategies](cyberdefense_strategies.html)
+- [Defense in Depth and Security Principles](cyberdefense_principles.html)
+- [Technical Controls](cyberdefense_technical_controls.html)
+- [People, Monitoring, and Response](cyberdefense_people_and_response.html)
 - Intro assignments
+
+<!-- Original single-page version, kept for reference: [Cyber Defense Strategies](cyberdefense_strategies.html) -->
 
 ## Module ZZ: Overflow
 
