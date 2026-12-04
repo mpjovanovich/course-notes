@@ -38,22 +38,18 @@
         <ul>
           <li><a class="toc-home" href="./index.html">INFM109 Home</a></li>
           <li>
-            <a href="#cyberdefense-strategies">Cyberdefense Strategies</a>
+            <a href="#cyber-defense-strategies">Cyber Defense Strategies</a>
             <ul>
+              <li>
+                <a href="#layered-security-defense-in-depth"
+                  >Layered Security (Defense in Depth)</a
+                >
+              </li>
               <li>
                 <a href="#security-principles">Security Principles</a>
                 <ul>
                   <li><a href="#shift-left">Shift Left</a></li>
-                  <li>
-                    <a href="#building-a-security-culture"
-                      >Building a Security Culture</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#principle-of-least-privilege"
-                      >Principle of Least Privilege</a
-                    >
-                  </li>
+                  <li><a href="#secure-by-default">Secure by Default</a></li>
                 </ul>
               </li>
               <li>
@@ -62,47 +58,87 @@
                   <li>
                     <a href="#hashing-and-encryption">Hashing and Encryption</a>
                   </li>
+                  <li><a href="#authentication">Authentication</a></li>
+                  <li><a href="#backups">Backups</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#people-and-process">People and Process</a>
+                <ul>
                   <li>
-                    <a href="#user-and-group-permissions"
-                      >User and Group Permissions</a
+                    <a href="#building-a-security-culture"
+                      >Building a Security Culture</a
                     >
+                  </li>
+                  <li>
+                    <a href="#verification-habits">Verification Habits</a>
                   </li>
                 </ul>
               </li>
               <li>
-                <a href="#active-threat-monitoring">Active Threat Monitoring</a>
+                <a href="#monitoring-and-response">Monitoring and Response</a>
                 <ul>
                   <li>
                     <a href="#threat-intelligence">Threat Intelligence</a>
                   </li>
-                  <li>
-                    <a href="#using-cisa-resources">Using CISA Resources</a>
-                  </li>
                 </ul>
               </li>
               <li>
-                <a href="#implementing-a-comprehensive-defense-strategy"
-                  >Implementing a Comprehensive Defense Strategy</a
+                <a href="#analyzing-a-cisa-security-advisory"
+                  >Analyzing a CISA Security Advisory</a
                 >
                 <ul>
                   <li>
-                    <a href="#layered-security-defense-in-depth"
-                      >Layered Security (Defense in Depth)</a
-                    >
+                    <a href="#continuous-monitoring">Continuous Monitoring</a>
                   </li>
-                  <li>
-                    <a href="#security-monitoring-and-incident-response"
-                      >Security Monitoring and Incident Response</a
-                    >
-                  </li>
+                  <li><a href="#incident-response">Incident Response</a></li>
                 </ul>
+              </li>
+              <li>
+                <a href="#matching-attacks-to-defenses"
+                  >Matching Attacks to Defenses</a
+                >
               </li>
               <li><a href="#key-takeaways">Key Takeaways</a></li>
             </ul>
           </li>
         </ul>
       </div>
-      <h1 id="cyberdefense-strategies">Cyberdefense Strategies</h1>
+      <h1 id="cyber-defense-strategies">Cyber Defense Strategies</h1>
+      <h2 id="layered-security-defense-in-depth">
+        Layered Security (Defense in Depth)
+      </h2>
+      <p>Effective cybersecurity requires multiple layers of protection:</p>
+      <ul>
+        <li>
+          <strong>Physical layer</strong>: Secure facilities, locked server
+          rooms, badge access
+        </li>
+        <li>
+          <strong>Network layer</strong>: Firewalls, intrusion detection
+          systems, network segmentation
+        </li>
+        <li>
+          <strong>System layer</strong>: Antivirus software, system hardening,
+          patch management
+        </li>
+        <li>
+          <strong>Application layer</strong>: Secure coding, input validation,
+          application firewalls
+        </li>
+        <li>
+          <strong>Data layer</strong>: Encryption, access controls, data
+          classification
+        </li>
+        <li>
+          <strong>Human layer</strong>: Security training, awareness programs,
+          clear policies
+        </li>
+      </ul>
+      <p>
+        No single layer is perfect; if one fails, the next should stop the
+        attacker.
+      </p>
       <h2 id="security-principles">Security Principles</h2>
       <h3 id="shift-left">Shift Left</h3>
       <figure>
@@ -120,19 +156,6 @@
         The term &quot;shift left&quot; refers to moving security considerations
         earlier in any process - whether that&#39;s software development, system
         design, or business planning.
-      </p>
-      <h3 id="building-a-security-culture">Building a Security Culture</h3>
-      <p>
-        Technology alone cannot provide complete protection. Organizations must
-        also focus on:
-      </p>
-      <p>
-        <strong>Security awareness training</strong>: Regular education about
-        current threats and best practices <strong>Clear policies</strong>:
-        Well-defined security policies that are communicated and enforced
-        <strong>Incident reporting</strong>: Encouraging employees to report
-        suspicious activities <strong>Continuous improvement</strong>: Regular
-        review and update of security practices
       </p>
       <h4 id="what-does-shift-left-look-like-for-different-it-professions">
         What does &quot;shift left&quot; look like for different IT professions?
@@ -158,6 +181,9 @@
             >Game of Life Application</a
           >
         </p>
+        <figure>
+          <img src="images/dependabot-alert.png" alt="Dependabot alert" />
+        </figure>
         <p>
           <a
             href="https://github.com/mpjovanovich/life_react/security/dependabot/16"
@@ -172,40 +198,6 @@
         <li>Implement security controls during initial setup</li>
         <li>Plan for security monitoring from day one</li>
       </ul>
-      <div class="focusContent note">
-        <p>
-          You may hear the term <strong>application architecture</strong> in the
-          context of a software system. This refers to how all of the pieces
-          that make up the overall application fit together.
-        </p>
-        <p>
-          Some examples of incorporating security at the system architecture
-          level include:
-        </p>
-        <ul>
-          <li>
-            Minimizing the <strong>attack surface</strong> of the applicaition
-            by...
-            <ul>
-              <li>
-                Only <em>exposing</em> (opening up for public Internet
-                communication) parts of the application that need to be open to
-                the public.
-              </li>
-            </ul>
-          </li>
-          <li>
-            Minimizing the <strong>blast radius</strong> by...
-            <ul>
-              <li>
-                Using short lived <em>tokens</em> for authentication, so that
-                any attacker who somehow obtains a compromised authentication
-                token only has a short window to launch an attack.
-              </li>
-            </ul>
-          </li>
-        </ul>
-      </div>
       <p><strong>Business analysts</strong>:</p>
       <ul>
         <li>
@@ -215,7 +207,27 @@
         <li>Include security requirements in initial project specifications</li>
         <li>Consider security implications during business process design</li>
       </ul>
-      <h3 id="principle-of-least-privilege">Principle of Least Privilege</h3>
+      <h3 id="secure-by-default">Secure by Default</h3>
+      <p>
+        <strong>Secure by default</strong> = A system should be safe in its
+        starting configuration. Extra access is turned on deliberately, not
+        turned off as an afterthought.
+      </p>
+      <ul>
+        <li>
+          e.g. A router with a unique printed password vs.
+          &quot;admin/admin&quot; on every device
+        </li>
+      </ul>
+      <p>Three principles, in priority order:</p>
+      <ol>
+        <li>Least privilege</li>
+        <li>Minimize the attack surface</li>
+        <li>Limit the blast radius</li>
+      </ol>
+      <h4 id="1-principle-of-least-privilege">
+        1. Principle of Least Privilege
+      </h4>
       <p>
         <strong>Principle of Least Privilege</strong> = Users and systems should
         be given only the minimum levels of access needed to perform their job
@@ -223,7 +235,10 @@
       </p>
       <p>Examples:</p>
       <ul>
-        <li><em>Role Based Access Control (RBAC)</em></li>
+        <li>
+          <em>Role Based Access Control (RBAC)</em>: e.g. student, instructor,
+          admin roles
+        </li>
         <li>
           UI should not make visible functionality that users of a particular
           role don&#39;t need to see.
@@ -233,6 +248,114 @@
           unauthenticated users, or reroute to login page.
         </li>
         <li>Database admin vs read/write vs readonly user</li>
+      </ul>
+      <h4 id="least-privilege-in-practice-file-permissions">
+        Least Privilege in Practice: File Permissions
+      </h4>
+      <p>
+        File and directory permissions are a fundamental security control that
+        determines who can access what resources.
+      </p>
+      <p><strong>Basic permission types:</strong></p>
+      <ul>
+        <li>
+          <strong>Read (r)</strong>: View file contents or list directory
+          contents
+        </li>
+        <li>
+          <strong>Write (w)</strong>: Modify file contents or create/delete
+          files in directory
+        </li>
+        <li>
+          <strong>Execute (x)</strong>: Run a file as a program or enter a
+          directory
+        </li>
+      </ul>
+      <p>
+        When might we want to make a file read-only? Read/write? Executable?
+      </p>
+      <div class="focusContent demo">
+        <p><strong>Permissions Demonstration</strong></p>
+        <p>
+          The Linux permissions model breaks the permission for each file into
+          three parts:
+        </p>
+        <ul>
+          <li>Owner (first number)</li>
+          <li>Group (second number)</li>
+          <li>Other (third number)</li>
+        </ul>
+        <p>Each number is a sum: read = 4, write = 2, execute = 1.</p>
+        <ul>
+          <li>
+            <code>644</code> = <code>-rw-r--r--</code> (owner read/write,
+            everyone else read)
+          </li>
+          <li>
+            <code>444</code> = <code>-r--r--r--</code> (read-only for everyone)
+          </li>
+        </ul>
+        <p>
+          Windows also has the concept of &quot;read-only&quot; files. We can
+          check if a file is read-only by right clicking on it and selecting
+          &quot;properties&quot;.
+        </p>
+        <pre
+          class="shiki shiki-themes one-light one-dark-pro"
+          style="
+            background-color: #fafafa;
+            --shiki-dark-bg: #282c34;
+            color: #383a42;
+            --shiki-dark: #abb2bf;
+          "
+          tabindex="0"
+        ><code><span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Create a sample file and check its permissions</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "Sensitive company information"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> > </span><span style="color:#50A14F;--shiki-dark:#98C379">sensitive.txt</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">ls</span><span style="color:#986801;--shiki-dark:#D19A66"> -l</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Make the file read-only for everyone</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">chmod</span><span style="color:#986801;--shiki-dark:#D19A66"> 444</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">ls</span><span style="color:#986801;--shiki-dark:#D19A66"> -l</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Try to modify the file - this should fail</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "Additional data"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> >> </span><span style="color:#50A14F;--shiki-dark:#98C379">sensitive.txt</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Restore write permissions to demonstrate the concept</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">chmod</span><span style="color:#986801;--shiki-dark:#D19A66"> 644</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "Additional data"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> >> </span><span style="color:#50A14F;--shiki-dark:#98C379">sensitive.txt</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">cat</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span></code></pre>
+        <p>
+          <strong>Key takeaway</strong>: Proper permissions prevent unauthorized
+          access and modifications to critical files.
+        </p>
+      </div>
+      <h4 id="2-minimize-the-attack-surface">2. Minimize the Attack Surface</h4>
+      <p>
+        <strong>Attack surface</strong> = Every point where an attacker could
+        try to get into a system.
+      </p>
+      <ul>
+        <li>
+          Only <em>expose</em> (open to the public Internet) parts of an
+          application that need to be public
+        </li>
+        <li>Turn off unused features and services</li>
+        <li>Uninstall unneeded software</li>
+      </ul>
+      <h4 id="3-limit-the-blast-radius">3. Limit the Blast Radius</h4>
+      <p>
+        <strong>Blast radius</strong> = How much damage an attacker can do once
+        one piece of a system is compromised.
+      </p>
+      <ul>
+        <li>
+          Short-lived authentication <em>tokens</em>: a stolen token is only
+          useful for a short window
+        </li>
+        <li>
+          <em>Network segmentation</em>: a compromised office laptop can&#39;t
+          reach the payroll database
+        </li>
       </ul>
       <h2 id="technical-controls">Technical Controls</h2>
       <h3 id="hashing-and-encryption">Hashing and Encryption</h3>
@@ -271,8 +394,8 @@
       </p>
       <p>
         <strong>How it works</strong>: Converts data into a fixed-length string
-        (hash) that uniquely represents the original data. The process cannot be
-        reversed.
+        (hash) that is effectively unique to the original data. The process
+        cannot be reversed.
       </p>
       <p><strong>Use cases</strong>:</p>
       <ul>
@@ -281,6 +404,13 @@
         <li>Digital signatures</li>
         <li>Detecting unauthorized changes to data</li>
       </ul>
+      <div class="focusContent note">
+        <p>
+          Recall the Have I Been Pwned password checker. It never sends your
+          password over the Internet - only the first few characters of its
+          hash.
+        </p>
+      </div>
       <div class="focusContent demo">
         <p><strong>Hashing Demonstration</strong></p>
         <pre
@@ -300,13 +430,18 @@
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">md5sum</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1.txt</span></span>
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">md5sum</span><span style="color:#50A14F;--shiki-dark:#98C379"> file2.txt</span></span>
 <span class="line"></span>
-<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Show that even identical files produce identical hashes</span></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Show that identical files produce identical hashes</span></span>
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">cp</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1.txt</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1_copy.txt</span></span>
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">md5sum</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1.txt</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1_copy.txt</span></span></code></pre>
         <p>
           <strong>Key takeaway</strong>: Even tiny changes in data produce
           completely different hashes, making it easy to detect if data has been
           modified.
+        </p>
+        <p>
+          *MD5 is fine for a demo, but too weak for storing passwords. Real
+          systems use slow hashing algorithms designed for passwords (e.g.
+          bcrypt).
         </p>
       </div>
       <h4 id="encryption">Encryption</h4>
@@ -319,12 +454,19 @@
         unreadable data (ciphertext) using a key. The process can be reversed
         with the correct key.
       </p>
-      <p><strong>Use cases</strong>:</p>
+      <p><strong>Data at rest</strong> (stored):</p>
       <ul>
-        <li>Protecting sensitive files on disk</li>
-        <li>Securing data transmitted over networks</li>
-        <li>Protecting backups and archives</li>
-        <li>Securing communications (email, messaging)</li>
+        <li>Sensitive files on disk</li>
+        <li>Full-device encryption on laptops and phones</li>
+        <li>Backups and archives</li>
+      </ul>
+      <p><strong>Data in transit</strong> (moving across a network):</p>
+      <ul>
+        <li>
+          HTTPS (the padlock in the browser) - defends against man-in-the-middle
+          attacks
+        </li>
+        <li>Encrypted email and messaging</li>
       </ul>
       <div class="focusContent demo">
         <p><strong>Encryption Demonstration</strong></p>
@@ -357,222 +499,164 @@
           without the proper key, but it&#39;s reversible.
         </p>
       </div>
-      <h4 id="digital-signatures">Digital Signatures</h4>
+      <h4 id="signed-tokens">Signed Tokens</h4>
       <p>
-        <strong>Digital signatures</strong> are a way to verify the authenticity
-        of data - whether the data was created by the person or entity that
-        claims to have created it.
+        A <strong>signed token</strong> is a small piece of data the server
+        gives the browser after login (e.g.
+        <code>&quot;admin&quot;: false</code>). It is
+        <strong>not hidden</strong> - anyone can read it. It is
+        <strong>tamper-evident</strong> - nobody can change it without getting
+        caught.
       </p>
-      <p>
-        <strong>Tokens</strong> are a way to pass data between the client (web
-        browser) and server (web application). The token is essentially a
-        message that has a tampering detection mechanism built in.
-      </p>
-      <p>
-        Imagine that you have a website that requires a login. Here&#39;s how it
-        works:
-      </p>
+      <p>How? It&#39;s just hashing with a secret ingredient:</p>
       <ol>
-        <li>User logs in with username and password</li>
         <li>
-          Server creates a token with user information (like roles and
-          permissions)
+          The server hashes the token
+          <strong>plus a secret only it knows</strong>. The result is the
+          <strong>signature</strong>.
         </li>
         <li>
-          Server <strong>signs</strong> the token (creates a hash using its own
-          secret key)
+          The browser sends the token and signature back with every request.
         </li>
         <li>
-          Client stores the token and sends it back to the server every time
-          that it requests a page from the site
-        </li>
-        <li>
-          Server verifies the signature to ensure the token hasn&#39;t been
-          tampered with
+          The server re-does the hash. If it doesn&#39;t match the signature,
+          the token was changed and is rejected.
         </li>
       </ol>
-      <p>
-        The server might then, as with Role Based Access Control, check the
-        token to see if the user has the appropriate permissions to access the
-        requested page.
-      </p>
-      <p>
-        <strong>Key point</strong>: Only the server with the secret key can
-        create a valid signature and check whether its original contents have
-        been tampered with.
-      </p>
-      <div class="focusContent exercise">
-        <p><strong>Daily Quiz 1: JSON Web Tokens</strong></p>
-        <p>
-          In this exercise we will visit <a href="https://jwt.io">jwt.io</a>. We
-          will create a JWT token and see how tampering detection works.
-        </p>
-        <ol>
-          <li>
-            On the &quot;JWT Encoder&quot; tab, enter the following information
-            into the &quot;Payload&quot; area:
-          </li>
-        </ol>
-        <pre
-          class="shiki shiki-themes one-light one-dark-pro"
-          style="
-            background-color: #fafafa;
-            --shiki-dark-bg: #282c34;
-            color: #383a42;
-            --shiki-dark: #abb2bf;
-          "
-          tabindex="0"
-        ><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
-<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  "id"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"123"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
-<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  "name"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"Awesome User"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
-<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  "admin"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#0184BC;--shiki-dark:#D19A66">false</span></span>
-<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre>
-        <p>
-          Copy the text from the &quot;JSON WEB TOKEN&quot; area on the right.
-          This is the signed token that was generated with the server&#39;s
-          secret key in the &quot;SECRET&quot; area.
-        </p>
-        <ol start="2">
-          <li>
-            On the &quot;JWT Decoder&quot; tab, paste the token you copied in
-            the previous step into the text area. You should see the three
-            fields from step 1.
-          </li>
-        </ol>
-        <p>
-          What this is showing is that the client can send this token to the
-          server, and it can both reassemble the original information and tell
-          that nothing has been changed. We see the message &quot;Signature
-          Verified&quot;.
-        </p>
+      <div class="focusContent demo">
         <figure>
-          <img src="images/jwt_verified.png" alt="JWT Verified" />
+          <img src="images/jwt_verified.png" alt="JWT with a valid signature" />
+          <figcaption>The original token: "Signature Verified"</figcaption>
         </figure>
-        <p><em>Take a screenshot of this section.</em></p>
-        <ol start="3">
-          <li>
-            Now let&#39;s try to tamper with the token. Even though the text
-            from the original token isn&#39;t human readable by default,
-            it&#39;s very easy to see the information in plaintext using tools
-            like
-            <a href="https://emn178.github.io/online-tools/base64_decode.html"
-              >this one</a
-            >.
-          </li>
-        </ol>
-        <p>
-          The snippet below is an altered version of the original token that
-          sets the
-          <code>admin</code> field to <code>true</code>. This represents a
-          malicious user trying to gain elevated privileges.
-        </p>
-        <p>
-          Copy and paste this into the &quot;JSON WEB TOKEN&quot; area on the
-          &quot;JWT Decoder&quot; tab.
-        </p>
-        <pre
-          class="shiki shiki-themes one-light one-dark-pro"
-          style="
-            background-color: #fafafa;
-            --shiki-dark-bg: #282c34;
-            color: #383a42;
-            --shiki-dark: #abb2bf;
-          "
-          tabindex="0"
-        ><code><span class="line"><span>eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEyMyIsIm5hbWUiOiJBd2Vzb21lIFVzZXIiLCJhZG1pbiI6dHJ1ZX0._tStqR0CWzn2KzGKA-NGyJGIN92dasCzQoarfR4mEnE</span></span></code></pre>
-        <p>
-          Note that the &quot;DECODED PAYLOAD&quot; section shows the tampered
-          information; however the &quot;Signature Verified&quot; message is now
-          &quot;Invalid Signature&quot;.
-        </p>
-        <p>
-          This is because the web server again uses its secret key to verify the
-          signature. It can tell that the information, when hashed with its
-          secret key, does not match the signature in the token. Even a tiny
-          change to the data creates a completely different hash, just like we
-          saw in our earlier hashing demonstration.
-        </p>
         <figure>
-          <img src="images/jwt_tampered.png" alt="JWT Tampered" />
+          <img
+            src="images/jwt_tampered.png"
+            alt="JWT with an invalid signature"
+          />
+          <figcaption>
+            The same token with "admin" changed to true: "Invalid Signature"
+          </figcaption>
         </figure>
-        <p><em>Take a screenshot of this section.</em></p>
+        <!--
+
+Optional live demo on jwt.io:
+1. Encoder tab: payload {"id": "123", "name": "Awesome User", "admin": false}
+2. Decoder tab: paste the generated token -> "Signature Verified"
+3. Decoder tab: paste the tampered token below (admin = true) -> "Invalid Signature"
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEyMyIsIm5hbWUiOiJBd2Vzb21lIFVzZXIiLCJhZG1pbiI6dHJ1ZX0._tStqR0CWzn2KzGKA-NGyJGIN92dasCzQoarfR4mEnE
+
+-->
+        <p><strong>Key takeaway</strong>:</p>
+        <p>
+          Think of a tamper-evident seal on a medicine bottle. You can read the
+          label, but if anyone opens the bottle, the broken seal shows it. An
+          attacker can change <code>&quot;admin&quot;: false</code> to
+          <code>true</code> and even hash it again, but without the server&#39;s
+          secret they can&#39;t produce a signature that matches.
+        </p>
       </div>
-      <h3 id="user-and-group-permissions">User and Group Permissions</h3>
+      <h3 id="authentication">Authentication</h3>
+      <h4 id="multi-factor-authentication-mfa">
+        Multi-Factor Authentication (MFA)
+      </h4>
       <p>
-        File and directory permissions are a fundamental security control that
-        determines who can access what resources.
+        <strong>Multi-factor authentication</strong> = Requiring two or more
+        types of proof to log in:
       </p>
-      <h4 id="basic-permission-types">Basic permission types:</h4>
+      <ul>
+        <li>Something you know (password)</li>
+        <li>Something you have (phone, security key)</li>
+        <li>Something you are (fingerprint, face)</li>
+      </ul>
+      <p>A stolen password alone is no longer enough.</p>
       <ul>
         <li>
-          <strong>Read (r)</strong>: View file contents or list directory
-          contents
+          Authenticator apps and security keys are stronger than SMS codes,
+          which can be stolen by <em>SIM swapping</em> (tricking a phone carrier
+          into moving your number to the attacker&#39;s phone).
         </li>
+      </ul>
+      <h4 id="password-managers">Password Managers</h4>
+      <ul>
+        <li>Generate and store a unique, strong password for every account</li>
         <li>
-          <strong>Write (w)</strong>: Modify file contents or create/delete
-          files in directory
+          One breached site doesn&#39;t unlock your other accounts (<em
+            >credential stuffing</em
+          >)
         </li>
+        <li>Only one master password to remember</li>
+      </ul>
+      <h3 id="backups">Backups</h3>
+      <p>
+        Backups are the main defense against ransomware: if data can be
+        restored, there&#39;s no reason to pay the ransom.
+      </p>
+      <p><strong>3-2-1 rule</strong>:</p>
+      <ul>
+        <li><strong>3</strong> copies of the data</li>
+        <li><strong>2</strong> different types of storage</li>
         <li>
-          <strong>Execute (x)</strong>: Run a file as a program or enter a
-          directory
+          <strong>1</strong> copy offsite or offline - out of reach of
+          ransomware on the network
         </li>
       </ul>
       <p>
-        When might we want to make a file read-only? Read/write? Executable?
+        Backups are only useful if restoring them works. Test restores
+        regularly.
       </p>
-      <div class="focusContent demo">
-        <p><strong>Permissions Demonstration</strong></p>
-        <p>
-          The Linux permissions model breaks the permission for each file into
-          three parts:
-        </p>
-        <ul>
-          <li>Owner (first number)</li>
-          <li>Group (second number)</li>
-          <li>Other (third number)</li>
-        </ul>
-        <p>
-          Windows also has the concept of &quot;read-only&quot; files. We can
-          check if a file is read-only by right clicking on it and selecting
-          &quot;properties&quot;.
-        </p>
-        <pre
-          class="shiki shiki-themes one-light one-dark-pro"
-          style="
-            background-color: #fafafa;
-            --shiki-dark-bg: #282c34;
-            color: #383a42;
-            --shiki-dark: #abb2bf;
-          "
-          tabindex="0"
-        ><code><span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Create a sample file and check its permissions</span></span>
-<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "Sensitive company information"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> > </span><span style="color:#50A14F;--shiki-dark:#98C379">sensitive.txt</span></span>
-<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">ls</span><span style="color:#986801;--shiki-dark:#D19A66"> -l</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span>
-<span class="line"></span>
-<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Make the file read-only for everyone</span></span>
-<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">chmod</span><span style="color:#50A14F;--shiki-dark:#98C379"> r--r--r--</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span>
-<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">ls</span><span style="color:#986801;--shiki-dark:#D19A66"> -l</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span>
-<span class="line"></span>
-<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Try to modify the file - this should fail</span></span>
-<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "Additional data"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> >> </span><span style="color:#50A14F;--shiki-dark:#98C379">sensitive.txt</span></span>
-<span class="line"></span>
-<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Restore write permissions to demonstrate the concept</span></span>
-<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">chmod</span><span style="color:#50A14F;--shiki-dark:#98C379"> rw-r--r--</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span>
-<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "Additional data"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> >> </span><span style="color:#50A14F;--shiki-dark:#98C379">sensitive.txt</span></span>
-<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">cat</span><span style="color:#50A14F;--shiki-dark:#98C379"> sensitive.txt</span></span></code></pre>
-        <p>
-          <strong>Key takeaway</strong>: Proper permissions prevent unauthorized
-          access and modifications to critical files.
-        </p>
-      </div>
-      <h2 id="active-threat-monitoring">Active Threat Monitoring</h2>
+      <h2 id="people-and-process">People and Process</h2>
+      <h3 id="building-a-security-culture">Building a Security Culture</h3>
+      <p>
+        Technology alone cannot provide complete protection. Organizations must
+        also focus on:
+      </p>
+      <ul>
+        <li>
+          <strong>Security awareness training</strong>: Regular education about
+          current threats and best practices
+        </li>
+        <li>
+          <strong>Clear policies</strong>: Well-defined security policies that
+          are communicated and enforced
+        </li>
+        <li>
+          <strong>Incident reporting</strong>: Encouraging employees to report
+          suspicious activities
+        </li>
+        <li>
+          <strong>Continuous improvement</strong>: Regular review and update of
+          security practices
+        </li>
+      </ul>
+      <h3 id="verification-habits">Verification Habits</h3>
+      <p>
+        Phishing and deepfakes work by creating urgency and trust. The defense
+        is to slow down and verify.
+      </p>
+      <ul>
+        <li>Hover over links and sender addresses before clicking</li>
+        <li>
+          Be suspicious of urgency, secrecy, or pressure (&quot;wire this today,
+          don&#39;t tell anyone&quot;)
+        </li>
+        <li>
+          Verify unusual requests through a <em>separate, known channel</em> -
+          call the number you already have, not the one in the message
+        </li>
+        <li>
+          Report suspicious messages - one report can protect everyone else who
+          received it
+        </li>
+      </ul>
+      <h2 id="monitoring-and-response">Monitoring and Response</h2>
       <h3 id="threat-intelligence">Threat Intelligence</h3>
       <p>
         <strong>Threat intelligence</strong> = Evidence-based knowledge about
         current and emerging security threats, including their context,
         mechanisms, indicators, implications, and action-oriented advice.
       </p>
-      <h3 id="using-cisa-resources">Using CISA Resources</h3>
+      <h4 id="using-cisa-resources">Using CISA Resources</h4>
       <p>
         The
         <a href="https://www.cisa.gov/news-events/cybersecurity-advisories"
@@ -583,72 +667,79 @@
         provides free threat intelligence and security advisories to help
         organizations stay informed about current threats.
       </p>
+      <h2 id="analyzing-a-cisa-security-advisory">
+        Analyzing a CISA Security Advisory
+      </h2>
       <div class="focusContent exercise">
-        <p><strong>Daily Quiz 2: CISA Advisory Analysis</strong></p>
-        <p>Do this on your own, then we will discuss the answers together.</p>
+        <p><em>This exercise is due in class. We will do it together.</em></p>
+        <p><strong>Check-in: CISA Analysis</strong></p>
+        <figure>
+          <img
+            src="images/french-fridge-hack.jpg"
+            alt="French fridge hack"
+            style="width: 100%; height: auto"
+          />
+        </figure>
         <p>
           Analyze the following advisory:
           <a
-            href="https://www.cisa.gov/news-events/ics-advisories/icsa-25-196-03"
-            >ICS-25-196-03</a
-          >
+            href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03"
+            >ICSA-26-328-03</a
+          >.
         </p>
         <ol>
           <li>
             <p>
-              <strong>Device/System Type</strong>: What kind of device or system
-              is targeted by this vulnerability? (e.g., personal computing
-              devices, corporate computing systems, industrial control systems,
-              etc.)
+              <strong>Device/System type</strong>: What kind of system is
+              affected (e.g., personal computers, corporate systems, industrial
+              control systems), and what kind of business would use it?
             </p>
           </li>
           <li>
             <p>
-              <strong>Vulnerability Description</strong>: What is the actual
-              vulnerability (the problem with the software/device)?
+              <strong>Consequences</strong>: What could an attacker do if they
+              exploit this vulnerability - what might an attack look like for
+              this particular device? (Hint: consider the image above.)
             </p>
           </li>
           <li>
             <p>
-              <strong>Exploit Difficulty</strong>: Which part(s) of the advisory
-              tell us how difficult it would be for an attacker to exploit this
-              vulnerability?
+              <strong>Network access</strong>: Why would the affected devices
+              need to be connected to a network at all (what is the benefit)?
             </p>
           </li>
           <li>
             <p>
-              <strong>Attack Consequences</strong>: What are the potential
-              consequences if this vulnerability is successfully exploited?
+              <strong>Mitigation</strong>: If units have to be connected, how
+              can it be done more safely?
             </p>
           </li>
           <li>
             <p>
-              <strong>Mitigation Strategy</strong>: What is one mitigation
-              strategy listed that could defend against this attack?
+              <strong>CWE</strong>: Which link would I follow to learn more
+              about the general type of weakness behind this vulnerability?
             </p>
           </li>
         </ol>
+        <!--
+
+Answer key
+
+1. Device/System type: An industrial control system: a system manager that controls commercial refrigeration. It's used by businesses like supermarkets and grocery stores. The advisory lists the Commercial Facilities sector.
+2. Consequences: An attacker could make the device run any commands they choose (take control of it). At minimum, they could crash and restart its web server. For this device, that could mean changing refrigeration settings such as temperatures, turning off alarms, or shutting down cooling. The business could then lose stock to spoiled food and face health risks. Accept any reasonable real-world effect on refrigeration.
+3. Network access: The benefit is that a system manager can control the refrigeration units from a central location. Nobody has to go on-site to change settings.
+4. Mitigation: Any one of these:
+
+- Don't connect the device directly to the Internet, so outside attackers can't reach it.
+- Use a VPN for remote access, so only trusted users can connect.
+- Turn on Strict Mode, which adds extra security protections.
+- Update to version 5.5.x once it's released, which fixes the flaw itself.
+
+5. CWE: The CVE link: "View CVE Details" at the bottom of the expanded section, which goes to cve.org.
+
+-->
       </div>
-      <h2 id="implementing-a-comprehensive-defense-strategy">
-        Implementing a Comprehensive Defense Strategy
-      </h2>
-      <h3 id="layered-security-defense-in-depth">
-        Layered Security (Defense in Depth)
-      </h3>
-      <p>Effective cybersecurity requires multiple layers of protection:</p>
-      <p>
-        <strong>Physical layer</strong>: Secure facilities, locked server rooms,
-        badge access <strong>Network layer</strong>: Firewalls, intrusion
-        detection systems, network segmentation <strong>System layer</strong>:
-        Antivirus software, system hardening, patch management
-        <strong>Application layer</strong>: Secure coding, input validation,
-        application firewalls <strong>Data layer</strong>: Encryption, access
-        controls, data classification <strong>Human layer</strong>: Security
-        training, awareness programs, clear policies
-      </p>
-      <h3 id="security-monitoring-and-incident-response">
-        Security Monitoring and Incident Response
-      </h3>
+      <h3 id="continuous-monitoring">Continuous Monitoring</h3>
       <p><strong>Continuous monitoring</strong> is essential because:</p>
       <ul>
         <li>New threats emerge daily</li>
@@ -656,7 +747,7 @@
         <li>Systems and configurations change over time</li>
         <li>Early detection reduces impact</li>
       </ul>
-      <h4 id="key-monitoring-activities">Key monitoring activities:</h4>
+      <p><strong>Key monitoring activities:</strong></p>
       <ul>
         <li>
           <strong>Log analysis</strong>: Review system and security logs for
@@ -667,6 +758,10 @@
           security weaknesses
         </li>
         <li>
+          <strong>Patch management</strong>: Apply updates that fix known
+          vulnerabilities
+        </li>
+        <li>
           <strong>Threat hunting</strong>: Proactive searching for signs of
           compromise
         </li>
@@ -675,6 +770,113 @@
           improvement over time
         </li>
       </ul>
+      <h3 id="incident-response">Incident Response</h3>
+      <p>
+        <strong>Incident response</strong> = The planned process for handling a
+        security breach. The plan is written <em>before</em> an attack, not
+        during one.
+      </p>
+      <ol>
+        <li>
+          <strong>Prepare</strong>: Write the plan, assign roles, keep backups
+          ready
+        </li>
+        <li>
+          <strong>Detect</strong>: Confirm something is wrong and how far it has
+          spread
+        </li>
+        <li>
+          <strong>Contain</strong>: Stop the spread - e.g. disconnect infected
+          machines, disable compromised accounts
+        </li>
+        <li>
+          <strong>Recover</strong>: Remove the threat, restore from backups,
+          return to normal operations
+        </li>
+        <li>
+          <strong>Learn</strong>: Review what happened and fix the gap that
+          allowed it
+        </li>
+      </ol>
+      <h2 id="matching-attacks-to-defenses">Matching Attacks to Defenses</h2>
+      <div class="focusContent exercise">
+        <p><strong>Check-in: Attacks and Defenses</strong></p>
+        <p>
+          <em>This exercise is due in class, prior to leaving.</em> You will do
+          this on your own, but feel free to ask questions - if you don&#39;t
+          know then other probably have questions as well.
+        </p>
+        <p>
+          Match each attack to the defense that best stops it. Each letter is
+          used once.
+        </p>
+        <p><strong>Attacks</strong></p>
+        <ol>
+          <li>
+            Ransomware encrypts every file on a company&#39;s file server.
+          </li>
+          <li>
+            An attacker on public coffee shop Wi-Fi reads the traffic between
+            users and the websites they visit.
+          </li>
+          <li>
+            An employee enters their password on a fake login page, and the
+            attacker now has the correct password.
+          </li>
+          <li>
+            A password leaked in one site&#39;s data breach is tried on the same
+            user&#39;s email, bank, and work accounts.
+          </li>
+          <li>
+            The &quot;CEO&quot; appears on a video call and urgently asks the
+            finance team to wire money to a new account.
+          </li>
+          <li>
+            A customer support employee downloads the entire customer database
+            before quitting.
+          </li>
+          <li>
+            A user edits their login token to change
+            <code>&quot;admin&quot;: false</code> to
+            <code>&quot;admin&quot;: true</code>.
+          </li>
+          <li>
+            An attacker breaks in through an old file-sharing service that
+            nobody at the company uses anymore.
+          </li>
+          <li>
+            An attacker types <code>1&#39; OR 1=1-- -</code> into a search box
+            and gets back every user in the database.
+          </li>
+        </ol>
+        <p><strong>Defenses</strong></p>
+        <ul>
+          <li>A. Least privilege</li>
+          <li>B. Backups following the 3-2-1 rule</li>
+          <li>C. Signed tokens</li>
+          <li>D. HTTPS (encryption in transit)</li>
+          <li>E. Password manager</li>
+          <li>F. Minimize the attack surface</li>
+          <li>G. Multi-factor authentication</li>
+          <li>H. Input validation</li>
+          <li>I. Verify through a separate, known channel</li>
+        </ul>
+        <!--
+
+Answer key
+
+1. B - Restore from backups; an offline copy is out of the ransomware's reach.
+2. D - HTTPS encrypts the traffic, so the attacker in the middle can't read it.
+3. G - The password alone isn't enough without the second factor.
+4. E - A unique password for every account means one breach doesn't unlock the others.
+5. I - Call the CEO back at a known number before sending money.
+6. A - A support role shouldn't have access to export the whole database.
+7. C - The server's signature check fails, so the tampered token is rejected.
+8. F - A service that isn't running can't be attacked.
+9. H - Validating input (and using parameterized queries) stops the injected SQL from running.
+
+-->
+      </div>
       <h2 id="key-takeaways">Key Takeaways</h2>
       <p>Effective cybersecurity defense requires:</p>
       <ul>
@@ -687,12 +889,16 @@
           need (least privilege)
         </li>
         <li>
-          <strong>Strong technical controls</strong>: Use encryption, hashing,
-          and permissions appropriately
+          <strong>Strong technical controls</strong>: Use hashing, encryption,
+          MFA, and backups appropriately
         </li>
         <li>
           <strong>Active monitoring</strong>: Stay informed about current
           threats and vulnerabilities
+        </li>
+        <li>
+          <strong>Prepared response</strong>: Have an incident response plan
+          before you need it
         </li>
         <li>
           <strong>Layered approach</strong>: Implement multiple complementary

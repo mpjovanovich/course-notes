@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>INFM109: Technical Controls</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./../assets/images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./../assets/images/favicon-16x16.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="./../assets/scripts/code_snippets.js" defer></script>
+    <script src="./../assets/scripts/focus_content.js" defer></script>
+    <script src="./../assets/scripts/table_of_contents.js" defer></script>
+    <script src="./../assets/scripts/presentation_mode.js" defer></script>
+
+    <!-- Bootstrap / Sass -->
+    <link rel="stylesheet" href="./../assets/css/styles.css" />
+    <link rel="stylesheet" href="./../assets/css/bootstrap-icons.css" />
+    <script src="./../assets/scripts/bootstrap.bundle.min.js" defer></script>
+  </head>
+  <body class="bg-light">
+    <div class="content-wrapper">
+      <div class="toc">
+        <ul>
+          <li><a class="toc-home" href="./index.html">INFM109 Home</a></li>
+          <li>
+            <a href="#technical-controls">Technical Controls</a>
+            <ul>
+              <li>
+                <a href="#hashing-vs-encryption">Hashing vs. Encryption</a>
+              </li>
+              <li><a href="#hashing">Hashing</a></li>
+              <li><a href="#encryption">Encryption</a></li>
+              <li><a href="#signed-tokens">Signed Tokens</a></li>
+              <li>
+                <a href="#authentication">Authentication</a>
+                <ul>
+                  <li>
+                    <a href="#multi-factor-authentication-mfa"
+                      >Multi-Factor Authentication (MFA)</a
+                    >
+                  </li>
+                  <li><a href="#password-managers">Password Managers</a></li>
+                </ul>
+              </li>
+              <li><a href="#backups">Backups</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <h1 id="technical-controls">Technical Controls</h1>
+      <p>
+        These controls make up most of the network, system, application, and
+        data layers of a defense in depth strategy.
+      </p>
+      <h2 id="hashing-vs-encryption">Hashing vs. Encryption</h2>
+      <p>
+        Two fundamental cryptographic technologies that serve different purposes
+        in cybersecurity.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Aspect</th>
+            <th>Hashing</th>
+            <th>Encryption</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Purpose</strong></td>
+            <td>Verify integrity</td>
+            <td>Protect confidentiality</td>
+          </tr>
+          <tr>
+            <td><strong>Reversible</strong></td>
+            <td>No</td>
+            <td>Yes (with key)</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2 id="hashing">Hashing</h2>
+      <p>
+        <strong>Purpose</strong>: Verify the integrity of data (ensure it
+        hasn&#39;t been changed).
+      </p>
+      <p>
+        <strong>How it works</strong>: Converts data into a fixed-length string
+        (hash) that is effectively unique to the original data. The process
+        cannot be reversed.
+      </p>
+      <p><strong>Use cases</strong>:</p>
+      <ul>
+        <li>Storing passwords securely</li>
+        <li>Verifying file integrity</li>
+        <li>Digital signatures</li>
+        <li>Detecting unauthorized changes to data</li>
+      </ul>
+      <div class="focusContent note">
+        <p>
+          Recall the Have I Been Pwned password checker. It never sends your
+          password over the Internet - only the first few characters of its
+          hash.
+        </p>
+      </div>
+      <div class="focusContent demo">
+        <p><strong>Hashing Demonstration</strong></p>
+        <pre
+          class="shiki shiki-themes one-light one-dark-pro"
+          style="
+            background-color: #fafafa;
+            --shiki-dark-bg: #282c34;
+            color: #383a42;
+            --shiki-dark: #abb2bf;
+          "
+          tabindex="0"
+        ><code><span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Create two files with very similar content</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "Data to be hashed."</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> > </span><span style="color:#50A14F;--shiki-dark:#98C379">file1.txt</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "data to be hashed."</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> > </span><span style="color:#50A14F;--shiki-dark:#98C379">file2.txt</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Generate MD5 hashes - note how different they are</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">md5sum</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1.txt</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">md5sum</span><span style="color:#50A14F;--shiki-dark:#98C379"> file2.txt</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Show that identical files produce identical hashes</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">cp</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1.txt</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1_copy.txt</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">md5sum</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1.txt</span><span style="color:#50A14F;--shiki-dark:#98C379"> file1_copy.txt</span></span></code></pre>
+        <p>
+          <strong>Key takeaway</strong>: Even tiny changes in data produce
+          completely different hashes, making it easy to detect if data has been
+          modified.
+        </p>
+        <p>
+          *MD5 is fine for a demo, but too weak for storing passwords. Real
+          systems use slow hashing algorithms designed for passwords (e.g.
+          bcrypt).
+        </p>
+      </div>
+      <h2 id="encryption">Encryption</h2>
+      <p>
+        <strong>Purpose</strong>: Protect data from unauthorized viewers during
+        storage or transmission.
+      </p>
+      <p>
+        <strong>How it works</strong>: Converts readable data (plaintext) into
+        unreadable data (ciphertext) using a key. The process can be reversed
+        with the correct key.
+      </p>
+      <p><strong>Data at rest</strong> (stored):</p>
+      <ul>
+        <li>Sensitive files on disk</li>
+        <li>Full-device encryption on laptops and phones</li>
+        <li>Backups and archives</li>
+      </ul>
+      <p><strong>Data in transit</strong> (moving across a network):</p>
+      <ul>
+        <li>
+          HTTPS (the padlock in the browser) - defends against man-in-the-middle
+          attacks
+        </li>
+        <li>Encrypted email and messaging</li>
+      </ul>
+      <div class="focusContent demo">
+        <p><strong>Encryption Demonstration</strong></p>
+        <pre
+          class="shiki shiki-themes one-light one-dark-pro"
+          style="
+            background-color: #fafafa;
+            --shiki-dark-bg: #282c34;
+            color: #383a42;
+            --shiki-dark: #abb2bf;
+          "
+          tabindex="0"
+        ><code><span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Create a sample file</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">echo</span><span style="color:#50A14F;--shiki-dark:#98C379"> "This is confidential data."</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> > </span><span style="color:#50A14F;--shiki-dark:#98C379">confidential.txt</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Encrypt the file using GPG</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">gpg</span><span style="color:#986801;--shiki-dark:#D19A66"> -c</span><span style="color:#50A14F;--shiki-dark:#98C379"> confidential.txt</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Remove the original unencrypted file</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">rm</span><span style="color:#50A14F;--shiki-dark:#98C379"> confidential.txt</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Show that the encrypted file is unreadable</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">cat</span><span style="color:#50A14F;--shiki-dark:#98C379"> confidential.txt.gpg</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># Decrypt the file back to readable format</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">gpg</span><span style="color:#986801;--shiki-dark:#D19A66"> -o</span><span style="color:#50A14F;--shiki-dark:#98C379"> confidential.txt</span><span style="color:#986801;--shiki-dark:#D19A66"> -d</span><span style="color:#50A14F;--shiki-dark:#98C379"> confidential.txt.gpg</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">cat</span><span style="color:#50A14F;--shiki-dark:#98C379"> confidential.txt</span></span></code></pre>
+        <p>
+          <strong>Key takeaway</strong>: Encryption makes data unreadable
+          without the proper key, but it&#39;s reversible.
+        </p>
+      </div>
+      <h2 id="signed-tokens">Signed Tokens</h2>
+      <p>
+        A <strong>signed token</strong> is a small piece of data the server
+        gives the browser after login (e.g.
+        <code>&quot;admin&quot;: false</code>). It is
+        <strong>not hidden</strong> - anyone can read it. It is
+        <strong>tamper-evident</strong> - nobody can change it without getting
+        caught.
+      </p>
+      <p>How? It&#39;s just hashing with a secret ingredient:</p>
+      <ol>
+        <li>
+          The server hashes the token
+          <strong>plus a secret only it knows</strong>. The result is the
+          <strong>signature</strong>.
+        </li>
+        <li>
+          The browser sends the token and signature back with every request.
+        </li>
+        <li>
+          The server re-does the hash. If it doesn&#39;t match the signature,
+          the token was changed and is rejected.
+        </li>
+      </ol>
+      <div class="focusContent demo">
+        <figure>
+          <img src="images/jwt_verified.png" alt="JWT with a valid signature" />
+          <figcaption>The original token: "Signature Verified"</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="images/jwt_tampered.png"
+            alt="JWT with an invalid signature"
+          />
+          <figcaption>
+            The same token with "admin" changed to true: "Invalid Signature"
+          </figcaption>
+        </figure>
+        <!--
+
+Optional live demo on jwt.io:
+1. Encoder tab: payload {"id": "123", "name": "Awesome User", "admin": false}
+2. Decoder tab: paste the generated token -> "Signature Verified"
+3. Decoder tab: paste the tampered token below (admin = true) -> "Invalid Signature"
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEyMyIsIm5hbWUiOiJBd2Vzb21lIFVzZXIiLCJhZG1pbiI6dHJ1ZX0._tStqR0CWzn2KzGKA-NGyJGIN92dasCzQoarfR4mEnE
+
+-->
+        <p><strong>Key takeaway</strong>:</p>
+        <p>
+          Think of a tamper-evident seal on a medicine bottle. You can read the
+          label, but if anyone opens the bottle, the broken seal shows it. An
+          attacker can change <code>&quot;admin&quot;: false</code> to
+          <code>true</code> and even hash it again, but without the server&#39;s
+          secret they can&#39;t produce a signature that matches.
+        </p>
+      </div>
+      <h2 id="authentication">Authentication</h2>
+      <h3 id="multi-factor-authentication-mfa">
+        Multi-Factor Authentication (MFA)
+      </h3>
+      <p>
+        <strong>Multi-factor authentication</strong> = Requiring two or more
+        types of proof to log in:
+      </p>
+      <ul>
+        <li>Something you know (password)</li>
+        <li>Something you have (phone, security key)</li>
+        <li>Something you are (fingerprint, face)</li>
+      </ul>
+      <p>A stolen password alone is no longer enough.</p>
+      <ul>
+        <li>
+          Authenticator apps and security keys are stronger than SMS codes,
+          which can be stolen by <em>SIM swapping</em> (tricking a phone carrier
+          into moving your number to the attacker&#39;s phone).
+        </li>
+      </ul>
+      <h3 id="password-managers">Password Managers</h3>
+      <ul>
+        <li>Generate and store a unique, strong password for every account</li>
+        <li>
+          One breached site doesn&#39;t unlock your other accounts (<em
+            >credential stuffing</em
+          >)
+        </li>
+        <li>Only one master password to remember</li>
+      </ul>
+      <h2 id="backups">Backups</h2>
+      <p>
+        Backups are the main defense against ransomware: if data can be
+        restored, there&#39;s no reason to pay the ransom.
+      </p>
+      <p><strong>3-2-1 rule</strong>:</p>
+      <ul>
+        <li><strong>3</strong> copies of the data</li>
+        <li><strong>2</strong> different types of storage</li>
+        <li>
+          <strong>1</strong> copy offsite or offline - out of reach of
+          ransomware on the network
+        </li>
+      </ul>
+      <p>
+        Backups are only useful if restoring them works. Test restores
+        regularly.
+      </p>
+    </div>
+  </body>
+</html>
