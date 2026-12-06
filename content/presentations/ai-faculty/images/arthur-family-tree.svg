@@ -1,81 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="980" viewBox="0 0 680 490" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1860" height="800" viewBox="0 0 930 400" role="img">
 <title>King Arthur's purported family tree in Tennyson's Idylls of the King</title>
-<desc>Gorlois and Ygerne are parents of Bellicent, who marries Lot and has Gawain, Gareth and Modred. Ygerne later marries Uther, and their son Arthur marries Guinevere. Arthur is fostered by Sir Anton, whose son is Sir Kay.</desc>
-<rect x="0" y="0" width="680" height="490" fill="#FFFFFF"/>
+<desc>Gorlois, Prince of Tintagil, and Ygerne are parents of Bellicent, Queen of Orkney, who marries Lot, King of Orkney, and has Gawain, Gareth and Modred. Ygerne later marries Uther, King of Britain; Arthur's descent from them is disputed in the poem. Arthur, King of Britain, marries Guinevere, the only daughter of Leodogran, King of Cameliard. Sir Anton, an old knight and friend of Uther, is Arthur's foster father.</desc>
+<rect x="0" y="0" width="930" height="400" fill="#FFFFFF"/>
 <g stroke="#888780" stroke-width="1.5" fill="none">
-<line x1="180" y1="58" x2="270" y2="58"/>
-<line x1="410" y1="58" x2="500" y2="58"/>
-<line x1="225" y1="58" x2="225" y2="130"/>
-<line x1="455" y1="58" x2="455" y2="130"/>
-<line x1="130" y1="158" x2="150" y2="158"/>
-<line x1="140" y1="158" x2="140" y2="215"/>
+<line x1="190" y1="58" x2="250" y2="58"/>
+<line x1="380" y1="58" x2="460" y2="58"/>
+<line x1="220" y1="58" x2="220" y2="130"/>
+<line x1="120" y1="158" x2="145" y2="158"/>
+<line x1="132" y1="158" x2="132" y2="215"/>
 <line x1="70" y1="215" x2="300" y2="215"/>
 <line x1="70" y1="215" x2="70" y2="240"/>
 <line x1="185" y1="215" x2="185" y2="240"/>
 <line x1="300" y1="215" x2="300" y2="240"/>
-<line x1="530" y1="158" x2="555" y2="158"/>
-<line x1="455" y1="296" x2="455" y2="340"/>
-<line x1="455" y1="186" x2="455" y2="240" stroke-dasharray="5 4"/>
+<line x1="495" y1="158" x2="622" y2="158"/>
+<line x1="685" y1="86" x2="685" y2="130"/>
+<line x1="420" y1="58" x2="420" y2="130" stroke-width="2.5" stroke-dasharray="1.5 5" stroke-linecap="round"/>
+<path d="M845 86 L845 215 L470 215 L470 186" stroke-dasharray="6 4"/>
 </g>
 <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
-<rect x="40" y="30" width="140" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
-<text x="110" y="55" font-size="14" font-weight="bold" fill="#085041">Gorlois</text>
-<text x="110" y="72" font-size="12" fill="#0F6E56">Duke of Tintagel</text>
+<rect x="60" y="30" width="130" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="125" y="55" font-size="14" font-weight="bold" fill="#085041">Gorlois</text>
+<text x="125" y="72" font-size="12" fill="#0F6E56">Prince of Tintagil</text>
 
-<rect x="270" y="30" width="140" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
-<text x="340" y="55" font-size="14" font-weight="bold" fill="#085041">Ygerne</text>
-<text x="340" y="72" font-size="12" fill="#0F6E56">Queen</text>
+<rect x="250" y="30" width="130" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="315" y="55" font-size="14" font-weight="bold" fill="#085041">Ygerne</text>
+<text x="315" y="72" font-size="12" fill="#0F6E56">Queen of Britain</text>
 
-<rect x="500" y="30" width="140" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
-<text x="570" y="55" font-size="14" font-weight="bold" fill="#3C3489">Uther</text>
-<text x="570" y="72" font-size="12" fill="#534AB7">Pendragon, king</text>
+<rect x="460" y="30" width="130" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="525" y="55" font-size="14" font-weight="bold" fill="#3C3489">Uther</text>
+<text x="525" y="72" font-size="12" fill="#534AB7">King of Britain</text>
 
-<rect x="20" y="130" width="110" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
-<text x="75" y="155" font-size="14" font-weight="bold" fill="#085041">Lot</text>
-<text x="75" y="172" font-size="12" fill="#0F6E56">Orkney</text>
+<rect x="620" y="30" width="130" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="685" y="55" font-size="14" font-weight="bold" fill="#444441">Leodogran</text>
+<text x="685" y="72" font-size="12" fill="#5F5E5A">King of Cameliard</text>
 
-<rect x="150" y="130" width="150" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
-<text x="225" y="155" font-size="14" font-weight="bold" fill="#085041">Bellicent</text>
-<text x="225" y="172" font-size="12" fill="#0F6E56">Queen of Orkney</text>
+<rect x="780" y="30" width="130" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="845" y="55" font-size="14" font-weight="bold" fill="#444441">Sir Anton</text>
+<text x="845" y="72" font-size="12" fill="#5F5E5A">Foster father</text>
 
-<rect x="380" y="130" width="150" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
-<text x="455" y="155" font-size="14" font-weight="bold" fill="#3C3489">Arthur</text>
-<text x="455" y="172" font-size="12" fill="#534AB7">Parentage disputed</text>
+<rect x="5" y="130" width="115" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="62.5" y="155" font-size="14" font-weight="bold" fill="#085041">Lot</text>
+<text x="62.5" y="172" font-size="12" fill="#0F6E56">King of Orkney</text>
 
-<rect x="555" y="130" width="110" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
-<text x="610" y="155" font-size="14" font-weight="bold" fill="#444441">Guinevere</text>
-<text x="610" y="172" font-size="12" fill="#5F5E5A">Cameliard</text>
+<rect x="145" y="130" width="150" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="220" y="155" font-size="14" font-weight="bold" fill="#085041">Bellicent</text>
+<text x="220" y="172" font-size="12" fill="#0F6E56">Queen of Orkney</text>
+
+<rect x="345" y="130" width="150" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="420" y="155" font-size="14" font-weight="bold" fill="#3C3489">Arthur</text>
+<text x="420" y="172" font-size="12" fill="#534AB7">King of Britain</text>
+
+<rect x="622" y="130" width="125" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="684.5" y="155" font-size="14" font-weight="bold" fill="#444441">Guinevere</text>
+<text x="684.5" y="172" font-size="12" fill="#5F5E5A">Queen of Britain</text>
 
 <rect x="20" y="240" width="100" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
-<text x="70" y="265" font-size="14" font-weight="bold" fill="#085041">Gawain</text>
-<text x="70" y="282" font-size="12" fill="#0F6E56">Nephew</text>
+<text x="70" y="273" font-size="14" font-weight="bold" fill="#085041">Sir Gawain</text>
 
 <rect x="135" y="240" width="100" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
-<text x="185" y="265" font-size="14" font-weight="bold" fill="#085041">Gareth</text>
-<text x="185" y="282" font-size="12" fill="#0F6E56">Nephew</text>
+<text x="185" y="273" font-size="14" font-weight="bold" fill="#085041">Sir Gareth</text>
 
 <rect x="250" y="240" width="100" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
-<text x="300" y="265" font-size="14" font-weight="bold" fill="#085041">Modred</text>
-<text x="300" y="282" font-size="12" fill="#0F6E56">Traitor</text>
-
-<rect x="390" y="240" width="130" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
-<text x="455" y="265" font-size="14" font-weight="bold" fill="#444441">Sir Anton</text>
-<text x="455" y="282" font-size="12" fill="#5F5E5A">Foster father</text>
-
-<rect x="390" y="340" width="130" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
-<text x="455" y="365" font-size="14" font-weight="bold" fill="#444441">Sir Kay</text>
-<text x="455" y="382" font-size="12" fill="#5F5E5A">Foster brother</text>
+<text x="300" y="273" font-size="14" font-weight="bold" fill="#085041">Sir Modred</text>
 </g>
 <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#444441">
-<rect x="40" y="422" width="12" height="12" rx="2" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
-<text x="60" y="432">Uther and Arthur</text>
-<rect x="190" y="422" width="12" height="12" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
-<text x="210" y="432">Gorlois, Ygerne, Orkney family</text>
-<rect x="430" y="422" width="12" height="12" rx="2" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
-<text x="450" y="432">Cameliard, foster family</text>
-<line x1="40" y1="458" x2="70" y2="458" stroke="#888780" stroke-width="1.5"/>
-<text x="80" y="462">Marriage or descent</text>
-<line x1="240" y1="458" x2="270" y2="458" stroke="#888780" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text x="280" y="462">Fostering</text>
+<rect x="40" y="326" width="12" height="12" rx="2" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="60" y="336">Uther and Arthur</text>
+<rect x="190" y="326" width="12" height="12" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="210" y="336">Gorlois, Ygerne, Orkney family</text>
+<rect x="450" y="326" width="12" height="12" rx="2" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="470" y="336">Guinevere, Leodogran, Anton</text>
+<line x1="40" y1="364" x2="70" y2="364" stroke="#888780" stroke-width="1.5"/>
+<text x="80" y="368">Marriage or descent</text>
+<line x1="250" y1="364" x2="280" y2="364" stroke="#888780" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="290" y="368">Fostering</text>
+<line x1="390" y1="364" x2="420" y2="364" stroke="#888780" stroke-width="2.5" stroke-dasharray="1.5 5" stroke-linecap="round"/>
+<text x="430" y="368">Disputed descent (Arthur's parentage)</text>
 </g>
 </svg>

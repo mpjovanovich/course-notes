@@ -1,99 +1,81 @@
-# Preliminary Outline
+*Note that in presenter view a slide is either:
 
-Based on [notes.md](notes.md). **Reuse** points to existing INFM109 content; **New** still needs to be made.
+- h1 and children under it until h2
+- h2 and all children until next h1 or h2
 
-Practical note: I'll be using presentation mode, which treats every h1 or h2, along with its children, as a "slide". Slides can be as long as they need to, but it's useful to keep most of them fitting on screen.
+For this reason this presentation is not very heirarchical - it's mostly short h2 sections. h3s probably shouldn't even be used
 
-Present from my teaching VM - this will be guaranteed to be up in the state that I need it, and I have access to my drawing tools. I'll need to VPN into it though.
+# Talk title
 
-## 1. How LLMs Generate Text
+Goals
 
-### Prediction, not lookup
+Brief outline or something? very light intro
 
-- Models learn patterns from data; nobody programs in the answers.
-  - **Reuse:** [What is AI? > Classical vs Modern AI](../../../INFM109/what_is_ai.md#classical-vs-modern-ai-a-paradigm-shift)
-- An LLM predicts the next word. It does not retrieve stored facts.
-  - **Reuse:** [Large Language Models > LLMs Are Not Databases](../../../INFM109/large_language_models.md#llms-are-not-databases)
-  - **New:** Reddit microwave forum example (see image)
-- The same prompt can produce different responses.
-  - **New:** temperature and determinism
-- Words are represented by meaning.
-  - **New:** king/queen vector example
+---
 
-### What influences a response
+**BEGIN THEORY PART OF TALK**
 
-- Model selection (straighforward note showing that in some interfaces like Claude you can select the model that you want)
-- Training: [Pre-training](../../../INFM109/large_language_models.md#pre-training) and [Post-training](../../../INFM109/large_language_models.md#post-training-fine-tuning)
-- Instructions and conversation: [The System Prompt](../../../INFM109/large_language_models.md#the-system-prompt) and [Context Window](../../../INFM109/large_language_models.md#context-window) (skip the model size table)
-- **New:** Excalidraw diagram that ties these together
-- **New:** reasoning models use a scratchpad, but are still predicting
+# What is ML?
 
-### Why they fail
+Supporting image
 
-- **New:** compressed concepts overlap (JPEG visual, small-model demo)
-- **New:** uneven capabilities; the model does not know how well it is doing
-- **New:** language as a proxy for experience (fifth-letter demo)
-- **New:** how tool use and scripts work around some of these limits
+## Classic AI
 
-## 2. Prompting Techniques
+No learning - rules are programmed
 
-Demo in [Copilot](https://copilot.cloud.microsoft/), since everyone at Ivy Tech has access.
+## ML
 
-Maybe... Copilot kind of sucks for most of these.
+"Rules" are learned rather than programmed
 
-- Open with the privacy note: everything in context goes to the provider.
-  - **Reuse:** [Embedded AI > Best Practices for Tool Use](../../../INFM109/embedded_ai.md#best-practices-for-tool-use) (Privacy Protection)
-- The model only has its training and what you give it.
-  - **Reuse:** [Prompting and Context > Context](../../../INFM109/prompting_and_context.md#context-what-the-model-can-and-cant-know)
-- Techniques, each explained by how prediction works:
+# Neural Networks
 
-| Technique                                                                                                  | Why it works                                              |
-| ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| [Start a new chat](../../../INFM109/prompting_and_context.md#start-a-new-chat-for-new-tasks)               | Removes unrelated text that would influence the next word |
-| [Set the role or context](../../../INFM109/prompting_and_context.md#set-the-role-or-context)               | Moves the response away from the "average user" default   |
-| [Specify the output format](../../../INFM109/prompting_and_context.md#specify-the-output-format)           | Narrows what a likely response looks like                 |
-| [Use examples](../../../INFM109/prompting_and_context.md#use-examples)                                     | Gives the model a pattern to continue                     |
-| [Request step-by-step reasoning](../../../INFM109/prompting_and_context.md#request-step-by-step-reasoning) | Intermediate results become context for the answer        |
-| [Break large tasks into pieces](../../../INFM109/prompting_and_context.md#break-large-tasks-into-pieces)   | Catches a wrong assumption before the model builds on it  |
+## Biological Inspiration
 
-- **New:** Markdown as a way to give the model structure it can read as text
+## Artificial Neural Networks
 
-## 3. Practical Demos
+**Training** vs **inference** - use character recognition example, as this is easy to visualize
 
-Note that the purpose of this is not to provide recipes; the technologies are changing so rapidly that things might look completely different in a year. Providers will often provide templates like "lesson planning" (which is available in Copilot). I'd advise not being reliant on any of the provider's templates. Once you understand the fundamentals there's much more speed and flexibility if you develop your own workflow.
+## Training
 
-The purpose is to provide inspiration and show what's currently possible.
+## Training Data
 
-### Working with files and tools
+I'm almost sure that there's a Google CoLab set up for this.
 
-- **New:** use a set of files as a temporary knowledge base for planning and iteration
-  - Claude project - prefer Copilot equivalent if possible
-  - Have the files ready, have the prompts ready
-- **New:** build a lesson or assignment alongside an agent
-  - Building a syllabus based on an assignment
-- A harness lets the model act on files, with permission.
-  - **Reuse:** [Embedded AI > Computer Access and Tool Integration](../../../INFM109/embedded_ai.md#computer-access-and-tool-integration) (folder-creation demo)
-  - **New:** redo the demo in Claude Desktop instead of Claude Code
-  - Note that this functionality is already present or is coming to most office productivity software
+I think it's worth covering the general training process here, since it's more straightforward:
 
-### Vibe-coded learning tools
+- A bunch of handwritten letters are the dataset, and it learns to recognize them.
 
-- "Rich Interactive Learning Devices"
-  - [x] King Arthur family tree (images folder)
-    - Exact prompt: "Please determine an appropriate way, based on your capabilities, to show the family tree showing King Arthur's purported lineage as it is described by Tennyson."
-  - It's now feasible to create content that would have previously taken a designer or a software team. I use this to create self-contained html applications.
-  - [x] [Wi-Fi spectrum visualizer](../demos/wifi-interference.html)
-  - [x] [Animated Turing machine](../demos/turing-machine.html)
-    - Include image that I was teaching from prior to this - the scanned page from the book. This shows the drastic contrast ("old" vs "new").
+End result is something that can generalize to input that it hasn't seen: I can write a letter; it's never seen my letter but it can probably figure out what it is. Tumor classification example: it's looking at new tumors and classifying based on old tumors. Put image up of this.
 
-### Quick teaching uses
+What makes today's ML models so powerful and difficult to interpret is the sheer number of parameters (numbers) that affect the outcome. We can look at a linear regression model, which is machine learning, and see how much each feature is weighted (e.g. price of a house by square foot and number of bedrooms). These NNs have billions of parameters; while it's theoretically possible for us to work out the result by hand, it's intractible in practice. Their structure also makes it difficult to intuit how they obtain the results that they do, but there's some interpretability work going on that I'll reference in upcoming sections.
 
-- **New:** rubrics and case study ideas
+# LLMs
 
-## 4. Close
+Definition here
 
-- Use AI to support thinking, not replace it.
-  - **Reuse:** [Professional Impact of AI > AI in a Learning Setting](../../../INFM109/professional_impact_of_ai.md#ai-in-a-learning-setting)
-- Return to the opening idea: knowing how the model predicts helps you decide how to use it and when to check it.
+## Parallel with previous examples
 
-The trends section is left out, per the decision in the notes.
+Tell what's being predicted based on what.
+
+Tell what's the training data
+
+- They are just like the character classifier, except what they're "classifying" is the predicted next word in a sequence of text. Training involves taking the corpus of text and using the input (all of the words preceding a certain word) to predict that next word
+
+/* Outstanding issue to solve: "predict" reads more naturally to those outside of the ML community even if "classify" is more accurate. Which to use?
+
+- token encodings
+-
+
+**END THEORY PART OF TALK**
+
+---
+
+**BEGIN PRACTICE PART OF TALK**
+
+# Applying Large Language Models
+
+... prompting
+
+## Where does "randomness" of output come from?
+
+This is where to do temperature demo using small Ivy hosted model.
