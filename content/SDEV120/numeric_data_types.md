@@ -90,7 +90,7 @@ They use a **sign bit** to indicate the sign of the number. If the sign bit is 0
 <details>
     <summary>What does the above 8 bit signed integer represent?</summary>
     <div>
-        <p>-1. The sign bit is 1, so the remaining portion (00000001) is negative.</p>
+        <p>-1. The sign bit is 1, so the remaining portion (0000001) is negative.</p>
     </div>
 </details>
 
