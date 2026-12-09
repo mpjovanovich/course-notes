@@ -125,20 +125,20 @@ Match each attack to the defense that best stops it. Each letter is used once.
 3. An employee enters their password on a fake login page, and the attacker now has the correct password.
 4. A password leaked in one site's data breach is tried on the same user's email, bank, and work accounts.
 5. The "CEO" appears on a video call and urgently asks the finance team to wire money to a new account.
-6. A customer support employee downloads the entire customer database before quitting.
+6. A customer support (non-IT) employee downloads sensitive user information before quitting.
 7. An attacker breaks in through an old file-sharing service that nobody at the company uses anymore.
 8. An attacker types `1' OR 1=1-- -` into a search box and gets back every user in the database.
 
 **Defenses**
 
-- A. Least privilege
-- B. Backups following the 3-2-1 rule
-- C. HTTPS (encryption in transit)
-- D. Password manager
-- E. Minimize the attack surface
-- F. Multi-factor authentication
-- G. Input validation
-- H. Verify through a separate, known channel
+- A. Use the principle of least privilege
+- B. Have a backup policy that follows the 3-2-1 rule
+- C. Use encryption at the router and HTTPS (encryption in transit)
+- D. Use password manager to keep unique password for each site
+- E. Minimize the attack surface of the IT system
+- F. Use multi-factor authentication
+- G. Validate user input before using it anywhere in the system
+- H. Verify suspicious requests through a separate, known channel
 
 <!--
 
