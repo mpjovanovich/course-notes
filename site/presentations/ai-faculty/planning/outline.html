@@ -62,7 +62,14 @@
                 >
               </li>
               <li><a href="#training">Training</a></li>
+              <li>
+                <a href="#pretraining-vs-posttraining-vs-fine-tuning"
+                  >Pretraining vs Posttraining vs Fine-Tuning</a
+                >
+              </li>
               <li><a href="#training-data">Training Data</a></li>
+              <li><a href="#generalization">Generalization</a></li>
+              <li><a href="#interpretability">Interpretability</a></li>
             </ul>
           </li>
           <li>
@@ -82,7 +89,7 @@
             <ul>
               <li>
                 <a href="#where-does-randomness-of-output-come-from"
-                  >Where does "randomness" of output come from?</a
+                  >Where does &quot;randomness&quot; of output come from?</a
                 >
               </li>
             </ul>
@@ -117,6 +124,19 @@
         recognition example, as this is easy to visualize
       </p>
       <h2 id="training">Training</h2>
+      <h2 id="pretraining-vs-posttraining-vs-fine-tuning">
+        Pretraining vs Posttraining vs Fine-Tuning
+      </h2>
+      <p>
+        Teach it knowledge, teach it manners / persona, optionally teach it
+        specialist knowledge
+      </p>
+      <ul>
+        <li>
+          Brief note on RLHF; this is humans deciding which responses are
+          &quot;better&quot;, not the training data itself
+        </li>
+      </ul>
       <h2 id="training-data">Training Data</h2>
       <p>
         I&#39;m almost sure that there&#39;s a Google CoLab set up for this.
@@ -131,6 +151,7 @@
           recognize them.
         </li>
       </ul>
+      <h2 id="generalization">Generalization</h2>
       <p>
         End result is something that can generalize to input that it hasn&#39;t
         seen: I can write a letter; it&#39;s never seen my letter but it can
@@ -138,6 +159,8 @@
         looking at new tumors and classifying based on old tumors. Put image up
         of this.
       </p>
+      <h2 id="interpretability">Interpretability</h2>
+      <p>TODO: Not sure if this goes here</p>
       <p>
         What makes today&#39;s ML models so powerful and difficult to interpret
         is the sheer number of parameters (numbers) that affect the outcome. We
@@ -182,7 +205,7 @@
       </h1>
       <p>... prompting</p>
       <h2 id="where-does-randomness-of-output-come-from">
-        Where does "randomness" of output come from?
+        Where does &quot;randomness&quot; of output come from?
       </h2>
       <p>This is where to do temperature demo using small Ivy hosted model.</p>
     </div>
