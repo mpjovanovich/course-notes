@@ -149,3 +149,19 @@ cat sensitive.txt
 
 - Short-lived authentication _tokens_: a stolen token is only useful for a short window
 - _Network segmentation_: a compromised office laptop can't reach the payroll database
+
+## Defense in Depth by Example
+
+<figure>
+  <img src="images/defense_in_depth.svg" alt="Defense in depth" style="width: 100%;height: auto;" />
+</figure>
+
+~.focusContent.exercise
+
+**Analyzing Defense for an IT System**
+
+IT systems have "layers", and each need protected.
+
+What might a vulnerability look like at each of the layers in the image above? How might we protect the layer?
+
+/~

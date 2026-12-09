@@ -96,6 +96,8 @@ cat confidential.txt
 
 **Key takeaway**: Encryption is reversible to those who know the secret key for the encryption algorithm.
 
+/~
+
 ## Authentication
 
 ### Multi-Factor Authentication (MFA)
@@ -141,4 +143,4 @@ You should be able to bring up a new computer and have it functioning the same a
 
 This same principle applies to your company's IT system, and the technology that you'll be working with.
 
-~/
+/~
